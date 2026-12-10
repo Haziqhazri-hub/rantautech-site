@@ -1,0 +1,3 @@
+/tahun1 /products/ 301
+/tahun1/ /products/ 301
+/tahun1/* /products/:splat 301
