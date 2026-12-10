@@ -2,7 +2,7 @@
 <html lang="ms">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sedia Masuk Tahun 1 2027 · Rantau Tech</title>
 <meta name="description" content="Buku aktiviti PDF boleh cetak untuk anak masuk Tahun 1 2027: Bahasa Melayu, English Phonics, Matematik, Pramenulis. RM5.90 satu set, Bundle 4 set RM14.90.">
 <link rel="canonical" href="https://rantautech.my/tahun1/">
@@ -11,136 +11,297 @@
 <meta property="og:title" content="Sedia Masuk Tahun 1 2027 · Bundle 4 set RM14.90">
 <meta property="og:description" content="Latihan PDF boleh cetak: BM, English Phonics, Matematik, Pramenulis. Bayar FPX, terus terima di emel.">
 <meta property="og:image" content="https://rantautech.my/tahun1/img/og-tahun1.jpg">
-<meta name="theme-color" content="#fdf3df">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08121C">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Andika:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/img/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/inter-display-semibold.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* VOICE: warm, cheerful, short lines for busy parents scrolling from TikTok.
-   IDEA: the cover of the workbook itself: cream paper, red "Tahun 1", rounded sticker labels.
-   PICTURE: the four real covers fanned out on the bundle card, each set shown cover + inside page.
-   COLOUR and TYPE: cream paper, ink, book red as the action colour, each set keeps its tag colour; Fredoka + Andika.
-   LAYOUT: one narrow phone column (max 520px): brand, countdown, bundle, four sets, how to buy. */
-:root{color-scheme:light;--bg:#fdf3df;--paper:#fffdf8;--ink:#1f1d2b;--mute:#5d5a6b;--red:#e8453c;--redd:#c4322a;--line:#1f1d2b;
---c1:#e8453c;--c2:#2f80d6;--c3:#f08a1c;--c4:#8a4fd1}
-:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Andika,"Trebuchet MS",system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:520px;margin:0 auto;padding:22px 16px 40px}
-h1,h2,h3,.f{font-family:Fredoka,"Trebuchet MS",sans-serif;line-height:1.05;margin:0}
+@font-face{font-family:"Inter Display";src:url(/fonts/inter-display-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(/fonts/instrument-serif-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --bg:#08121C;--bg2:#0D1B2A;--card:#0F1F30;--card2:#13263A;
+  --line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);
+  --text:#EEF2F6;--muted:#8C9CAE;--dim:#5F7084;
+  --amber:#F5A524;--amberL:#FFC25C;--teal:#12B5A1;
+  --c1:#ff6b5f;--c2:#5aa6ff;--c3:#ffa041;--c4:#b48cff;
+  --disp:"Inter Display",Inter,system-ui,sans-serif;--serif:"Instrument Serif",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
 a{color:inherit}
-.brand{display:flex;align-items:center;gap:12px}
-.logo{width:52px;height:52px;border-radius:16px;background:var(--ink);display:grid;place-items:center;flex:none;box-shadow:3px 3px 0 var(--red)}
-.brand b{font-family:Fredoka,sans-serif;font-size:22px;font-weight:700;display:block;line-height:1.1}
-.brand span{color:var(--mute);font-size:14px}
-.hero{margin:22px 0 14px}
-.hero h1{font-size:clamp(32px,9vw,44px);font-weight:700;text-wrap:balance}
-.hero h1 em{font-style:normal;color:var(--red)}
-.hero p{margin:10px 0 0;color:var(--mute);font-size:16px}
-.count{display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:18px;padding:12px 16px;margin:16px 0 22px}
-.count .n{font-family:Fredoka,sans-serif;font-size:36px;font-weight:700;color:#ffd84d;line-height:1;white-space:nowrap}
-.count small{display:block;font-size:14px;opacity:.85}
-.card{background:var(--paper);border:2.5px solid var(--line);border-radius:22px;box-shadow:5px 5px 0 var(--line);overflow:hidden}
-.bundle{position:relative;margin-bottom:28px}
-.tag{position:absolute;top:14px;left:14px;z-index:5;background:#ffd84d;border:2px solid var(--line);border-radius:999px;padding:4px 12px;font:600 14px Fredoka,sans-serif}
-.fan{position:relative;height:250px;background:linear-gradient(160deg,#ffe3d6,#ffd2c2 60%,#ffc0ad);border-bottom:2.5px solid var(--line);overflow:hidden}
-.fan img{position:absolute;bottom:-34px;width:42%;max-width:180px;border-radius:8px;border:2px solid var(--line);box-shadow:0 8px 18px rgba(60,20,10,.25);background:#fff}
-.fan img:nth-child(1){left:2%;transform:rotate(-14deg);bottom:-60px}
-.fan img:nth-child(2){left:22%;transform:rotate(-5deg);bottom:-40px}
-.fan img:nth-child(3){left:40%;transform:rotate(5deg);bottom:-40px}
-.fan img:nth-child(4){left:58%;transform:rotate(14deg);bottom:-60px}
-.body{padding:18px 18px 20px}
-.bundle h2{font-size:28px;font-weight:700}
-.bundle ul{margin:12px 0 4px;padding:0;list-style:none;display:grid;gap:6px}
-.bundle li{display:flex;gap:10px;align-items:center;font-size:16px}
-.dot{width:12px;height:12px;border-radius:50%;flex:none;border:2px solid var(--line)}
-.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
-.price .big{font:700 40px/1 Fredoka,sans-serif;white-space:nowrap}
-.price s{color:var(--mute);font-size:17px;white-space:nowrap}
-.save{background:#dff5e1;color:#1d6b2a;border-radius:999px;padding:3px 10px;font-weight:700;font-size:14px;white-space:nowrap}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;margin-top:14px;border-radius:16px;background:var(--red);color:#fff;text-decoration:none;font:600 19px Fredoka,sans-serif;border:2.5px solid var(--line);box-shadow:0 4px 0 var(--line);transition:transform .12s,box-shadow .12s}
-.btn:hover{background:var(--redd)}
-.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
-.btn:focus-visible{outline:3px solid #2f80d6;outline-offset:3px}
-.btn.alt{background:#fff;color:var(--ink);min-height:48px;font-size:17px;margin-top:12px}
-.sec{font-size:22px;font-weight:600;margin:6px 0 4px}
-.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
-.sets{display:grid;gap:18px}
-.set{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:14px}
-.thumbs{position:relative;height:170px}
-.thumbs img{position:absolute;width:96px;border-radius:6px;border:2px solid var(--line);background:#fff}
-.thumbs img:first-child{left:22px;top:8px;transform:rotate(6deg)}
-.thumbs img:last-child{left:0;top:0;transform:rotate(-4deg);box-shadow:0 6px 12px rgba(0,0,0,.18)}
-.set .lbl{display:inline-block;color:#fff;border-radius:999px;padding:2px 10px;font:600 13px Fredoka,sans-serif;margin-bottom:6px}
-.set h3{font-size:21px;font-weight:600}
-.set p{margin:6px 0 0;font-size:14.5px;color:var(--mute);line-height:1.4}
-.set .row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:10px}
-.set .row b{font:700 22px Fredoka,sans-serif;white-space:nowrap}
-.set .btn.alt{margin-top:0;min-height:44px;padding:0 16px;font-size:16px;flex:1 1 auto;max-width:160px}
-@media(max-width:360px){.set{grid-template-columns:96px minmax(0,1fr)}.thumbs img{width:80px}.thumbs{height:140px}}
-.how{margin-top:30px;padding:18px}
-.how ol{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:12px;counter-reset:s}
-.how li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;font-size:15.5px}
-.how li::before{counter-increment:s;content:counter(s);width:34px;height:34px;border-radius:50%;background:#ffd84d;border:2px solid var(--line);display:grid;place-items:center;font:700 16px Fredoka,sans-serif}
-.note{font-size:14px;color:var(--mute);margin:14px 0 0}
-footer{text-align:center;color:var(--mute);font-size:13px;margin-top:28px}
-@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* animated bg (same as homepage) */
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.aurora{position:fixed;inset:-20%;z-index:0;pointer-events:none;filter:blur(60px);opacity:.55}
+.aurora i{position:absolute;border-radius:50%}
+.aurora i:nth-child(1){width:46vmax;height:46vmax;left:55%;top:-5%;background:radial-gradient(circle,rgba(18,181,161,.2),transparent 65%);animation:d1 26s ease-in-out infinite alternate}
+.aurora i:nth-child(2){width:40vmax;height:40vmax;left:-10%;top:40%;background:radial-gradient(circle,rgba(245,165,36,.16),transparent 65%);animation:d2 32s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(-18vw,14vh) scale(1.15)}}
+@keyframes d2{to{transform:translate(22vw,-12vh) scale(.9)}}
+header,main,footer{position:relative;z-index:1}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(8,18,28,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:18px;letter-spacing:-.02em}
+.brand svg{width:30px;height:30px;color:#fff}
+.brand b{font-weight:700}.brand span{color:var(--teal);font-weight:500}
+.back{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;display:inline-flex;gap:6px;align-items:center;padding:10px 0}
+.back:hover{color:var(--text)}
+
+.kick{font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.kick i{font-style:normal;color:var(--dim)}
+
+/* hero */
+.hero{padding:40px 0 34px}
+.hero .wrap{display:grid;gap:30px;align-items:center}
+.hero h1{font-family:var(--disp);font-weight:600;font-size:clamp(44px,12vw,82px);line-height:1;letter-spacing:-.045em;margin:16px 0 18px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#F5A524,#FFC25C 55%,#F5A524);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(245,165,36,.35))}
+.hero p.sub{color:#B5C2CF;font-size:16.5px;max-width:470px}
+.count{display:inline-flex;align-items:center;gap:14px;margin-top:22px;padding:12px 18px 12px 14px;border-radius:16px;border:1px solid rgba(245,165,36,.3);background:rgba(245,165,36,.06)}
+.count .n{font-family:var(--disp);font-weight:600;font-size:38px;line-height:1;color:var(--amber);letter-spacing:-.03em;min-width:1ch;text-shadow:0 0 18px rgba(245,165,36,.45)}
+.count b{display:block;font-weight:600;font-size:15px}
+.count small{color:var(--muted);font-size:13px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:26px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;color:#B5C2CF;font-size:13.5px}
+.ticks span{display:inline-flex;gap:8px;align-items:center}
+.ticks svg{width:17px;height:17px;color:var(--amber)}
+
+.stack{position:relative;height:290px;display:flex;justify-content:center;align-items:center}
+.stack .glow{position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(245,165,36,.25),rgba(245,165,36,.05) 45%,transparent 70%)}
+.stack .ring{position:absolute;width:300px;height:300px;border-radius:50%;border:1px solid rgba(245,165,36,.14)}
+.stack img{position:absolute;width:128px;border-radius:10px;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 24px 50px -12px rgba(0,0,0,.7);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.stack img:nth-child(3){transform:translate(-92px,16px) rotate(-14deg)}
+.stack img:nth-child(4){transform:translate(-31px,-4px) rotate(-5deg)}
+.stack img:nth-child(5){transform:translate(31px,-4px) rotate(5deg)}
+.stack img:nth-child(6){transform:translate(92px,16px) rotate(14deg)}
+.stack:hover img:nth-child(3){transform:translate(-128px,10px) rotate(-18deg)}
+.stack:hover img:nth-child(6){transform:translate(128px,10px) rotate(18deg)}
+
+/* marquee */
+.ticker{position:relative;z-index:1;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(13,27,42,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);overflow:hidden;padding:15px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;width:max-content;animation:mq 34s linear infinite}
+.track span{display:block;padding-right:24px;white-space:nowrap;font-size:15px;font-weight:500;color:#D5DEE7}
+.track span b{color:var(--amber);font-weight:600}
+.track span::after{content:"";display:inline-block;vertical-align:middle;width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px rgba(245,165,36,.8);margin-left:24px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section.s{padding:64px 0}
+h2{font-family:var(--disp);font-weight:600;font-size:clamp(30px,7vw,44px);letter-spacing:-.035em;line-height:1.05;margin:12px 0 8px}
+h2 em{font-style:normal;color:var(--amber)}
+.lead{color:var(--muted);font-size:15.5px;max-width:520px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:16px;text-decoration:none;border-radius:999px;padding:15px 24px;min-height:54px;transition:transform .15s,box-shadow .2s,background .2s;border:0;cursor:pointer;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible{outline:2px solid var(--amberL);outline-offset:3px}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-amber{background:var(--amber);color:#1a1205;box-shadow:0 0 0 1px rgba(255,194,92,.4) inset,0 10px 34px -8px rgba(245,165,36,.7)}
+.btn-amber:hover{background:var(--amberL)}
+.btn-line{border:1.5px solid var(--line2);color:var(--text);background:rgba(255,255,255,.02)}
+.btn-line:hover{border-color:var(--amber);color:var(--amber)}
+.link{display:inline-flex;align-items:center;gap:8px;color:var(--text);font-weight:500;text-decoration:none;padding:10px 4px;border-bottom:1px solid var(--line2)}
+.link:hover{border-color:var(--amber)}
+
+/* bundle */
+.bundle{margin-top:28px;border-radius:26px;border:1px solid rgba(245,165,36,.3);background:radial-gradient(circle at 90% 0%,rgba(245,165,36,.16),transparent 50%),linear-gradient(180deg,var(--card),var(--bg2));box-shadow:0 30px 80px -40px rgba(245,165,36,.45);overflow:hidden;display:grid}
+.bundle .fan{position:relative;height:230px;overflow:hidden;border-bottom:1px solid var(--line)}
+.bundle .fan::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 110%,rgba(245,165,36,.3),transparent 60%)}
+.bundle .fan img{position:absolute;bottom:-50px;width:40%;max-width:170px;border-radius:8px;box-shadow:0 14px 30px rgba(0,0,0,.55)}
+.bundle .fan img:nth-of-type(1){left:3%;transform:rotate(-14deg);bottom:-70px}
+.bundle .fan img:nth-of-type(2){left:22%;transform:rotate(-5deg)}
+.bundle .fan img:nth-of-type(3){left:40%;transform:rotate(5deg)}
+.bundle .fan img:nth-of-type(4){left:58%;transform:rotate(14deg);bottom:-70px}
+.tag{position:absolute;top:16px;left:16px;z-index:3;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1a1205;background:var(--amber);padding:6px 10px;border-radius:8px;box-shadow:0 0 18px rgba(245,165,36,.5)}
+.bundle .body{padding:24px 22px 26px}
+.bundle h3{font-family:var(--disp);font-weight:600;font-size:30px;letter-spacing:-.03em}
+.bundle ul{list-style:none;display:grid;gap:10px;margin:16px 0 6px}
+.bundle li{display:flex;gap:12px;align-items:center;font-size:15.5px}
+.bundle li small{color:var(--muted);margin-left:auto;white-space:nowrap}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:18px 0 4px}
+.price .big{font-family:var(--disp);font-weight:600;font-size:52px;line-height:1;letter-spacing:-.04em;white-space:nowrap}
+.price .big small{font-size:22px;color:var(--amber);vertical-align:top;position:relative;top:6px;margin-right:3px}
+.price s{color:var(--dim);font-size:17px;white-space:nowrap}
+.save{background:rgba(18,181,161,.14);color:#4fe0cb;border:1px solid rgba(18,181,161,.35);border-radius:999px;padding:3px 10px;font-weight:600;font-size:13px;white-space:nowrap}
+.bundle .btn{width:100%;margin-top:18px}
+
+/* sets */
+.sets{display:grid;gap:14px;margin-top:26px}
+.set{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;padding:16px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(180deg,var(--card),rgba(15,31,48,.55));transition:border-color .2s,transform .2s}
+.set:hover{border-color:var(--line2);transform:translateY(-2px)}
+.thumbs{position:relative;height:156px}
+.thumbs img{position:absolute;width:92px;border-radius:7px;box-shadow:0 10px 22px rgba(0,0,0,.5)}
+.thumbs img:first-child{left:20px;top:10px;transform:rotate(7deg);opacity:.9}
+.thumbs img:last-child{left:0;top:0;transform:rotate(-4deg)}
+.lbl{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--muted);margin-bottom:6px}
+.lbl i{width:8px;height:8px;border-radius:50%;box-shadow:0 0 10px currentColor}
+.set h3{font-family:var(--disp);font-weight:600;font-size:21px;letter-spacing:-.02em;line-height:1.15}
+.set p{margin:6px 0 0;font-size:14px;color:var(--muted);line-height:1.45}
+.set .row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
+.set .row b{font-family:var(--disp);font-weight:600;font-size:22px;white-space:nowrap}
+.set .btn{min-height:44px;padding:0 20px;font-size:15px}
+
+/* how */
+.how{display:grid;gap:14px;list-style:none;margin-top:24px;counter-reset:s}
+.how li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;padding:18px;border-radius:18px;border:1px solid var(--line);background:rgba(15,31,48,.55)}
+.how li::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-style:italic;font-size:36px;line-height:1;color:var(--amber)}
+.how b{display:block;font-weight:600;font-size:16px;margin-bottom:2px}
+.how span{color:var(--muted);font-size:14.5px}
+.note{display:flex;gap:12px;margin-top:16px;padding:16px 18px;border-radius:16px;border:1px dashed var(--line2);color:var(--muted);font-size:14px}
+.note svg{width:20px;height:20px;color:var(--amber);flex:none;margin-top:1px}
+
+footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--dim);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--amber)}
+
+.fab{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;transform:translateY(150%);transition:transform .3s}
+.fab.show{transform:none}
+.fab .btn{width:100%;box-shadow:0 14px 30px -8px rgba(0,0,0,.6),0 10px 34px -8px rgba(245,165,36,.7)}
+
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.track,.aurora i{animation:none}html{scroll-behavior:auto}}
+
+@media (min-width:880px){
+  .hero{padding:70px 0 50px}
+  .hero .wrap{grid-template-columns:1.05fr .95fr}
+  .stack{height:460px}
+  .stack .glow{width:440px;height:440px}.stack .ring{width:420px;height:420px}
+  .stack img{width:200px}
+  .stack img:nth-child(3){transform:translate(-140px,24px) rotate(-14deg)}
+  .stack img:nth-child(4){transform:translate(-48px,-6px) rotate(-5deg)}
+  .stack img:nth-child(5){transform:translate(48px,-6px) rotate(5deg)}
+  .stack img:nth-child(6){transform:translate(140px,24px) rotate(14deg)}
+  .stack:hover img:nth-child(3){transform:translate(-170px,14px) rotate(-18deg)}
+  .stack:hover img:nth-child(6){transform:translate(170px,14px) rotate(18deg)}
+  section.s{padding:90px 0}
+  .bundle{grid-template-columns:1fr 1fr}
+  .bundle .fan{height:auto;min-height:380px;border-bottom:0;border-right:1px solid var(--line)}
+  .bundle .body{padding:40px}
+  .bundle .fan img{width:44%;bottom:-10px}
+  .bundle .fan img:nth-of-type(1),.bundle .fan img:nth-of-type(4){bottom:-36px}
+  .sets{grid-template-columns:1fr 1fr;gap:18px}
+  .set{grid-template-columns:130px minmax(0,1fr);padding:20px}
+  .thumbs img{width:104px}.thumbs{height:170px}
+  .how{grid-template-columns:repeat(3,1fr)}
+  .how li{grid-template-columns:1fr}
+  footer{padding-bottom:40px}
+  .fab{display:none}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="brand"><a href="/" style="display:contents;text-decoration:none">
-    <div class="logo" aria-hidden="true">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M3 6.5c3-1.6 6-1.6 9 0v13c-3-1.6-6-1.6-9 0z" fill="#ffd84d"/><path d="M21 6.5c-3-1.6-6-1.6-9 0v13c3-1.6 6-1.6 9 0z" fill="#e8453c"/></svg>
-    </div>
-    <div><b>Rantau Tech</b><span>Buku aktiviti boleh cetak untuk si kecil</span></div></a>
-  </header>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"><i></i><i></i></div>
 
-  <section class="hero">
-    <h1>Sedia Masuk <em>Tahun 1</em> 2027</h1>
-    <p>Latihan PDF boleh cetak untuk anak 5 hingga 7 tahun. Berpandukan DSKP KSPK dan KSSR Tahun 1. Bayar, terima pautan di emel, terus cetak di rumah.</p>
-  </section>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="logo" viewBox="0 0 100 100"><g transform="translate(-2.5 -4)"><path d="M30 80 V22 H54 a16 16 0 0 1 0 32 H42 L66 76" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 86 H78 V68" fill="none" stroke="#F5A524" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="82" r="8.5" fill="#F5A524"/></g></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="ck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5"/></symbol>
+  <symbol id="cart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20" r="1.3" fill="currentColor"/><circle cx="18" cy="20" r="1.3" fill="currentColor"/></symbol>
+</defs></svg>
 
-  <div class="count" id="count">
-    <div class="n" id="days">&nbsp;</div>
-    <div><strong id="cl">hari lagi sekolah buka</strong><small>Persekolahan 2027 bermula 4 Januari</small></div>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Rantau Tech, laman utama"><svg><use href="#logo"/></svg><div><b>Rantau</b> <span>Tech</span></div></a>
+    <a class="back" href="/#produk">← Laman utama</a>
   </div>
+</header>
 
-  <article class="card bundle">
-    <span class="tag">Paling jimat</span>
-    <div class="fan" aria-hidden="true">
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Produk digital <i>/</i> Untuk ibu bapa</div>
+      <h1>Sedia masuk <em>Tahun 1</em> 2027</h1>
+      <p class="sub">Latihan PDF boleh cetak untuk anak 5 hingga 7 tahun. Berpandukan DSKP KSPK dan KSSR Tahun 1. Bayar, terima pautan di emel, terus cetak di rumah.</p>
+      <div class="count" id="count">
+        <span class="n" id="days">&nbsp;</span>
+        <div><b>hari lagi sekolah buka</b><small>Persekolahan 2027 bermula 4 Januari</small></div>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-amber" href="https://toyyibpay.com/sedia-tahun1-bundle" rel="noopener"><svg><use href="#cart"/></svg>Beli Bundle, RM14.90</a>
+        <a class="link" href="#set">Atau pilih satu set <svg width="16" height="16" style="color:var(--amber)"><use href="#arr"/></svg></a>
+      </div>
+      <div class="ticks">
+        <span><svg><use href="#ck"/></svg>101 halaman</span>
+        <span><svg><use href="#ck"/></svg>Bayar FPX</span>
+        <span><svg><use href="#ck"/></svg>Terus ke emel</span>
+        <span><svg><use href="#ck"/></svg>Cetak A4</span>
+      </div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <div class="glow"></div><div class="ring"></div>
       <img src="img/set1-kulit.jpg" alt=""><img src="img/set2-kulit.jpg" alt=""><img src="img/set3-kulit.jpg" alt=""><img src="img/set4-kulit.jpg" alt="">
     </div>
-    <div class="body">
-      <h2>Bundle 4 Set</h2>
-      <ul>
-        <li><span class="dot" style="background:var(--c1)"></span>Bahasa Melayu, 30 halaman</li>
-        <li><span class="dot" style="background:var(--c2)"></span>English Phonics, 23 halaman</li>
-        <li><span class="dot" style="background:var(--c3)"></span>Matematik, 28 halaman</li>
-        <li><span class="dot" style="background:var(--c4)"></span>Pramenulis, Warna &amp; Rutin, 20 halaman</li>
-      </ul>
-      <div class="price"><span class="big">RM14.90</span><s>RM23.60</s><span class="save">Jimat RM8.70</span></div>
-      <a class="btn" href="https://toyyibpay.com/sedia-tahun1-bundle" rel="noopener">Beli Bundle, RM14.90</a>
-    </div>
-  </article>
+  </div>
+</section>
 
-  <h2 class="sec">Atau pilih satu set</h2>
-  <p class="sub">RM5.90 setiap set. Klik untuk bayar.</p>
+<div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
 
-  <div class="sets" id="sets"></div>
+<section class="s" id="bundle">
+  <div class="wrap">
+    <div class="rv"><div class="kick">Paling jimat</div><h2>Semua 4 set, <em>satu harga.</em></h2><p class="lead">Satu bayaran, terima keempat-empat buku di emel. Cetak ikut masa sendiri.</p></div>
+    <article class="bundle rv">
+      <div class="fan" aria-hidden="true">
+        <span class="tag">Paling jimat</span>
+        <img src="img/set1-kulit.jpg" alt=""><img src="img/set2-kulit.jpg" alt=""><img src="img/set3-kulit.jpg" alt=""><img src="img/set4-kulit.jpg" alt="">
+      </div>
+      <div class="body">
+        <h3>Bundle 4 Set</h3>
+        <ul>
+          <li><span class="dot" style="background:var(--c1);box-shadow:0 0 10px var(--c1)"></span>Bahasa Melayu<small>30 halaman</small></li>
+          <li><span class="dot" style="background:var(--c2);box-shadow:0 0 10px var(--c2)"></span>English Phonics<small>23 halaman</small></li>
+          <li><span class="dot" style="background:var(--c3);box-shadow:0 0 10px var(--c3)"></span>Matematik<small>28 halaman</small></li>
+          <li><span class="dot" style="background:var(--c4);box-shadow:0 0 10px var(--c4)"></span>Pramenulis, Warna &amp; Rutin<small>20 halaman</small></li>
+        </ul>
+        <div class="price"><span class="big"><small>RM</small>14.90</span><s>RM23.60</s><span class="save">Jimat RM8.70</span></div>
+        <a class="btn btn-amber" href="https://toyyibpay.com/sedia-tahun1-bundle" rel="noopener"><svg><use href="#cart"/></svg>Beli Bundle, RM14.90</a>
+      </div>
+    </article>
+  </div>
+</section>
 
-  <section class="card how">
-    <h2 class="sec">Cara beli</h2>
-    <ol>
-      <li><span>Tekan butang beli. Anda akan ke halaman bayaran ToyyibPay.</span></li>
-      <li><span>Isi nama dan emel dengan betul, kemudian bayar melalui FPX (perbankan dalam talian).</span></li>
-      <li><span>Pautan muat turun dihantar ke emel anda. Simpan, cetak saiz A4 dan mula belajar.</span></li>
+<section class="s" id="set" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><div class="kick">Satu set</div><h2>Atau pilih <em>satu set</em></h2><p class="lead">RM5.90 setiap set. Tekan Beli untuk bayar.</p></div>
+    <div class="sets" id="sets"></div>
+  </div>
+</section>
+
+<section class="s" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><div class="kick">Cara beli</div><h2>3 langkah, <em>terus cetak</em></h2></div>
+    <ol class="how">
+      <li class="rv"><div><b>Tekan butang beli</b><span>Anda akan ke halaman bayaran ToyyibPay.</span></div></li>
+      <li class="rv"><div><b>Isi nama &amp; emel, bayar FPX</b><span>Pastikan emel betul. Bayar melalui perbankan dalam talian.</span></div></li>
+      <li class="rv"><div><b>Pautan sampai di emel</b><span>Simpan, cetak saiz A4 dan mula belajar.</span></div></li>
     </ol>
-    <p class="note">Tak jumpa emel? Semak folder Spam atau Promotions. Produk digital sahaja, tiada buku fizikal dihantar. Untuk kegunaan keluarga sendiri.</p>
-  </section>
+    <p class="note rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 8v5M12 16.5v.01"/></svg><span>Tak jumpa emel? Semak folder Spam atau Promotions. Produk digital sahaja, tiada buku fizikal dihantar. Untuk kegunaan keluarga sendiri.</span></p>
+  </div>
+</section>
+</main>
 
-  <footer><a href="/">rantautech.my</a> · © 2026 Rantau Tech</footer>
-</div>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><svg style="width:26px;height:26px"><use href="#logo"/></svg><div><b>Rantau</b> <span>Tech</span></div></a>
+    <span><a href="/">rantautech.my</a> · © 2026 Rantau Tech</span>
+  </div>
+</footer>
+
+<div class="fab" id="fab"><a class="btn btn-amber" href="https://toyyibpay.com/sedia-tahun1-bundle" rel="noopener"><svg><use href="#cart"/></svg>Beli Bundle, RM14.90</a></div>
+
 <script>
 {
 const sets=[
@@ -151,20 +312,52 @@ const sets=[
 ];
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 document.getElementById('sets').innerHTML=sets.map(s=>`
- <article class="card set">
+ <article class="set rv">
   <div class="thumbs"><img src="${s.b}" alt="Contoh halaman dalam ${esc(s.t)}" loading="lazy"><img src="${s.a}" alt="Kulit buku ${esc(s.t)}" loading="lazy"></div>
   <div>
-   <span class="lbl" style="background:var(${s.c})">${s.l} · ${s.p} halaman</span>
+   <span class="lbl" style="color:var(${s.c})"><i style="background:var(${s.c})"></i><span style="color:var(--muted)">${s.l} · ${s.p} halaman</span></span>
    <h3>${esc(s.t)}</h3>
    <p>${esc(s.d)}</p>
-   <div class="row"><b>RM5.90</b><a class="btn alt" href="${s.u}" rel="noopener">Beli</a></div>
+   <div class="row"><b>RM5.90</b><a class="btn btn-line" href="${s.u}" rel="noopener">Beli <svg><use href="#arr"/></svg></a></div>
   </div>
  </article>`).join('');
+
+const items=['Bahasa <b>Melayu</b>','English <b>Phonics</b>','<b>Matematik</b>','<b>Pramenulis</b>, warna &amp; rutin','Bundle 4 set <b>RM14.90</b>','Satu set <b>RM5.90</b>','Bayar <b>FPX</b>','Terus ke <b>emel</b>','Cetak <b>A4</b> di rumah'];
+const one=items.map(t=>'<span>'+t+'</span>').join('');
+document.getElementById('track').innerHTML=one+one;
+
 const now=new Date();const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
 const days=Math.round((new Date(2027,0,4)-t0)/864e5);
-const box=document.getElementById('count');
-if(days>0){document.getElementById('days').textContent=days;}
-else{box.style.display='none';}
+if(days>0){document.getElementById('days').textContent=days;}else{document.getElementById('count').style.display='none';}
+
+const fab=document.getElementById('fab'),hero=document.querySelector('.hero'),bun=document.getElementById('bundle');
+let hg=false,bi=false;const u=()=>fab.classList.toggle('show',hg&&!bi);
+if('IntersectionObserver' in window){
+  new IntersectionObserver(e=>{hg=!e[0].isIntersecting;u()}).observe(hero);
+  new IntersectionObserver(e=>{bi=e[0].isIntersecting;u()},{threshold:.3}).observe(bun);
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}else{document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'))}
+
+// latar bergerak
+const c=document.getElementById('bg');
+if(c&&c.getContext){
+  const rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const x=c.getContext('2d');let W,H,P=[],run=true;
+  const size=()=>{const D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0);
+    const n=Math.round(Math.min(80,Math.max(30,W*H/17000)));P=[];
+    for(let i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.26,vy:(Math.random()-.5)*.26,r:Math.random()*1.4+.6,a:Math.random()<.18});};
+  const frame=()=>{x.clearRect(0,0,W,H);const L=W<600?95:140;
+    for(let i=0;i<P.length;i++){const p=P[i];p.x+=p.vx;p.y+=p.vy;
+      if(p.x<-20)p.x=W+20;if(p.x>W+20)p.x=-20;if(p.y<-20)p.y=H+20;if(p.y>H+20)p.y=-20;
+      for(let j=i+1;j<P.length;j++){const q=P[j],dx=p.x-q.x,dy=p.y-q.y,d=dx*dx+dy*dy;
+        if(d<L*L){const o=(1-Math.sqrt(d)/L)*.2;x.strokeStyle=(p.a||q.a)?'rgba(245,165,36,'+o+')':'rgba(18,181,161,'+o+')';x.lineWidth=1;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke();}}}
+    for(const t of P){x.beginPath();x.arc(t.x,t.y,t.r,0,6.283);x.fillStyle=t.a?'rgba(245,165,36,.9)':'rgba(140,220,210,.55)';x.shadowColor=t.a?'rgba(245,165,36,.9)':'rgba(18,181,161,.6)';x.shadowBlur=t.a?10:4;x.fill();}
+    x.shadowBlur=0;if(run&&!rm)requestAnimationFrame(frame);};
+  size();addEventListener('resize',size);
+  document.addEventListener('visibilitychange',()=>{const was=run;run=!document.hidden;if(run&&!was&&!rm)requestAnimationFrame(frame);});
+  frame();
+}
 }
 </script>
 </body>
