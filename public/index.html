@@ -135,25 +135,30 @@ nav.links a:hover{color:var(--text)}
 .tile .tag{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:7px;background:rgba(8,18,28,.75);border:1px solid var(--line2);color:var(--amber);white-space:nowrap}
 .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(8,18,28,.92));z-index:2}
 .tile .ph{position:absolute;inset:0}
-/* real demo tile */
+/* demo tiles */
+.tile .shot{position:absolute;width:44%;left:28%;top:9%;border-radius:16px;overflow:hidden;box-shadow:0 0 0 5px #05101b,0 20px 40px rgba(0,0,0,.6),0 0 60px var(--glow,rgba(245,165,36,.25));transform:rotate(-4deg);transition:transform .4s}
+.tile .shot img{display:block;width:100%;height:auto}
+.tile:nth-child(even) .shot{transform:rotate(4deg)}
+.tile:hover .shot{transform:rotate(0) translateY(-4px)}
 .t1 .ph{background:radial-gradient(circle at 70% 30%,rgba(245,165,36,.35),transparent 60%),#1a1410}
-.t1 .shot{position:absolute;width:44%;left:28%;top:9%;border-radius:16px;overflow:hidden;box-shadow:0 0 0 5px #05101b,0 20px 40px rgba(0,0,0,.6),0 0 60px rgba(245,165,36,.25);transform:rotate(-4deg);transition:transform .4s}
-.t1:hover .shot{transform:rotate(0) translateY(-4px)}
-/* concept mocks */
-.mock{position:absolute;left:10%;right:10%;top:10%;height:72%;border-radius:12px;background:#0b1622;border:1px solid var(--line2);overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.5)}
-.mock .bar{height:16px;background:#101e2d;display:flex;gap:4px;align-items:center;padding-left:8px}
-.mock .bar i{width:5px;height:5px;border-radius:50%;background:#2a3b4d}
-.mock .hd{height:46%;position:relative;padding:12px}
-.mock .hd b{display:block;font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.05;color:#fff;max-width:70%}
-.mock .hd span{display:inline-block;margin-top:8px;height:12px;width:64px;border-radius:99px}
-.mock .rows{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:8px 12px}
-.mock .rows i{height:34px;border-radius:6px;background:rgba(255,255,255,.06)}
-.t2 .ph{background:radial-gradient(circle at 30% 20%,rgba(18,181,161,.28),transparent 60%),#0c1a22}
-.t2 .hd{background:linear-gradient(135deg,#123a3a,#0e2530)}.t2 .hd span{background:var(--teal)}
-.t3 .ph{background:radial-gradient(circle at 70% 25%,rgba(120,170,255,.22),transparent 60%),#0c1422}
-.t3 .hd{background:linear-gradient(135deg,#1b2c4a,#121c30)}.t3 .hd span{background:#7fb0ff}
-.t4 .ph{background:radial-gradient(circle at 40% 20%,rgba(245,120,150,.22),transparent 60%),#1a1018}
-.t4 .hd{background:linear-gradient(135deg,#46213a,#25141f)}.t4 .hd span{background:#f49ab8}
+.t2{--glow:rgba(80,150,255,.3)}.t2 .ph{background:radial-gradient(circle at 30% 25%,rgba(80,150,255,.3),transparent 60%),#0b1524}
+.t3{--glow:rgba(18,181,161,.3)}.t3 .ph{background:radial-gradient(circle at 70% 25%,rgba(18,181,161,.3),transparent 60%),#0a1a18}
+.t4{--glow:rgba(245,120,150,.3)}.t4 .ph{background:radial-gradient(circle at 40% 20%,rgba(245,120,150,.3),transparent 60%),#1a1018}
+/* own product tile */
+.t5{grid-column:1/-1;aspect-ratio:auto;min-height:220px}
+.t5 .ph{background:radial-gradient(circle at 80% 30%,rgba(245,165,36,.3),transparent 55%),radial-gradient(circle at 10% 90%,rgba(18,181,161,.2),transparent 50%),#0d1824}
+.t5 .covers{position:absolute;right:6%;top:50%;transform:translateY(-58%);display:flex;align-items:center}
+.t5 .covers img{width:96px;height:auto;border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.55);transition:transform .4s}
+.t5 .covers img:nth-child(1){transform:rotate(-8deg) translateX(22px)}
+.t5 .covers img:nth-child(2){position:relative;z-index:1;width:112px}
+.t5 .covers img:nth-child(3){transform:rotate(8deg) translateX(-22px)}
+.t5:hover .covers img:nth-child(1){transform:rotate(-12deg) translateX(10px)}
+.t5:hover .covers img:nth-child(3){transform:rotate(12deg) translateX(-10px)}
+.t5::after{background:linear-gradient(90deg,rgba(8,18,28,.95) 30%,transparent 75%)}
+.t5 .lab{top:0;bottom:0;right:45%;align-items:center;justify-content:flex-start;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;padding:0 10px}
+.t5 .lab b{font-size:19px}.t5 .lab small{font-size:13px;display:block;margin-top:4px;max-width:340px}
+.tile .tag-live{color:var(--teal)}
+.t5 .lab .tag{order:-1}
 .proj-note{color:var(--dim);font-size:13px;margin-top:16px}
 
 /* pricing */
@@ -236,6 +241,8 @@ footer .wrap{display:grid;gap:22px}
   .alert .act{min-width:280px}
   .proj{grid-template-columns:repeat(4,1fr)}
   .tile{aspect-ratio:3/3.4}
+  .t5{aspect-ratio:auto;min-height:240px}
+  .t5 .covers img{width:120px}.t5 .covers img:nth-child(2){width:140px}
   .price-card{grid-template-columns:1fr 1.15fr;padding:46px;gap:46px}
   .price-card .foot{grid-column:1/-1;grid-template-columns:auto 1fr;align-items:center;gap:22px}
   .price-card .foot small{text-align:left}
@@ -247,7 +254,7 @@ footer .wrap{display:grid;gap:22px}
   footer .wrap{grid-template-columns:1fr auto;align-items:center}
   .fab{display:none}
 }
-@media (max-width:559px){.tile{aspect-ratio:3/4.1}.tile .lab{flex-direction:column;align-items:flex-start}.tile .lab small{display:none}.tile .lab{gap:6px}.mock{left:8%;right:8%;top:8%;height:60%}.mock .hd b{font-size:15px;max-width:90%}.t1 .shot{width:60%;left:20%}}
+@media (max-width:559px){.tile{aspect-ratio:3/4.1}.tile .lab{flex-direction:column;align-items:flex-start}.tile .lab small{display:none}.tile .lab{gap:6px}.tile .shot{width:60%;left:20%}.t5{aspect-ratio:auto;min-height:330px}.t5::after{background:linear-gradient(180deg,transparent 40%,rgba(8,18,28,.95) 72%)}.t5 .covers{left:0;right:0;top:22px;transform:none;justify-content:center}.t5 .lab{top:auto;bottom:14px;right:12px;padding:0;gap:8px}.t5 .lab small{display:block}.t5 .lab b{font-size:17px}.t5 .covers img{width:80px}.t5 .covers img:nth-child(2){width:96px}}
 
 /* animated tech background */
 #bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
@@ -397,31 +404,36 @@ src="https://www.facebook.com/tr?id=1648316159893451&ev=PageView&noscript=1"/></
   <div class="wrap">
     <div class="sec-head rv">
       <div><div class="kick">Contoh kerja</div><h2>Rupa website <em>kami</em></h2></div>
-      <a class="more" href="https://dapurkakani.pages.dev" target="_blank" rel="noopener">Buka website demo <svg width="16" height="16"><use href="#arr"/></svg></a>
+      <a class="more" href="/demo/aircond/">Cuba website demo <svg width="16" height="16"><use href="#arr"/></svg></a>
     </div>
     <div class="proj">
       <a class="tile t1 rv" href="https://dapurkakani.pages.dev" target="_blank" rel="noopener">
         <div class="ph"></div>
         <div class="shot"><img src="/img/contoh-dapur-kak-ani.png" alt="Website demo Dapur Kak Ani dalam telefon" width="390" height="700" loading="lazy"></div>
-        <div class="lab"><div><b>Dapur Kak Ani</b><small>Kedai makan · boleh cuba</small></div><span class="tag">Demo</span></div>
+        <div class="lab"><div><b>Dapur Kak Ani</b><small>Kedai makan · menu &amp; troli</small></div><span class="tag">Demo</span></div>
       </a>
-      <div class="tile t2 rv">
+      <a class="tile t2 rv" href="/demo/aircond/">
         <div class="ph"></div>
-        <div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="hd"><b>Servis aircond, sejuk semula</b><span></span></div><div class="rows"><i></i><i></i><i></i></div></div>
-        <div class="lab"><div><b>Servis aircond</b><small>Tempahan via WhatsApp</small></div><span class="tag">Konsep</span></div>
-      </div>
-      <div class="tile t3 rv">
+        <div class="shot"><img src="/img/contoh-aircond.jpg" alt="Website demo servis aircond SejukPro dalam telefon" width="390" height="700" loading="lazy"></div>
+        <div class="lab"><div><b>SejukPro Aircond</b><small>Servis · borang tempahan</small></div><span class="tag">Demo</span></div>
+      </a>
+      <a class="tile t3 rv" href="/demo/tuisyen/">
         <div class="ph"></div>
-        <div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="hd"><b>Kelas tuisyen &amp; jadual</b><span></span></div><div class="rows"><i></i><i></i><i></i></div></div>
-        <div class="lab"><div><b>Pusat tuisyen</b><small>Jadual dan yuran</small></div><span class="tag">Konsep</span></div>
-      </div>
-      <div class="tile t4 rv">
+        <div class="shot"><img src="/img/contoh-tuisyen.jpg" alt="Website demo Pusat Tuisyen Cerdik dalam telefon" width="390" height="700" loading="lazy"></div>
+        <div class="lab"><div><b>Tuisyen Cerdik</b><small>Pendidikan · jadual &amp; yuran</small></div><span class="tag">Demo</span></div>
+      </a>
+      <a class="tile t4 rv" href="/demo/bakeri/">
         <div class="ph"></div>
-        <div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="hd"><b>Kek tempahan khas</b><span></span></div><div class="rows"><i></i><i></i><i></i></div></div>
-        <div class="lab"><div><b>Kek &amp; bakeri</b><small>Katalog dan harga</small></div><span class="tag">Konsep</span></div>
-      </div>
+        <div class="shot"><img src="/img/contoh-bakeri.jpg" alt="Website demo Kek Mak Long dalam telefon" width="390" height="700" loading="lazy"></div>
+        <div class="lab"><div><b>Kek Mak Long</b><small>Bakeri · katalog &amp; troli</small></div><span class="tag">Demo</span></div>
+      </a>
+      <a class="tile t5 rv" href="/products/">
+        <div class="ph"></div>
+        <div class="covers"><img src="/products/img/set1-kulit.jpg" alt="" width="360" height="509" loading="lazy"><img src="/products/img/set3-kulit.jpg" alt="" width="360" height="509" loading="lazy"><img src="/products/img/set2-kulit.jpg" alt="" width="360" height="509" loading="lazy"></div>
+        <div class="lab"><div><b>Sedia Masuk Tahun 1 2027</b><small>Halaman jualan produk digital kami sendiri, live di rantautech.my</small></div><span class="tag tag-live">Produk kami</span></div>
+      </a>
     </div>
-    <p class="proj-note">Dapur Kak Ani ialah website demo dan bisnes rekaan. Yang lain ialah konsep gaya, bukan klien sebenar.</p>
+    <p class="proj-note">Semua website bertanda Demo ialah contoh dengan bisnes rekaan, bukan klien sebenar. Tekan untuk cuba sendiri dalam telefon.</p>
   </div>
 </section>
 

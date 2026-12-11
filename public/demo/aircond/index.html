@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SejukPro Aircond · Website demo oleh Rantau Tech</title>
+<meta name="description" content="Website demo servis aircond oleh Rantau Tech. Bisnes rekaan.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0B6BF2;--blueD:#0750B8;--ice:#E8F3FF;--ink:#0B1B33;--mute:#5A6B84;--line:#DCE7F5;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font:16px/1.55 "Plus Jakarta Sans",Inter,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
+.logo i{width:38px;height:38px;border-radius:11px;background:var(--blue);display:grid;place-items:center;color:#fff;font-style:normal;font-size:20px}
+.logo span{color:var(--blue)}
+.call{font-weight:700;font-size:14px;color:var(--blue);text-decoration:none;border:2px solid var(--blue);padding:8px 14px;border-radius:999px}
+.hero{background:linear-gradient(160deg,var(--ice),#fff 70%);padding:30px 0 50px;position:relative;overflow:hidden}
+.hero::after{content:"❄";position:absolute;right:-30px;top:20px;font-size:260px;color:rgba(11,107,242,.06);line-height:1}
+.hero .wrap{display:grid;gap:28px;align-items:center;position:relative;z-index:1}
+.badge{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:999px;font-size:13.5px;font-weight:600;color:var(--mute)}
+.badge b{color:#12A150}
+h1{font-size:clamp(36px,9vw,58px);line-height:1.04;letter-spacing:-.03em;font-weight:800;margin:14px 0 14px}
+h1 span{color:var(--blue)}
+.hero p{color:var(--mute);font-size:17px;max-width:480px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 22px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn-wa{background:var(--wa);color:#05290f;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}
+.btn-o{background:#fff;color:var(--ink);border:2px solid var(--line)}
+.stats{display:flex;gap:22px;margin-top:26px;flex-wrap:wrap}
+.stats div b{display:block;font-size:24px;font-weight:800;color:var(--blue)}
+.stats div{font-size:13px;color:var(--mute)}
+.unit{background:#fff;border-radius:24px;padding:22px;box-shadow:0 30px 60px -30px rgba(11,40,90,.35);border:1px solid var(--line)}
+.ac{height:74px;border-radius:14px;background:linear-gradient(#fff,#EEF4FB);border:2px solid #CFDDEE;position:relative}
+.ac::after{content:"";position:absolute;left:18px;right:18px;bottom:12px;height:6px;border-radius:4px;background:repeating-linear-gradient(90deg,#B8CBE3 0 10px,transparent 10px 14px)}
+.ac i{position:absolute;right:14px;top:12px;width:8px;height:8px;border-radius:50%;background:#20C77A;box-shadow:0 0 8px #20C77A}
+.wind{display:flex;justify-content:center;gap:16px;margin:10px 0 4px;color:#8FB8EE;font-size:22px}
+.wind span{animation:blow 2.4s ease-in-out infinite}.wind span:nth-child(2){animation-delay:.3s}.wind span:nth-child(3){animation-delay:.6s}
+@keyframes blow{0%,100%{transform:translateY(0);opacity:.4}50%{transform:translateY(8px);opacity:1}}
+.temp{display:flex;justify-content:space-between;align-items:flex-end;margin-top:12px}
+.temp b{font-size:54px;font-weight:800;color:var(--blue);line-height:1}
+.temp small{color:var(--mute);font-size:13px;display:block}
+section{padding:56px 0}
+h2{font-size:clamp(28px,6vw,38px);letter-spacing:-.02em;line-height:1.1;font-weight:800;margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:26px}
+.svc{display:grid;gap:14px}
+.card{border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:6px;background:#fff}
+.card .ic{width:46px;height:46px;border-radius:13px;background:var(--ice);display:grid;place-items:center;font-size:22px;margin-bottom:6px}
+.card h3{font-size:18px}
+.card p{color:var(--mute);font-size:14.5px;flex:1}
+.card .pr{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.card .pr b{font-size:20px}.card .pr small{color:var(--mute);font-weight:500;font-size:13px}
+.card .pr a{color:var(--blue);font-weight:700;text-decoration:none;font-size:14.5px}
+.card.pop{border:2px solid var(--blue);position:relative}
+.card.pop::before{content:"Paling popular";position:absolute;top:-12px;left:18px;background:var(--blue);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.why{background:var(--ink);color:#fff;border-radius:28px;padding:30px 22px;display:grid;gap:18px}
+.why h2{color:#fff}
+.why ul{list-style:none;display:grid;gap:14px}
+.why li{display:flex;gap:12px}.why li i{font-style:normal;width:30px;height:30px;border-radius:9px;background:rgba(255,255,255,.1);display:grid;place-items:center;flex:none}
+.why li span{color:#A9B8CC;font-size:14.5px;display:block}
+.area{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.area span{background:var(--ice);color:var(--blueD);font-weight:600;font-size:14px;padding:7px 12px;border-radius:999px}
+form{display:grid;gap:12px;background:var(--ice);border-radius:24px;padding:22px}
+label{font-weight:600;font-size:14px;display:grid;gap:6px}
+input,select{font:inherit;font-size:16px;min-height:48px;border-radius:12px;border:1.5px solid var(--line);padding:0 12px;background:#fff}
+input:focus,select:focus{outline:2px solid var(--blue);outline-offset:1px}
+footer{border-top:1px solid var(--line);padding:24px 0 90px;color:var(--mute);font-size:13.5px;text-align:center}
+.fab{position:fixed;right:16px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;color:#05290f;font-size:28px;text-decoration:none;box-shadow:0 12px 26px -8px rgba(37,211,102,.8)}
+@media(min-width:820px){.hero .wrap{grid-template-columns:1.2fr .8fr}.svc{grid-template-columns:repeat(3,1fr)}.why{grid-template-columns:1fr 1fr;padding:44px}.book{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}footer{padding-bottom:30px}}
+</style>
+</head>
+<body>
+<div class="wrap"><nav><a class="logo" href="#"><i>❄</i>Sejuk<span>Pro</span></a><a class="call" href="#" data-wa="Hi SejukPro, saya nak tanya pasal servis aircond.">WhatsApp</a></nav></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge"><b>●</b> Slot hari ini masih ada</span>
+      <h1>Aircond tak sejuk? <span>Kami datang hari ini.</span></h1>
+      <p>Servis, cuci kimia, tambah gas dan repair aircond rumah & pejabat di sekitar Lembah Klang. Harga jelas sebelum kerja.</p>
+      <div class="cta">
+        <a class="btn btn-wa" href="#" data-wa="Hi SejukPro, saya nak book servis aircond. Lokasi: ... Jumlah unit: ...">💬 Book di WhatsApp</a>
+        <a class="btn btn-o" href="#harga">Tengok harga</a>
+      </div>
+      <div class="stats"><div><b>1.0–2.5hp</b>Semua jenama</div><div><b>30 hari</b>Waranti servis</div><div><b>7 hari</b>Seminggu buka</div></div>
+    </div>
+    <div class="unit" aria-hidden="true">
+      <div class="ac"><i></i></div>
+      <div class="wind"><span>〰</span><span>〰</span><span>〰</span></div>
+      <div class="temp"><div><small>Lepas servis</small><b>18°C</b></div><div style="text-align:right"><small>Sebelum</small><b style="color:#C9D6E6;font-size:34px">27°C</b></div></div>
+    </div>
+  </div>
+</header>
+
+<section id="harga"><div class="wrap">
+  <h2>Servis & harga</h2><p class="sub">Harga untuk satu unit wall-mounted. Unit kedua dapat diskaun.</p>
+  <div class="svc">
+    <div class="card"><div class="ic">🧽</div><h3>Servis biasa</h3><p>Cuci filter, coil dan blower. Sesuai setiap 3 hingga 6 bulan.</p><div class="pr"><b>RM80 <small>/ unit</small></b><a href="#" data-wa="Hi SejukPro, saya nak book Servis biasa (RM80). Lokasi: ...">Book →</a></div></div>
+    <div class="card pop"><div class="ic">🧪</div><h3>Cuci kimia</h3><p>Cuci dalam dengan bahan kimia, buka casing. Untuk aircond yang berbau atau bocor air.</p><div class="pr"><b>RM150 <small>/ unit</small></b><a href="#" data-wa="Hi SejukPro, saya nak book Cuci kimia (RM150). Lokasi: ...">Book →</a></div></div>
+    <div class="card"><div class="ic">🛠️</div><h3>Repair & gas</h3><p>Tambah gas, tukar kapasitor, kesan bocor. Pemeriksaan dulu, harga bagitahu sebelum buat.</p><div class="pr"><b>Dari RM60</b><a href="#" data-wa="Hi SejukPro, aircond saya ada masalah: ... Boleh datang periksa?">Tanya →</a></div></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="why">
+    <div><h2>Kenapa pilih SejukPro</h2><p style="color:#A9B8CC">Juruteknik sendiri, bukan sub-kontrak.</p>
+      <div class="area" style="margin-top:16px"><span>Shah Alam</span><span>Klang</span><span>Subang</span><span>Petaling Jaya</span><span>Puchong</span></div></div>
+    <ul>
+      <li><i>💬</i><div><b>Harga jelas dulu</b><span>Kami bagitahu kos sebelum mula kerja.</span></div></li>
+      <li><i>🧹</i><div><b>Kemas lepas kerja</b><span>Lantai dan dinding dilapik, sampah dibawa balik.</span></div></li>
+      <li><i>🛡️</i><div><b>Waranti 30 hari</b><span>Masalah sama berulang? Kami datang semula percuma.</span></div></li>
+    </ul>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap book">
+  <div><h2>Book slot sekarang</h2><p class="sub">Isi borang, mesej WhatsApp siap ditaip untuk anda. Kami sahkan masa dalam beberapa minit.</p></div>
+  <form id="f">
+    <label>Nama<input name="n" required autocomplete="name" placeholder="cth. Aiman"></label>
+    <label>Kawasan<select name="a"><option>Shah Alam</option><option>Klang</option><option>Subang</option><option>Petaling Jaya</option><option>Puchong</option></select></label>
+    <label>Servis<select name="s"><option>Servis biasa (RM80)</option><option>Cuci kimia (RM150)</option><option>Repair & gas</option></select></label>
+    <label>Jumlah unit<input name="u" type="number" min="1" value="1" inputmode="numeric"></label>
+    <button class="btn btn-wa" type="submit">💬 Hantar ke WhatsApp</button>
+  </form>
+</div></section>
+
+<footer>© 2026 SejukPro Aircond (rekaan) · Website demo oleh <a href="/">Rantau Tech</a></footer>
+<a class="fab" href="#" data-wa="Hi SejukPro, saya nak tanya pasal servis aircond." aria-label="WhatsApp">💬</a>
+<script src="/demo/demo.js"></script>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this);
+rtDemoWA('Hi SejukPro, saya nak book servis.\nNama: '+d.get('n')+'\nKawasan: '+d.get('a')+'\nServis: '+d.get('s')+'\nJumlah unit: '+d.get('u'));});
+</script>
+</body>
+</html>

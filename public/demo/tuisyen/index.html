@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pusat Tuisyen Cerdik · Website demo oleh Rantau Tech</title>
+<meta name="description" content="Website demo pusat tuisyen oleh Rantau Tech. Bisnes rekaan.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--green:#147A55;--greenL:#E4F4EC;--yellow:#FFC93C;--ink:#16302A;--mute:#5E726B;--line:#DDEBE4;--paper:#FFFCF4}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font:16px/1.55 Nunito,Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;text-decoration:none}
+.logo i{width:40px;height:40px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-style:normal;font-size:20px;border:3px solid var(--ink)}
+.reg{font-weight:800;font-size:14px;background:var(--ink);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px}
+.hero{padding:26px 0 50px}
+.hero .wrap{display:grid;gap:26px;align-items:center}
+.tag{display:inline-block;background:var(--yellow);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px;transform:rotate(-2deg)}
+h1{font-size:clamp(38px,9.5vw,62px);line-height:1.02;font-weight:900;letter-spacing:-.02em;margin:14px 0}
+h1 u{text-decoration:none;background:linear-gradient(transparent 62%,var(--yellow) 62%)}
+.hero p{color:var(--mute);font-size:17px;max-width:470px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 22px;border-radius:16px;font-weight:800;font-size:16px;text-decoration:none;border:3px solid var(--ink);cursor:pointer;box-shadow:0 4px 0 var(--ink);font-family:inherit}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.btn-g{background:var(--green);color:#fff}.btn-w{background:#fff;color:var(--ink)}
+.board{background:var(--green);border:6px solid #7A4E2D;border-radius:18px;padding:22px;color:#fff;font-weight:800;box-shadow:0 24px 40px -20px rgba(0,0,0,.4);position:relative}
+.board .eq{font-size:34px;letter-spacing:.02em}
+.board .eq span{color:var(--yellow)}
+.board .ab{font-size:22px;opacity:.85;margin-top:10px}
+.board .star{position:absolute;right:16px;top:12px;font-size:30px;animation:sp 4s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.pill{display:flex;gap:16px;flex-wrap:wrap;margin-top:22px;font-weight:700;font-size:14px;color:var(--mute)}
+section{padding:54px 0}
+h2{font-size:clamp(28px,6.5vw,40px);font-weight:900;line-height:1.08;letter-spacing:-.01em;margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:24px}
+.lv{display:grid;gap:14px}
+.lv div{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:20px;box-shadow:5px 5px 0 var(--ink)}
+.lv .ic{font-size:30px}
+.lv h3{font-size:20px;font-weight:900;margin:6px 0 2px}
+.lv p{color:var(--mute);font-size:14.5px}
+.lv b{display:block;margin-top:10px;font-size:20px}
+.lv b small{font-size:13px;color:var(--mute)}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:3px solid var(--ink);border-radius:18px;overflow:hidden;font-size:14.5px}
+th,td{padding:12px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--greenL);font-weight:900}
+tr:last-child td{border-bottom:0}
+td b{color:var(--green)}
+.scroll{overflow-x:auto}
+.why{display:grid;gap:12px}
+.why>div{display:flex;gap:12px;align-items:flex-start;background:var(--greenL);border-radius:18px;padding:16px}
+.why i{font-style:normal;font-size:24px}
+.why b{display:block}.why span{color:var(--mute);font-size:14.5px;display:block}
+form{display:grid;gap:12px;background:#fff;border:3px solid var(--ink);border-radius:24px;padding:22px;box-shadow:6px 6px 0 var(--ink)}
+label{font-weight:800;font-size:14px;display:grid;gap:6px}
+input,select{font:inherit;font-size:16px;min-height:48px;border-radius:12px;border:2px solid var(--line);padding:0 12px;background:var(--paper)}
+input:focus,select:focus{outline:3px solid var(--yellow);outline-offset:1px}
+footer{padding:26px 0 90px;color:var(--mute);font-size:13.5px;text-align:center}
+.fab{position:fixed;right:16px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;font-size:28px;text-decoration:none;border:3px solid var(--ink)}
+@media(min-width:820px){.hero .wrap{grid-template-columns:1.15fr .85fr}.lv{grid-template-columns:repeat(3,1fr)}.why{grid-template-columns:repeat(3,1fr)}.reg-sec{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}footer{padding-bottom:30px}}
+</style>
+</head>
+<body>
+<div class="wrap"><nav><a class="logo" href="#"><i>✏️</i>Tuisyen Cerdik</a><a class="reg" href="#daftar">Daftar</a></nav></div>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="tag">Pendaftaran 2027 dibuka!</span>
+    <h1>Belajar seronok, <u>keputusan meningkat.</u></h1>
+    <p>Kelas kecil maksimum 8 pelajar untuk Tahun 1 hingga Tingkatan 3. Cikgu berpengalaman, laporan kemajuan setiap bulan.</p>
+    <div class="cta"><a class="btn btn-g" href="#daftar">Daftar kelas percubaan</a><a class="btn btn-w" href="#jadual">Jadual & yuran</a></div>
+    <div class="pill"><span>👩‍🏫 8 pelajar sekelas</span><span>📍 Seksyen 13</span><span>📊 Laporan bulanan</span></div>
+  </div>
+  <div class="board" aria-hidden="true"><span class="star">⭐</span><div class="eq">7 + 5 = <span>12</span></div><div class="ab">A B C · Saya suka membaca!</div><div class="ab">x² + 2x = ?</div></div>
+</div></header>
+
+<section style="padding-top:10px"><div class="wrap">
+  <h2>Kelas ikut tahap</h2><p class="sub">Silibus KSSR & KSSM. Kelas percubaan pertama percuma.</p>
+  <div class="lv">
+    <div><span class="ic">🌱</span><h3>Tahun 1 – 3</h3><p>Membaca, menulis, mengira asas. BM, English, Matematik.</p><b>RM80 <small>/ bulan</small></b></div>
+    <div><span class="ic">🌿</span><h3>Tahun 4 – 6</h3><p>Kukuhkan asas & teknik menjawab. BM, BI, Matematik, Sains.</p><b>RM120 <small>/ bulan</small></b></div>
+    <div><span class="ic">🌳</span><h3>Tingkatan 1 – 3</h3><p>Persediaan PT3/PBD. Matematik, Sains, BI, Sejarah.</p><b>RM150 <small>/ bulan</small></b></div>
+  </div>
+</div></section>
+
+<section id="jadual" style="padding-top:0"><div class="wrap">
+  <h2>Jadual mingguan</h2><p class="sub">Petang hari bekerja, pagi hujung minggu.</p>
+  <div class="scroll"><table>
+    <tr><th>Hari</th><th>Masa</th><th>Kelas</th></tr>
+    <tr><td>Isnin & Rabu</td><td>3:00 – 4:30 ptg</td><td><b>Tahun 1 – 3</b></td></tr>
+    <tr><td>Selasa & Khamis</td><td>4:00 – 5:30 ptg</td><td><b>Tahun 4 – 6</b></td></tr>
+    <tr><td>Isnin & Khamis</td><td>8:30 – 10:00 mlm</td><td><b>Tingkatan 1 – 3</b></td></tr>
+    <tr><td>Sabtu</td><td>9:00 – 12:00 pgi</td><td><b>Kelas intensif</b></td></tr>
+  </table></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Kenapa ibu bapa pilih kami</h2>
+  <div class="why" style="margin-top:20px">
+    <div><i>👀</i><div><b>Kelas kecil</b><span>Cikgu kenal setiap anak dan tahu di mana mereka lemah.</span></div></div>
+    <div><i>📊</i><div><b>Laporan bulanan</b><span>Kemajuan anak dihantar ke WhatsApp ibu bapa.</span></div></div>
+    <div><i>🎁</i><div><b>Kelas percubaan percuma</b><span>Cuba dulu, daftar kemudian kalau anak suka.</span></div></div>
+  </div>
+</div></section>
+
+<section id="daftar" style="padding-top:0"><div class="wrap reg-sec">
+  <div><h2>Daftar kelas percubaan</h2><p class="sub">Isi borang ini. Mesej WhatsApp siap ditaip untuk dihantar kepada kami.</p></div>
+  <form id="f">
+    <label>Nama ibu / bapa<input name="p" required autocomplete="name"></label>
+    <label>Nama anak<input name="c" required></label>
+    <label>Tahap<select name="t"><option>Tahun 1 – 3</option><option>Tahun 4 – 6</option><option>Tingkatan 1 – 3</option></select></label>
+    <button class="btn btn-g" type="submit">💬 Hantar ke WhatsApp</button>
+  </form>
+</div></section>
+
+<footer>© 2026 Pusat Tuisyen Cerdik (rekaan) · Website demo oleh <a href="/">Rantau Tech</a></footer>
+<a class="fab" href="#" data-wa="Hi Tuisyen Cerdik, saya nak tanya pasal kelas." aria-label="WhatsApp">💬</a>
+<script src="/demo/demo.js"></script>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this);
+rtDemoWA('Hi Tuisyen Cerdik, saya nak daftar kelas percubaan.\nIbu/bapa: '+d.get('p')+'\nAnak: '+d.get('c')+'\nTahap: '+d.get('t'));});
+</script>
+</body>
+</html>
