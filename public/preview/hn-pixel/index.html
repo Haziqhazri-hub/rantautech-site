@@ -7,12 +7,12 @@
 <meta name="description" content="HN Pixel: jurugambar sukan dan event freelance di Bangi, Kajang dan Putrajaya. Bola sepak, ragbi, larian dan event. Liputan Lembah Klang dan outstation.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0B0C0E">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0C0E'/%3E%3Crect x='8' y='8' width='7' height='7' fill='%23D7FF3A'/%3E%3Crect x='17' y='17' width='7' height='7' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="img/logo.png"><link rel="icon" type="image/png" href="img/logo.png"><link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0C0E'/%3E%3Crect x='8' y='8' width='7' height='7' fill='%23D7FF3A'/%3E%3Crect x='17' y='17' width='7' height='7' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0B0C0E;--bg2:#121418;--card:#16191E;--line:#252A31;--ink:#F4F5F2;--mute:#9AA1AB;--acc:#D7FF3A;--accD:#B8E01E;--wa:#25D366}
+:root{--bg:#0B0C0E;--bg2:#121418;--card:#16191E;--line:#252A31;--ink:#F4F5F2;--mute:#9AA1AB;--acc:#8F86FF;--accD:#5B6CFF;--brand:#2A45A8;--brand2:#6A4FB8;--wa:#25D366}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{scroll-behavior:smooth}
 body{font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -22,21 +22,21 @@ img{display:block;max-width:100%}
 .disp{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
 
 /* preview bar */
-.pbar{background:var(--acc);color:#0B0C0E;font-size:13px;font-weight:600;text-align:center;padding:8px 14px;line-height:1.4}
+.pbar{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;font-size:13px;font-weight:600;text-align:center;padding:8px 14px;line-height:1.4}
 .pbar a{text-decoration:underline}
 
 /* nav */
 header{position:sticky;top:0;z-index:50;background:rgba(11,12,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
 nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{display:flex;align-items:center;gap:10px}
+.logo{display:flex;align-items:center;gap:10px}.logo img{width:40px;height:40px;border-radius:50%;background:#fff}
 .logo .px{display:grid;grid-template-columns:repeat(2,9px);gap:2px}
 .logo .px i{width:9px;height:9px;background:#fff}
 .logo .px i:first-child{background:var(--acc)}.logo .px i:last-child{background:var(--acc)}
 .logo b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:24px;letter-spacing:.04em}
-.logo b span{color:var(--acc)}
+.logo b span{color:var(--acc)}.ph .own{position:absolute;top:10px;right:10px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:linear-gradient(135deg,var(--accD),var(--brand2));color:#fff;padding:4px 8px;border-radius:6px}
 .links{display:none;gap:28px;font-size:14.5px;font-weight:500;color:var(--mute)}
 .links a:hover{color:var(--ink)}
-.nbtn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#0B0C0E;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px}
+.nbtn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--accD),var(--brand2));color:#fff;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px}
 
 /* hero */
 .hero{position:relative;min-height:calc(100svh - 100px);display:flex;align-items:flex-end;overflow:hidden}
@@ -45,8 +45,8 @@ nav{display:flex;align-items:center;justify-content:space-between;height:64px}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,12,14,.25) 0%,rgba(11,12,14,.15) 35%,rgba(11,12,14,.85) 78%,var(--bg) 100%)}
 .hero .wrap{position:relative;z-index:2;padding-bottom:48px;width:100%}
 .tag{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
-.tag::before{content:"";width:8px;height:8px;background:var(--acc);border-radius:50%;box-shadow:0 0 0 0 rgba(215,255,58,.7);animation:rec 1.6s infinite}
-@keyframes rec{70%{box-shadow:0 0 0 10px rgba(215,255,58,0)}100%{box-shadow:0 0 0 0 rgba(215,255,58,0)}}
+.tag::before{content:"";width:8px;height:8px;background:var(--acc);border-radius:50%;box-shadow:0 0 0 0 rgba(143,134,255,.7);animation:rec 1.6s infinite}
+@keyframes rec{70%{box-shadow:0 0 0 10px rgba(143,134,255,0)}100%{box-shadow:0 0 0 0 rgba(143,134,255,0)}}
 .hero h1{font-size:clamp(54px,14vw,148px)}
 .hero h1 em{font-style:normal;color:var(--acc)}
 .hero p.lead{max-width:540px;color:#D4D8DD;font-size:17px;margin-top:18px}
@@ -104,8 +104,8 @@ section{padding:76px 0}
 /* packages */
 .pk{display:grid;gap:14px}
 .p{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
-.p.hot{background:linear-gradient(180deg,#1C2116,var(--card) 60%);border-color:var(--acc);position:relative}
-.p.hot::before{content:"Paling dipilih";position:absolute;top:-12px;left:22px;background:var(--acc);color:#0B0C0E;font-size:12px;font-weight:800;padding:4px 11px;border-radius:999px}
+.p.hot{background:linear-gradient(180deg,#1A1C3A,var(--card) 60%);border-color:var(--acc);position:relative}
+.p.hot::before{content:"Paling dipilih";position:absolute;top:-12px;left:22px;background:linear-gradient(135deg,var(--accD),var(--brand2));color:#fff;font-size:12px;font-weight:800;padding:4px 11px;border-radius:999px}
 .p h3{font-size:19px}
 .p .dur{color:var(--mute);font-size:14px}
 .price{display:flex;align-items:baseline;gap:8px;margin:18px 0 4px}
@@ -114,7 +114,7 @@ section{padding:76px 0}
 .ph-tag{display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:700;color:#FFB547;background:rgba(255,181,71,.1);border:1px dashed rgba(255,181,71,.5);padding:3px 9px;border-radius:6px;margin-bottom:16px}
 .p ul{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:22px;flex:1}
 .p li{display:flex;gap:10px;font-size:15px;color:#D4D8DD}
-.p li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B0C0E' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
+.p li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
 .p .btn{width:100%}
 .pnote{margin-top:16px;font-size:13.5px;color:var(--mute)}
 
@@ -196,12 +196,12 @@ footer a{color:var(--ink);font-weight:600}
 </head>
 <body>
 
-<div class="pbar">👋 Preview website untuk <b>HN Pixel</b> oleh <a href="https://rantautech.my" target="_blank" rel="noopener">Rantau Tech</a>. Gambar &amp; harga di sini contoh sahaja, akan diganti dengan foto dan harga HN Pixel sendiri.</div>
+<div class="pbar">👋 Preview website untuk <b>HN Pixel</b> oleh <a href="https://rantautech.my" target="_blank" rel="noopener">Rantau Tech</a>. Harga di sini contoh sahaja. Sebahagian gambar ialah gambar stok sementara, akan diganti dengan foto HN Pixel.</div>
 
 <header>
   <div class="wrap">
     <nav>
-      <a href="#top" class="logo" aria-label="HN Pixel"><span class="px"><i></i><i></i><i></i><i></i></span><b>HN <span>PIXEL</span></b></a>
+      <a href="#top" class="logo" aria-label="HN Pixel"><img src="img/logo.png" alt="Logo HN Pixel" width="40" height="40"><b>HN <span>PIXEL</span></b></a>
       <div class="links"><a href="#portfolio">Portfolio</a><a href="#servis">Servis</a><a href="#pakej">Pakej</a><a href="#tentang">Tentang</a><a href="#faq">FAQ</a></div>
       <a href="#tempah" class="nbtn">Tempah tarikh</a>
     </nav>
@@ -238,6 +238,10 @@ footer a{color:var(--ink);font-weight:600}
       <button data-f="event">Event &amp; Larian</button>
     </div>
     <div class="grid" id="grid">
+      <figure class="ph" data-c="bola"><img src="img/hn-bola-2.jpg" width="422" height="473" alt="Aksi tendangan akrobatik dalam perlawanan bola sepak"><span class="own">HN Pixel</span><figcaption>Bola Sepak</figcaption></figure>
+      <figure class="ph" data-c="ragbi"><img src="img/hn-ragbi-1.jpg" width="422" height="473" alt="Pemain ragbi menolak lawan sambil memegang bola"><span class="own">HN Pixel</span><figcaption>Ragbi</figcaption></figure>
+      <figure class="ph" data-c="bola"><img src="img/hn-bola-1.jpg" width="422" height="473" alt="Dua pemain bola sepak berebut bola"><span class="own">HN Pixel</span><figcaption>Bola Sepak</figcaption></figure>
+      <figure class="ph" data-c="ragbi"><img src="img/hn-ragbi-2.jpg" width="422" height="473" alt="Pemain ragbi di tepi padang"><span class="own">HN Pixel</span><figcaption>Ragbi</figcaption></figure>
       <figure class="ph" data-c="ragbi"><img loading="lazy" src="https://images.unsplash.com/photo-1495329356033-eb76e0af9fd9?auto=format&fit=crop&w=900&q=70" width="900" height="601" alt="Lineout ragbi, pemain melompat menangkap bola"><figcaption>Ragbi</figcaption></figure>
       <figure class="ph" data-c="bola"><img loading="lazy" src="https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?auto=format&fit=crop&w=900&h=1100&q=70" width="900" height="1100" alt="Pemain bola sepak menendang bola, sudut rendah"><figcaption>Bola Sepak</figcaption></figure>
       <figure class="ph" data-c="event"><img loading="lazy" src="https://images.unsplash.com/photo-1760315972424-1637530daead?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="Peserta larian di jalan raya waktu pagi"><figcaption>Larian</figcaption></figure>
@@ -251,7 +255,7 @@ footer a{color:var(--ink);font-weight:600}
       <figure class="ph" data-c="bola"><img loading="lazy" src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=70" width="900" height="526" alt="Kasut dan bola di atas padang"><figcaption>Bola Sepak</figcaption></figure>
       <figure class="ph" data-c="bola"><img loading="lazy" src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="Perlawanan bola sepak malam di bawah lampu"><figcaption>Bola Sepak</figcaption></figure>
     </div>
-    <p class="gnote"><b>●</b> Gambar dalam preview ini gambar stok contoh. Dalam website sebenar, galeri ini diisi dengan foto HN Pixel sendiri dari Instagram @hn.pixel.</p>
+    <p class="gnote"><b>●</b> Gambar bertanda “HN Pixel” ialah hasil kerja HN Pixel dari Instagram @hn.pixel. Yang lain gambar stok sementara; dalam website sebenar semuanya diganti dengan foto HN Pixel beresolusi penuh.</p>
   </div>
 </section>
 
@@ -367,7 +371,7 @@ footer a{color:var(--ink);font-weight:600}
 </main>
 
 <footer><div class="wrap">
-  <div class="logo"><span class="px"><i></i><i></i><i></i><i></i></span><b style="font-size:20px">HN <span>PIXEL</span></b></div>
+  <div class="logo"><img src="img/logo.png" alt="" width="40" height="40"><b style="font-size:20px">HN <span>PIXEL</span></b></div>
   <div>Jurugambar sukan &amp; event · Bangi, Kajang, Putrajaya</div>
   <div>© 2026 HN Pixel · Website oleh <a href="https://rantautech.my" target="_blank" rel="noopener">Rantau Tech</a></div>
 </div></footer>
