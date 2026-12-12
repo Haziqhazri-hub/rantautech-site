@@ -123,6 +123,7 @@ section{padding:76px 0}
 .p .btn{width:100%}
 .pnote{margin-top:16px;font-size:13.5px;color:var(--mute)}
 
+html[lang=en] .p.hot::before{content:"Most popular"}
 /* steps */
 .steps{display:grid;gap:12px;counter-reset:st}
 .st{border-top:2px solid var(--line);padding-top:18px}
@@ -418,7 +419,7 @@ footer a{color:var(--ink);font-weight:600}
 "Cara tempah":"How to book","Senang je":"Easy as that","WhatsApp tarikh":"WhatsApp the date","Beritahu tarikh, lokasi dan jenis acara.":"Tell me the date, venue and type of event.",
 "Sahkan pakej":"Confirm the package","Pilih pakej dan kunci tarikh anda.":"Pick a package and lock in your date.","Hari acara":"Event day","Saya datang awal dan rakam dari tepi padang.":"I arrive early and shoot from the sidelines.",
 "Terima foto":"Get your photos","Foto diedit dihantar terus melalui pautan.":"Edited photos are delivered straight to you via a link.",
-"Ruang untuk gambar Hisyam di padang":"Space for a photo of Hisyam at work","Hai, saya Hisyam.":"Hi, I'm Hisyam.",
+"Gambar contoh":"Sample photo","Ruang untuk gambar Hisyam di padang":"Space for a photo of Hisyam at work","Hai, saya Hisyam.":"Hi, I'm Hisyam.",
 "Saya jurugambar sukan dan event freelance di sebalik HN Pixel, berpangkalan di Bangi. Kebanyakan masa saya di tepi padang, merakam bola sepak dan ragbi, selain event dan larian.":"I'm the freelance sport and event photographer behind HN Pixel, based in Bangi. Most of my time is spent on the sidelines shooting football and rugby, as well as events and runs.",
 "Saya suka detik yang berlaku dalam sekelip mata: tackle, gol, sambutan pasukan. Itu yang saya cari dalam setiap perlawanan.":"I love the moments that happen in a split second: the tackle, the goal, the team celebration. That's what I look for in every game.",
 "Lembah Klang":"Klang Valley","Ikuti @hn.pixel di Instagram":"Follow @hn.pixel on Instagram","Tempah":"Book","Kunci tarikh anda":"Lock in your date",
@@ -448,7 +449,7 @@ footer a{color:var(--ink);font-weight:600}
 ".gnote":"<b>●</b> Photos tagged “HN Pixel” are HN Pixel's own work from Instagram @hn.pixel. The rest are temporary stock images; on the real site they will all be replaced with full-resolution HN Pixel photos.",
 "footer .wrap>div:last-child":"© 2026 HN Pixel · Website by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>"
   };
-  var ATTR=['placeholder','aria-label','data-wa'],txt=[],att=[],htm=[];
+  var ATTR=['placeholder','aria-label','data-wa','alt'],txt=[],att=[],htm=[];
   var skip={SCRIPT:1,STYLE:1};
   (function walk(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType===3){var k=c.nodeValue.trim();if(k&&T[k])txt.push([c,c.nodeValue,c.nodeValue.replace(k,T[k])])}else if(c.nodeType===1&&!skip[c.tagName])walk(c)}})(document.body);
   document.querySelectorAll('*').forEach(function(el){ATTR.forEach(function(a){var v=el.getAttribute(a);if(v&&T[v])att.push([el,a,v,T[v]])})});
