@@ -38,6 +38,11 @@ nav{display:flex;align-items:center;justify-content:space-between;height:64px}
 .links a:hover{color:var(--ink)}
 .nbtn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--accD),var(--brand2));color:#fff;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px}
 
+.lang{display:inline-flex;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:3px;gap:2px}
+.lang button{font:700 12.5px Inter,sans-serif;color:var(--mute);background:none;border:0;padding:6px 10px;border-radius:999px;cursor:pointer;letter-spacing:.04em}
+.lang button.on{background:#fff;color:#0B0C0E}
+.nr{display:flex;align-items:center;gap:10px}
+@media(max-width:420px){.logo b{font-size:20px}.logo img{width:34px;height:34px}.nbtn{padding:9px 12px;font-size:13px}.lang button{padding:6px 8px}.nr{gap:6px}}
 /* hero */
 .hero{position:relative;min-height:calc(100svh - 100px);display:flex;align-items:flex-end;overflow:hidden}
 .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(1.04);animation:zoom 14s ease-out forwards}
@@ -203,7 +208,7 @@ footer a{color:var(--ink);font-weight:600}
     <nav>
       <a href="#top" class="logo" aria-label="HN Pixel"><img src="img/logo.png" alt="Logo HN Pixel" width="40" height="40"><b>HN <span>PIXEL</span></b></a>
       <div class="links"><a href="#portfolio">Portfolio</a><a href="#servis">Servis</a><a href="#pakej">Pakej</a><a href="#tentang">Tentang</a><a href="#faq">FAQ</a></div>
-      <a href="#tempah" class="nbtn">Tempah tarikh</a>
+      <div class="nr"><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="ms">BM</button></div><a href="#tempah" class="nbtn">Tempah tarikh</a></div>
     </nav>
   </div>
 </header>
@@ -386,12 +391,91 @@ footer a{color:var(--ink);font-weight:600}
   function wa(msg){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
   document.querySelectorAll('[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'));a.target='_blank';a.rel='noopener'});
 
+
+  // ---- language (EN default, BM switch) ----
+  var T={
+"Tempah tarikh":"Book a date","Servis":"Services","Pakej":"Packages","Tentang":"About",
+"Lihat portfolio":"View portfolio","Seluruh Lembah Klang":"All of Klang Valley","Outstation boleh":"Outstation available",
+"Jurugambar sukan dan event freelance di Bangi, Kajang & Putrajaya. Bola sepak, ragbi, larian dan event, dirakam tajam dari tepi padang.":"Freelance sport and event photographer based in Bangi, Kajang & Putrajaya. Football, rugby, runs and events, captured sharp from the sidelines.",
+"Bola Sepak":"Football","Ragbi":"Rugby","Larian":"Running","Event Korporat":"Corporate Events","Kejohanan":"Tournaments","Potret Pasukan":"Team Portraits","Hari Sukan":"Sports Days",
+"Dari tepi padang":"From the sidelines","Tekan mana-mana gambar untuk lihat besar. Tapis ikut jenis acara.":"Tap any photo to view it large. Filter by event type.",
+"Semua":"All","Event & Larian":"Events & Runs",
+"Apa yang saya rakam":"What I shoot","Dari perlawanan liga tempatan sampai event besar. Fokus pada aksi, emosi dan detik yang orang nak simpan.":"From local league matches to big events. Focused on the action, the emotion and the moments people want to keep.",
+"Bola sepak & futsal":"Football & futsal","Perlawanan liga, kejohanan dan perlawanan persahabatan. Aksi gol, sambutan dan detik penting.":"League games, tournaments and friendlies. Goals, celebrations and the key moments.",
+"Scrum, tackle, lineout dan try. Ditangkap dengan shutter laju supaya setiap aksi tajam.":"Scrums, tackles, lineouts and tries. Shot with fast shutter speeds so every action stays sharp.",
+"Larian & event sukan":"Runs & sports events","Larian amal, marathon dan hari sukan. Gambar peserta di laluan dan garisan penamat.":"Charity runs, marathons and sports days. Runners on the course and at the finish line.",
+"Event korporat & komuniti":"Corporate & community events","Majlis, pelancaran dan program komuniti. Liputan dari awal sampai akhir.":"Ceremonies, launches and community programmes. Covered from start to finish.",
+"Potret pasukan & pemain":"Team & player portraits","Gambar rasmi pasukan, potret pemain dan gambar untuk media sosial kelab.":"Official team photos, player portraits and images for club social media.",
+"Kandungan media sosial":"Social media content","Gambar sedia untuk posting: highlight perlawanan, matchday dan behind the scenes.":"Ready-to-post photos: match highlights, matchday and behind the scenes.",
+"Pilih liputan anda":"Choose your coverage","Harga di bawah contoh susunan sahaja. HN Pixel akan tetapkan harga sebenar.":"Prices below are placeholders only. HN Pixel will set the real prices.",
+"Perlawanan":"Single Match","Satu perlawanan / sehingga 2 jam":"One match / up to 2 hours","/ perlawanan":"/ match","Harga contoh":"Sample price",
+"Liputan satu perlawanan penuh":"Full coverage of one match","Foto terpilih diedit":"Selected photos, edited","Dihantar melalui pautan Google Drive":"Delivered via Google Drive link","Sesuai untuk kelab & pemain":"Great for clubs & players",
+"Tanya pakej ini":"Ask about this package","Separuh Hari":"Half Day","Sehingga 4 jam di lokasi":"Up to 4 hours on location","/ sesi":"/ session",
+"Liputan beberapa perlawanan atau satu event":"Several matches or one event","Lebih banyak foto diedit":"More edited photos","Preview foto pilihan lebih awal":"Early preview of selected shots",
+"Kejohanan / Satu Hari":"Tournament / Full Day","Sehingga 8 jam, atau ikut jadual kejohanan":"Up to 8 hours, or follow the tournament schedule","/ hari":"/ day",
+"Liputan penuh kejohanan atau event":"Full tournament or event coverage","Foto semua pasukan / peserta":"Photos of every team / participant","Gambar majlis penyampaian hadiah":"Prize-giving ceremony photos","Outstation boleh dibincang":"Outstation can be arranged",
+"Ada acara lain atau nak pakej ikut bajet? WhatsApp sahaja, kita bincang.":"Have a different event or a set budget? Just WhatsApp and we'll work it out.",
+"Cara tempah":"How to book","Senang je":"Easy as that","WhatsApp tarikh":"WhatsApp the date","Beritahu tarikh, lokasi dan jenis acara.":"Tell me the date, venue and type of event.",
+"Sahkan pakej":"Confirm the package","Pilih pakej dan kunci tarikh anda.":"Pick a package and lock in your date.","Hari acara":"Event day","Saya datang awal dan rakam dari tepi padang.":"I arrive early and shoot from the sidelines.",
+"Terima foto":"Get your photos","Foto diedit dihantar terus melalui pautan.":"Edited photos are delivered straight to you via a link.",
+"Ruang untuk gambar Hisyam di padang":"Space for a photo of Hisyam at work","Hai, saya Hisyam.":"Hi, I'm Hisyam.",
+"Saya jurugambar sukan dan event freelance di sebalik HN Pixel, berpangkalan di Bangi. Kebanyakan masa saya di tepi padang, merakam bola sepak dan ragbi, selain event dan larian.":"I'm the freelance sport and event photographer behind HN Pixel, based in Bangi. Most of my time is spent on the sidelines shooting football and rugby, as well as events and runs.",
+"Saya suka detik yang berlaku dalam sekelip mata: tackle, gol, sambutan pasukan. Itu yang saya cari dalam setiap perlawanan.":"I love the moments that happen in a split second: the tackle, the goal, the team celebration. That's what I look for in every game.",
+"Lembah Klang":"Klang Valley","Ikuti @hn.pixel di Instagram":"Follow @hn.pixel on Instagram","Tempah":"Book","Kunci tarikh anda":"Lock in your date",
+"Isi butiran ringkas ni. Bila tekan hantar, WhatsApp akan terbuka dengan mesej siap ditulis. Tarikh hujung minggu cepat penuh, tempah awal.":"Fill in a few quick details. When you hit send, WhatsApp opens with the message already written. Weekends fill up fast, so book early.",
+"Balas dalam WhatsApp":"Reply on WhatsApp","Tiada borang panjang":"No long forms","Nama":"Name","Tarikh acara":"Event date","Jenis acara":"Event type","Lokasi":"Venue","Nota (pilihan)":"Notes (optional)",
+"Perlawanan bola sepak / futsal":"Football / futsal match","Perlawanan ragbi":"Rugby match","Larian / event sukan":"Run / sports event","Event korporat / komuniti":"Corporate / community event","Potret pasukan":"Team portraits","Lain-lain":"Other",
+"Hantar melalui WhatsApp":"Send via WhatsApp","Mesej dihantar terus ke WhatsApp HN Pixel.":"Your message goes straight to HN Pixel's WhatsApp.","Soalan biasa":"Common questions",
+"Kawasan mana yang HN Pixel cover?":"Which areas does HN Pixel cover?","Bangi, Kajang dan Putrajaya, serta seluruh Lembah Klang. Acara di luar Lembah Klang (outstation) pun boleh, kos perjalanan dibincang ikut lokasi.":"Bangi, Kajang and Putrajaya, plus the whole Klang Valley. Events outside the Klang Valley (outstation) are welcome too, with travel costs based on location.",
+"Berapa lama nak dapat gambar?":"How soon will I get my photos?","Tempoh penghantaran bergantung pada pakej dan jumlah gambar. Tanya melalui WhatsApp untuk anggaran tarikh siap.":"Turnaround depends on the package and number of photos. Ask on WhatsApp for an estimated delivery date.",
+"Gambar dihantar macam mana?":"How are photos delivered?","Foto yang telah diedit dihantar melalui pautan dalam talian, senang untuk dimuat turun dan dikongsi.":"Edited photos are sent via an online link, easy to download and share.",
+"Macam mana nak kunci tarikh?":"How do I lock in a date?","WhatsApp tarikh dan lokasi acara. Bila pakej disahkan, tarikh anda dikunci.":"WhatsApp the date and venue. Once the package is confirmed, your date is locked in.",
+"Jangan biar detik terbaik pasukan anda hilang begitu sahaja. WhatsApp sekarang untuk semak tarikh kosong.":"Don't let your team's best moments slip by. WhatsApp now to check available dates.",
+"Jurugambar sukan & event · Bangi, Kajang, Putrajaya":"Sport & event photographer · Bangi, Kajang, Putrajaya",
+"Nama anda":"Your name","Contoh: Stadium Bangi":"e.g. Bangi Stadium","Masa, bilangan perlawanan, apa-apa permintaan":"Time, number of matches, any requests",
+"Tutup":"Close","Sebelum":"Previous","Seterusnya":"Next","Paparan gambar":"Photo viewer",
+"Hi HN Pixel! Saya nak tanya tentang tempahan jurugambar untuk acara saya.":"Hi HN Pixel! I'd like to ask about booking you for my event.",
+"Hi HN Pixel! Saya berminat dengan pakej Perlawanan. Boleh saya tahu harga dan tarikh kosong?":"Hi HN Pixel! I'm interested in the Single Match package. Could I get the price and available dates?",
+"Hi HN Pixel! Saya berminat dengan pakej Separuh Hari. Boleh saya tahu harga dan tarikh kosong?":"Hi HN Pixel! I'm interested in the Half Day package. Could I get the price and available dates?",
+"Hi HN Pixel! Saya berminat dengan pakej Kejohanan / Satu Hari. Boleh saya tahu harga dan tarikh kosong?":"Hi HN Pixel! I'm interested in the Tournament / Full Day package. Could I get the price and available dates?",
+"Hi HN Pixel! Saya nak semak tarikh kosong untuk acara saya.":"Hi HN Pixel! I'd like to check available dates for my event.",
+"Hi HN Pixel! Saya nak tanya tentang tempahan jurugambar.":"Hi HN Pixel! I'd like to ask about a photography booking."
+  };
+  var H={ // elements with inner markup
+".pbar":"👋 Website preview for <b>HN Pixel</b> by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>. Prices here are placeholders. Some photos are temporary stock images and will be replaced with HN Pixel's own.",
+".hero h1":"Fast <em>moments.</em><br>Faster shutter.",
+".final h2":"Got a game <em>this week?</em>",
+".gnote":"<b>●</b> Photos tagged “HN Pixel” are HN Pixel's own work from Instagram @hn.pixel. The rest are temporary stock images; on the real site they will all be replaced with full-resolution HN Pixel photos.",
+"footer .wrap>div:last-child":"© 2026 HN Pixel · Website by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>"
+  };
+  var ATTR=['placeholder','aria-label','data-wa'],txt=[],att=[],htm=[];
+  var skip={SCRIPT:1,STYLE:1};
+  (function walk(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType===3){var k=c.nodeValue.trim();if(k&&T[k])txt.push([c,c.nodeValue,c.nodeValue.replace(k,T[k])])}else if(c.nodeType===1&&!skip[c.tagName])walk(c)}})(document.body);
+  document.querySelectorAll('*').forEach(function(el){ATTR.forEach(function(a){var v=el.getAttribute(a);if(v&&T[v])att.push([el,a,v,T[v]])})});
+  Object.keys(H).forEach(function(q){var el=document.querySelector(q);if(el)htm.push([el,el.innerHTML,H[q]])});
+  var MS={title:document.title,desc:document.querySelector('meta[name=description]').content};
+  var EN={title:'HN Pixel · Sport & Event Photographer · Bangi, Kajang, Putrajaya',desc:'HN Pixel: freelance sport and event photographer in Bangi, Kajang and Putrajaya. Football, rugby, runs and events. Covering the Klang Valley and outstation.'};
+  window.LANG='en';
+  function setLang(l){
+    var en=l==='en';window.LANG=l;document.documentElement.lang=en?'en':'ms';
+    txt.forEach(function(x){x[0].nodeValue=en?x[2]:x[1]});
+    att.forEach(function(x){x[0].setAttribute(x[1],en?x[3]:x[2])});
+    htm.forEach(function(x){x[0].innerHTML=en?x[2]:x[1]});
+    document.title=en?EN.title:MS.title;document.querySelector('meta[name=description]').content=en?EN.desc:MS.desc;
+    document.querySelectorAll('[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'))});
+    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l)});
+    try{localStorage.setItem('hnp-lang',l)}catch(e){}
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
+  var saved;try{saved=localStorage.getItem('hnp-lang')}catch(e){}
+  setLang(saved==='ms'?'ms':'en');
+
   // booking form
   var f=document.getElementById('bf');
   f.addEventListener('submit',function(e){
     e.preventDefault();var d=new FormData(f);
     var t=d.get('tarikh');if(t){var p=t.split('-');t=p[2]+'/'+p[1]+'/'+p[0]}
-    var m='Hi HN Pixel! Saya nak tempah jurugambar.\n\nNama: '+d.get('nama')+'\nTarikh: '+t+'\nAcara: '+d.get('jenis')+'\nLokasi: '+d.get('lokasi')+(d.get('nota')?'\nNota: '+d.get('nota'):'');
+    var en=window.LANG==='en',sel=f.querySelector('select');var m=(en?'Hi HN Pixel! I\'d like to book you.\n\nName: ':'Hi HN Pixel! Saya nak tempah jurugambar.\n\nNama: ')+d.get('nama')+(en?'\nDate: ':'\nTarikh: ')+t+(en?'\nEvent: ':'\nAcara: ')+sel.options[sel.selectedIndex].text+(en?'\nVenue: ':'\nLokasi: ')+d.get('lokasi')+(d.get('nota')?(en?'\nNotes: ':'\nNota: ')+d.get('nota'):'');
     window.open(wa(m),'_blank','noopener');
   });
 
