@@ -47,7 +47,7 @@ nav{display:flex;align-items:center;justify-content:space-between;height:64px}
 .tag{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
 .tag::before{content:"";width:8px;height:8px;background:var(--acc);border-radius:50%;box-shadow:0 0 0 0 rgba(143,134,255,.7);animation:rec 1.6s infinite}
 @keyframes rec{70%{box-shadow:0 0 0 10px rgba(143,134,255,0)}100%{box-shadow:0 0 0 0 rgba(143,134,255,0)}}
-.hero h1{font-size:clamp(54px,14vw,148px)}
+.hero h1{font-size:clamp(54px,13vw,124px)}
 .hero h1 em{font-style:normal;color:var(--acc)}
 .hero p.lead{max-width:540px;color:#D4D8DD;font-size:17px;margin-top:18px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
@@ -78,9 +78,9 @@ section{padding:76px 0}
 .filters::-webkit-scrollbar{display:none}
 .filters button{flex:none;font:600 14px Inter,sans-serif;color:var(--mute);background:var(--card);border:1px solid var(--line);padding:10px 16px;border-radius:999px;cursor:pointer}
 .filters button.on{background:var(--ink);color:#0B0C0E;border-color:var(--ink)}
-.grid{columns:2;column-gap:10px}
-.ph{break-inside:avoid;margin-bottom:10px;position:relative;border-radius:12px;overflow:hidden;cursor:zoom-in;background:var(--card)}
-.ph img{width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .3s}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.ph{position:relative;aspect-ratio:4/5;border-radius:12px;overflow:hidden;cursor:zoom-in;background:var(--card)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .3s}
 .ph:hover img{transform:scale(1.04)}
 .ph figcaption{position:absolute;left:10px;bottom:10px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(11,12,14,.72);backdrop-filter:blur(6px);padding:5px 9px;border-radius:6px}
 .ph.hide{display:none}
@@ -175,13 +175,13 @@ footer a{color:var(--ink);font-weight:600}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
 @media(min-width:720px){
-  .grid{columns:3;column-gap:12px}.ph{margin-bottom:12px}
+  .grid{grid-template-columns:repeat(3,1fr);gap:12px}
   .svc{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:repeat(4,1fr);gap:22px}
   .row2{grid-template-columns:1fr 1fr}
 }
 @media(min-width:960px){
-  .links{display:flex}
+  .links{display:flex}.grid{grid-template-columns:repeat(4,1fr)}
   .hero .wrap{padding-bottom:70px}
   .svc{grid-template-columns:repeat(3,1fr)}
   .pk{grid-template-columns:repeat(3,1fr);align-items:stretch}
@@ -213,7 +213,7 @@ footer a{color:var(--ink);font-weight:600}
   <img class="bg" src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=2000&q=75" alt="Perlawanan bola sepak waktu malam di bawah lampu stadium" fetchpriority="high">
   <div class="wrap">
     <div class="tag">Sport &amp; Event Photographer</div>
-    <h1 class="disp">Detik tu <em>laju.</em><br>Gambar kami lagi laju.</h1>
+    <h1 class="disp">Detik tu <em>laju.</em><br>Shutter saya lagi laju.</h1>
     <p class="lead">Jurugambar sukan dan event freelance di Bangi, Kajang &amp; Putrajaya. Bola sepak, ragbi, larian dan event, dirakam tajam dari tepi padang.</p>
     <div class="cta">
       <a class="btn btn-wa" href="#" data-wa="Hi HN Pixel! Saya nak tanya tentang tempahan jurugambar untuk acara saya."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.6.9 3.5.7a3 3 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.2-.6-.4M12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.5-8.5"/></svg>WhatsApp HN Pixel</a>
