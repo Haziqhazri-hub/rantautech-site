@@ -1,502 +1,493 @@
 <!DOCTYPE html>
-<html lang="ms">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HN Pixel · Jurugambar Sukan &amp; Event · Bangi, Kajang, Putrajaya</title>
-<meta name="description" content="HN Pixel: jurugambar sukan dan event freelance di Bangi, Kajang dan Putrajaya. Bola sepak, ragbi, larian dan event. Liputan Lembah Klang dan outstation.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HN Pixel · Sport & Event Photographer · Bangi, Kajang, Putrajaya</title>
+<meta name="description" content="HN Pixel: freelance sport and event photographer in Bangi, Kajang and Putrajaya. Football, rugby, runs and events. Covering the Klang Valley and outstation.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0B0C0E">
-<link rel="apple-touch-icon" href="img/logo.png"><link rel="icon" type="image/png" href="img/logo.png"><link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0C0E'/%3E%3Crect x='8' y='8' width='7' height='7' fill='%23D7FF3A'/%3E%3Crect x='17' y='17' width='7' height='7' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#F3F2EE">
+<link rel="icon" type="image/png" href="img/logo.png"><link rel="apple-touch-icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Yellowtail&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0B0C0E;--bg2:#121418;--card:#16191E;--line:#252A31;--ink:#F4F5F2;--mute:#9AA1AB;--acc:#8F86FF;--accD:#5B6CFF;--brand:#2A45A8;--brand2:#6A4FB8;--wa:#25D366}
+:root{--bg:#F3F2EE;--paper:#FBFAF7;--ink:#0E1330;--ink2:#3B4160;--mute:#737891;--line:rgba(14,19,48,.1);--b1:#2A45A8;--b2:#6A4FB8;--grad:linear-gradient(135deg,#2A45A8,#6A4FB8);--wa:#25D366;--r:14px}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth}
-body{font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased;position:relative}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+ background:
+ radial-gradient(900px 600px at 105% -5%,rgba(106,79,184,.13),transparent 60%),
+ radial-gradient(800px 600px at -10% 35%,rgba(42,69,168,.10),transparent 60%),
+ radial-gradient(700px 500px at 90% 100%,rgba(42,69,168,.08),transparent 60%),
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='2' cy='2' r='1' fill='%230E1330' fill-opacity='.07'/%3E%3C/svg%3E"),
+ var(--bg)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;mix-blend-mode:multiply;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.05 0 0 0 0 0.07 0 0 0 0 0.19 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.disp{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
-
-/* preview bar */
-.pbar{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;font-size:13px;font-weight:600;text-align:center;padding:8px 14px;line-height:1.4}
-.pbar a{text-decoration:underline}
-
-/* nav */
-header{position:sticky;top:0;z-index:50;background:rgba(11,12,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
-nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{display:flex;align-items:center;gap:10px}.logo img{width:40px;height:40px;border-radius:50%;background:#fff}
-.logo .px{display:grid;grid-template-columns:repeat(2,9px);gap:2px}
-.logo .px i{width:9px;height:9px;background:#fff}
-.logo .px i:first-child{background:var(--acc)}.logo .px i:last-child{background:var(--acc)}
-.logo b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:24px;letter-spacing:.04em}
-.logo b span{color:var(--acc)}.ph .own{position:absolute;top:10px;right:10px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:linear-gradient(135deg,var(--accD),var(--brand2));color:#fff;padding:4px 8px;border-radius:6px}
-.links{display:none;gap:28px;font-size:14.5px;font-weight:500;color:var(--mute)}
-.links a:hover{color:var(--ink)}
-.nbtn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--accD),var(--brand2));color:#fff;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px}
-
-.lang{display:inline-flex;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:3px;gap:2px}
-.lang button{font:700 12.5px Inter,sans-serif;color:var(--mute);background:none;border:0;padding:6px 10px;border-radius:999px;cursor:pointer;letter-spacing:.04em}
-.lang button.on{background:#fff;color:#0B0C0E}
+button{font-family:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.disp{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.98}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--b1)}
+.bar{width:34px;height:3px;border-radius:3px;background:var(--grad);margin:14px 0 18px}
+.script{font-family:Yellowtail,cursive;font-weight:400}
+.pbar{background:var(--ink);color:#E6E8F2;font-size:12.5px;text-align:center;padding:7px 14px;line-height:1.45}
+.pbar b{color:#fff}.pbar a{text-decoration:underline;color:#fff}
+header{position:sticky;top:0;z-index:60;background:rgba(243,242,238,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo img{width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(14,19,48,.12)}
+.logo b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.06em;line-height:1;display:block}
+.logo small{display:block;font-size:9.5px;letter-spacing:.32em;color:var(--mute);font-weight:600;margin-top:3px}
+.links{display:none;gap:30px;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.links a{position:relative;padding:6px 0;color:var(--ink2)}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--grad);transform:scaleX(0);transition:transform .25s}
+.links a:hover::after{transform:scaleX(1)}
 .nr{display:flex;align-items:center;gap:10px}
-@media(max-width:420px){.logo b{font-size:20px}.logo img{width:34px;height:34px}.nbtn{padding:9px 12px;font-size:13px}.lang button{padding:6px 8px}.nr{gap:6px}}
-/* hero */
-.hero{position:relative;min-height:calc(100svh - 100px);display:flex;align-items:flex-end;overflow:hidden}
-.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(1.04);animation:zoom 14s ease-out forwards}
-@keyframes zoom{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,12,14,.25) 0%,rgba(11,12,14,.15) 35%,rgba(11,12,14,.85) 78%,var(--bg) 100%)}
-.hero .wrap{position:relative;z-index:2;padding-bottom:48px;width:100%}
-.tag{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
-.tag::before{content:"";width:8px;height:8px;background:var(--acc);border-radius:50%;box-shadow:0 0 0 0 rgba(143,134,255,.7);animation:rec 1.6s infinite}
-@keyframes rec{70%{box-shadow:0 0 0 10px rgba(143,134,255,0)}100%{box-shadow:0 0 0 0 rgba(143,134,255,0)}}
-.hero h1{font-size:clamp(54px,13vw,124px)}
-.hero h1 em{font-style:normal;color:var(--acc)}
-.hero p.lead{max-width:540px;color:#D4D8DD;font-size:17px;margin-top:18px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:14px;font-weight:700;font-size:16px;border:0;cursor:pointer;font-family:inherit;transition:transform .15s}
+.lang{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{font-size:12px;font-weight:700;color:var(--mute);background:none;border:0;padding:6px 10px;border-radius:999px;cursor:pointer;letter-spacing:.04em}
+.lang button.on{background:var(--ink);color:#fff}
+.ig-ic{display:none;width:38px;height:38px;border-radius:50%;place-items:center;border:1px solid var(--line);background:#fff}
+.ig-ic svg{width:18px;height:18px}
+.nbtn{display:inline-flex;align-items:center;gap:8px;background:var(--grad);color:#fff;font-weight:700;font-size:13.5px;padding:10px 16px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px -10px rgba(42,69,168,.8)}
+.hero{position:relative;overflow:hidden;background:#d9d7cf}
+.hero .ph{position:absolute;inset:0}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:70% 30%;animation:kb 18s ease-out forwards}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(243,242,238,0) 25%,rgba(243,242,238,.75) 55%,var(--bg) 90%)}
+.hero .wrap{position:relative;z-index:2;min-height:calc(100svh - 110px);display:flex;flex-direction:column;justify-content:flex-end;padding-top:240px;padding-bottom:40px}
+.hero h1{font-size:clamp(56px,15vw,124px);margin-top:10px}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{max-width:440px;color:var(--ink2);font-size:16.5px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;border:0;cursor:pointer;transition:transform .15s,box-shadow .2s}
 .btn:active{transform:scale(.97)}
-.btn-wa{background:var(--wa);color:#04210d}
-.btn-o{background:rgba(255,255,255,.08);color:var(--ink);border:1px solid rgba(255,255,255,.18)}
-.btn svg{width:20px;height:20px;flex:none}
-.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;font-size:13.5px;color:var(--mute)}
-.meta span{display:flex;align-items:center;gap:7px}
-.meta span::before{content:"";width:5px;height:5px;background:var(--acc)}
-
-/* ticker */
-.ticker{border-block:1px solid var(--line);overflow:hidden;background:var(--bg2)}
-.ticker div{display:flex;width:max-content;animation:tick 30s linear infinite}
-.ticker span{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:22px;letter-spacing:.04em;padding:14px 22px;color:#3C424B;white-space:nowrap}
-.ticker span:nth-child(odd){color:var(--ink)}
-@keyframes tick{to{transform:translateX(-50%)}}
-
-section{padding:76px 0}
-.head{display:flex;flex-direction:column;gap:10px;margin-bottom:30px}
-.head small{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-.head h2{font-size:clamp(40px,9vw,72px)}
-.head p{color:var(--mute);max-width:560px}
-
-/* gallery */
-.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:22px;scrollbar-width:none}
-.filters::-webkit-scrollbar{display:none}
-.filters button{flex:none;font:600 14px Inter,sans-serif;color:var(--mute);background:var(--card);border:1px solid var(--line);padding:10px 16px;border-radius:999px;cursor:pointer}
-.filters button.on{background:var(--ink);color:#0B0C0E;border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.ph{position:relative;aspect-ratio:4/5;border-radius:12px;overflow:hidden;cursor:zoom-in;background:var(--card)}
-.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .3s}
-.ph:hover img{transform:scale(1.04)}
-.ph figcaption{position:absolute;left:10px;bottom:10px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(11,12,14,.72);backdrop-filter:blur(6px);padding:5px 9px;border-radius:6px}
-.ph.hide{display:none}
-.gnote{margin-top:14px;font-size:13px;color:var(--mute);display:flex;gap:8px;align-items:flex-start}
-.gnote b{color:var(--acc)}
-
-/* lightbox */
-.lb{position:fixed;inset:0;z-index:200;background:rgba(5,6,8,.95);display:none;align-items:center;justify-content:center;padding:16px}
-.lb.on{display:flex}
-.lb img{max-height:86vh;max-width:100%;border-radius:8px;object-fit:contain}
-.lb button{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
-.lb .x{top:16px;right:16px}.lb .pv{left:12px;top:50%;transform:translateY(-50%)}.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
-
-/* services */
-.svc{display:grid;gap:12px}
-.s{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;position:relative;overflow:hidden}
-.s .n{font-family:Anton,Impact,sans-serif;font-size:15px;color:var(--acc);letter-spacing:.06em}
-.s h3{font-size:20px;margin:10px 0 6px;letter-spacing:-.01em}
-.s p{color:var(--mute);font-size:15px}
-
-/* packages */
+.btn-p{background:var(--grad);color:#fff;box-shadow:0 14px 30px -14px rgba(42,69,168,.9)}
+.btn-o{background:rgba(255,255,255,.7);color:var(--ink);border:1.5px solid var(--ink)}
+.btn-wa{background:var(--wa);color:#05290f}
+.btn svg{width:18px;height:18px;flex:none}
+.based{position:absolute;right:90px;bottom:50px;z-index:2;text-align:right;display:none}
+.based small{display:block;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5);line-height:1.7}
+.based .script{font-size:54px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.4);display:block;margin-top:4px;transform:rotate(-6deg)}
+.social{position:absolute;right:28px;top:50%;transform:translateY(-50%);z-index:2;display:none;flex-direction:column;align-items:center;gap:16px}
+.social::before,.social::after{content:"";width:1px;height:70px;background:rgba(255,255,255,.7)}
+.social a{width:34px;height:34px;display:grid;place-items:center;color:#fff;border-radius:50%;background:rgba(255,255,255,.15);backdrop-filter:blur(6px)}
+.social svg{width:16px;height:16px}
+section{padding:72px 0}
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:26px}
+.shead h2{font-size:clamp(26px,5vw,34px);letter-spacing:.02em}
+.more{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;cursor:pointer;background:none;border:0;color:var(--ink)}
+.more i{width:28px;height:28px;border-radius:50%;background:var(--grad);display:grid;place-items:center;color:#fff;font-style:normal;transition:transform .2s}
+.more:hover i{transform:translateX(3px)}
+.tiles{display:grid;grid-auto-flow:column;grid-auto-columns:72%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin:0 -20px;padding-left:20px;padding-right:20px;scrollbar-width:none}
+.tiles::-webkit-scrollbar{display:none}
+.tile{position:relative;aspect-ratio:3/4;border-radius:var(--r);overflow:hidden;scroll-snap-align:start;cursor:pointer;background:#ccc;border:0;text-align:left;color:#fff;isolation:isolate;box-shadow:0 20px 40px -26px rgba(14,19,48,.6)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(8,10,28,.85))}
+.tile:hover img{transform:scale(1.07)}
+.tile .tt{position:absolute;left:16px;right:16px;bottom:16px}
+.tile b{display:block;font-size:14px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.tile .tt span{display:flex;align-items:center;gap:6px;font-size:12.5px;opacity:.85;margin-top:4px}
+.tile .cnt{position:absolute;top:12px;left:12px;font-size:11px;font-weight:700;background:rgba(255,255,255,.2);backdrop-filter:blur(8px);padding:4px 9px;border-radius:999px;letter-spacing:.04em}
+.tile.real .cnt{background:var(--grad)}
+.about{background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.2));border-block:1px solid var(--line);position:relative}
+.ab{display:grid;gap:44px;align-items:center}
+.collage{position:relative;height:430px;max-width:480px;width:100%;margin:0 auto}
+.collage .c{position:absolute;border-radius:10px;overflow:hidden;box-shadow:0 24px 44px -22px rgba(14,19,48,.55);border:5px solid #fff}
+.collage .c img{width:100%;height:100%;object-fit:cover}
+.c1{left:12%;top:0;width:58%;height:52%}
+.c2{left:0;bottom:6%;width:44%;height:36%}
+.c3{right:0;bottom:0;width:50%;height:56%;filter:grayscale(1)}
+.dots{position:absolute;left:0;top:4%;width:70px;height:70px;background:radial-gradient(var(--b1) 1.4px,transparent 1.6px) 0 0/12px 12px;opacity:.45}
+.badge{position:absolute;right:6%;top:8%;width:96px;height:96px;border-radius:50%;background:#fff;box-shadow:0 10px 30px -12px rgba(14,19,48,.4);display:grid;place-items:center}
+.badge svg.ring{position:absolute;inset:0;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.badge .cam{width:30px;height:30px;color:var(--b1)}
+.sig{position:absolute;left:22%;bottom:-14px;font-size:44px;color:var(--b2);transform:rotate(-8deg)}
+.ab h2{font-size:clamp(34px,7vw,48px)}
+.ab p{color:var(--ink2);max-width:520px;margin-bottom:12px}
+.stats{display:flex;flex-wrap:wrap;gap:22px 34px;margin:26px 0}
+.stat{display:flex;gap:12px;align-items:center}
+.stat svg{width:34px;height:34px;color:var(--b1);flex:none}
+.stat b{display:block;font-size:26px;font-weight:600;font-family:Georgia,serif;line-height:1}
+.stat small{font-size:12px;color:var(--mute)}
+.vert{display:none;position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:30px;color:var(--ink2);opacity:.75}
+.hl{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px;scrollbar-width:none}
+.hl::-webkit-scrollbar{display:none}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;scroll-snap-align:start;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;cursor:pointer;text-align:left;color:inherit;padding:0;font:inherit}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -24px rgba(14,19,48,.45)}
+.card .im{aspect-ratio:16/10;position:relative;width:100%}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.card .tg{position:absolute;left:12px;bottom:-10px;background:var(--grad);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 8px;border-radius:4px}
+.card .bd{padding:22px 16px 16px}
+.card h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:18px;line-height:1.25}
+.card p{font-size:13px;color:var(--mute);margin-top:8px}
 .pk{display:grid;gap:14px}
-.p{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
-.p.hot{background:linear-gradient(180deg,#1A1C3A,var(--card) 60%);border-color:var(--acc);position:relative}
-.p.hot::before{content:"Paling dipilih";position:absolute;top:-12px;left:22px;background:linear-gradient(135deg,var(--accD),var(--brand2));color:#fff;font-size:12px;font-weight:800;padding:4px 11px;border-radius:999px}
-.p h3{font-size:19px}
-.p .dur{color:var(--mute);font-size:14px}
-.price{display:flex;align-items:baseline;gap:8px;margin:18px 0 4px}
-.price b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:48px;line-height:1}
-.price small{color:var(--mute);font-size:14px}
-.ph-tag{display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:700;color:#FFB547;background:rgba(255,181,71,.1);border:1px dashed rgba(255,181,71,.5);padding:3px 9px;border-radius:6px;margin-bottom:16px}
-.p ul{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:22px;flex:1}
-.p li{display:flex;gap:10px;font-size:15px;color:#D4D8DD}
-.p li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
-.p .btn{width:100%}
-.pnote{margin-top:16px;font-size:13.5px;color:var(--mute)}
-
-html[lang=en] .p.hot::before{content:"Most popular"}
-/* steps */
-.steps{display:grid;gap:12px;counter-reset:st}
-.st{border-top:2px solid var(--line);padding-top:18px}
-.st::before{counter-increment:st;content:"0" counter(st);font-family:Anton,Impact,sans-serif;font-size:40px;color:var(--acc);display:block;line-height:1;margin-bottom:10px}
-.st h3{font-size:18px;margin-bottom:4px}
-.st p{color:var(--mute);font-size:15px}
-
-/* about */
-.about{display:grid;gap:28px;align-items:center}
-.about .img{border-radius:22px;overflow:hidden;aspect-ratio:4/5;position:relative;background:var(--card)}
-.about .img img{width:100%;height:100%;object-fit:cover}
-.about .img span{position:absolute;left:14px;bottom:14px;font-size:12px;font-weight:700;background:rgba(11,12,14,.75);padding:6px 10px;border-radius:8px}
-.about h2{font-size:clamp(40px,8vw,64px);margin:10px 0 16px}
-.about p{color:#C9CED4;margin-bottom:14px}
-.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.areas span{font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--card);padding:8px 14px;border-radius:999px}
-.areas span.out{border-color:var(--acc);color:var(--acc)}
-.ig{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--acc);padding-bottom:3px}
-
-/* booking */
-.book{background:var(--bg2);border-block:1px solid var(--line)}
+.p{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:center;position:relative}
+.p.hot{border:1.5px solid transparent;background:linear-gradient(var(--paper),var(--paper)) padding-box,var(--grad) border-box}
+.p h3{font-size:17px}
+.p .d{grid-column:1;font-size:13.5px;color:var(--mute)}
+.p .pr{grid-row:1/3;grid-column:2;text-align:right}
+.p .pr b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;display:block;line-height:1}
+.p .pr small{font-size:11px;font-weight:700;color:#B4690E;background:#FFF1DC;padding:2px 7px;border-radius:5px;display:inline-block;margin-top:6px}
+.p ul{grid-column:1/-1;list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.p li{font-size:12.5px;background:var(--bg);border:1px solid var(--line);padding:4px 10px;border-radius:999px;color:var(--ink2)}
+.p .hotb{position:absolute;top:-10px;right:16px;background:var(--grad);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
 .bk{display:grid;gap:30px}
-form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;gap:14px}
-label{display:grid;gap:6px;font-size:13.5px;font-weight:600;color:var(--mute)}
-input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 14px;width:100%}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
-textarea{min-height:90px;resize:vertical}
+form{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:14px;box-shadow:0 30px 60px -40px rgba(14,19,48,.45)}
+form h3{font-size:20px}
+label{display:grid;gap:6px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px 14px;width:100%;letter-spacing:0;text-transform:none}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--b1);outline-offset:1px}
+textarea{min-height:84px;resize:vertical}
 .row2{display:grid;gap:14px}
-form .btn{width:100%;margin-top:4px}
-.fine{font-size:12.5px;color:var(--mute);text-align:center}
-
-/* faq */
-details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--acc);font-size:24px;line-height:1;transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{color:var(--mute);margin-top:10px}
-
-/* final cta */
-.final{position:relative;overflow:hidden;text-align:center;padding:100px 0}
-.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
-.final .wrap{position:relative}
-.final h2{font-size:clamp(46px,11vw,110px)}
-.final h2 em{font-style:normal;color:var(--acc)}
-.final p{color:#C9CED4;margin:16px auto 26px;max-width:480px}
-footer{border-top:1px solid var(--line);padding:28px 0 100px;font-size:13.5px;color:var(--mute)}
-footer .wrap{display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center}
-footer a{color:var(--ink);font-weight:600}
-.fab{position:fixed;right:16px;bottom:16px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6)}
+form .btn{width:100%}
+.fine{font-size:12px;color:var(--mute);text-align:center}
+.igs{background:rgba(255,255,255,.5);border-block:1px solid var(--line);padding:0}
+.igw{display:grid}
+.igt{display:flex;align-items:center;gap:14px;padding:22px 20px}
+.igt svg{width:30px;height:30px;flex:none}
+.igt b{display:block;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;line-height:1.35}
+.igt small{color:var(--mute);font-weight:600}
+.igr{display:grid;grid-template-columns:repeat(5,1fr)}
+.igr a{aspect-ratio:1;overflow:hidden;position:relative}
+.igr img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.igr a:hover img{transform:scale(1.08)}
+footer{padding:46px 0 110px;font-size:13.5px;color:var(--ink2)}
+.ft{display:grid;gap:28px}
+.ft h4{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.ft ul{list-style:none;display:grid;gap:6px}
+.ft a:hover{color:var(--b1)}
+.copy{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;font-size:12.5px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.copy a{color:var(--ink);font-weight:600}
+.fab{position:fixed;right:16px;bottom:16px;z-index:55;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7)}
 .fab svg{width:30px;height:30px}
-
-.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.sheet{position:fixed;inset:0;z-index:100;background:var(--bg);transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s .45s;display:flex;flex-direction:column;visibility:hidden}
+.sheet.on{transform:none;visibility:visible;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.sheet::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(700px 400px at 100% 0,rgba(106,79,184,.12),transparent 60%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='2' cy='2' r='1' fill='%230E1330' fill-opacity='.07'/%3E%3C/svg%3E")}
+.sh{background:rgba(243,242,238,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);flex:none}
+.sh .wrap{display:flex;align-items:center;gap:12px;height:62px}
+.back{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer;flex:none;color:var(--ink)}
+.back svg{width:20px;height:20px}
+.sh h2{font-size:24px;letter-spacing:.03em;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sh .n{font-size:12px;font-weight:700;color:var(--mute);letter-spacing:.06em;white-space:nowrap}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 20px 12px;scrollbar-width:none;max-width:1200px;margin:0 auto;width:100%}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;font-size:13px;font-weight:700;color:var(--ink2);background:#fff;border:1px solid var(--line);padding:9px 15px;border-radius:999px;cursor:pointer}
+.chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sbody{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.sintro{max-width:1200px;margin:0 auto;padding:16px 20px 16px;color:var(--ink2);font-size:14.5px}
+.masonry{columns:2;column-gap:8px;max-width:1200px;margin:0 auto;padding:0 12px 120px}
+.mi{break-inside:avoid;margin-bottom:8px;border-radius:10px;overflow:hidden;position:relative;cursor:zoom-in;background:#e2e0d8;opacity:0;transform:translateY(14px);animation:up .5s forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.mi img{width:100%;height:auto;transition:transform .5s}
+.mi:hover img{transform:scale(1.04)}
+.mi .own{position:absolute;top:8px;left:8px;background:var(--grad);color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:5px}
+.sfoot{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:3;width:max-content;max-width:calc(100% - 32px)}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(8,10,24,.97);display:none;flex-direction:column;color:#fff}
+.lb.on{display:flex}
+.lbt{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;font-size:13px;font-weight:600;gap:10px}
+.lbt button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:20px;cursor:pointer;flex:none}
+.stage{flex:1;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:0 8px;min-height:0}
+.stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px;transition:transform .25s,opacity .25s;user-select:none;-webkit-user-drag:none}
+.navb{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:26px;cursor:pointer;display:block}
+@media(max-width:999px){.navb{width:40px;height:40px;font-size:22px;background:rgba(0,0,0,.35)}.navb.pv{left:8px}.navb.nx{right:8px}}
+.navb.pv{left:16px}.navb.nx{right:16px}
+.thumbs{display:flex;gap:6px;overflow-x:auto;padding:10px 16px calc(14px + env(safe-area-inset-bottom));scrollbar-width:none;flex:none}
+.thumbs::-webkit-scrollbar{display:none}
+.thumbs img{width:54px;height:54px;object-fit:cover;border-radius:6px;opacity:.45;cursor:pointer;flex:none;border:2px solid transparent}
+.thumbs img.on{opacity:1;border-color:#fff}
+.hint{font-size:11.5px;color:rgba(255,255,255,.6);text-align:center;padding-top:8px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.mi{opacity:1;transform:none}}
+@media(max-width:420px){.logo small{display:none}.logo b{font-size:19px}.logo img{width:34px;height:34px}.nbtn{padding:9px 12px;font-size:12.5px}.lang button{padding:6px 8px}.nr{gap:6px}}
 @media(min-width:720px){
-  .grid{grid-template-columns:repeat(3,1fr);gap:12px}
-  .svc{grid-template-columns:repeat(2,1fr)}
-  .steps{grid-template-columns:repeat(4,1fr);gap:22px}
-  .row2{grid-template-columns:1fr 1fr}
+ .tiles{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-auto-columns:auto;overflow:visible;margin:0;padding:0}
+ .hl{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-auto-columns:auto;overflow:visible;margin:0;padding:0}
+ .row2{grid-template-columns:1fr 1fr}
+ .masonry{columns:3;column-gap:12px;padding:0 20px 120px}.mi{margin-bottom:12px}
+ .igw{grid-template-columns:300px 1fr;align-items:center}
+ .ft{grid-template-columns:1.4fr 1fr 1fr 1.2fr}
 }
-@media(min-width:960px){
-  .links{display:flex}.grid{grid-template-columns:repeat(4,1fr)}
-  .hero .wrap{padding-bottom:70px}
-  .svc{grid-template-columns:repeat(3,1fr)}
-  .pk{grid-template-columns:repeat(3,1fr);align-items:stretch}
-  .about{grid-template-columns:.9fr 1.1fr;gap:60px}
-  .bk{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
-  .head{flex-direction:row;justify-content:space-between;align-items:flex-end}
-  .head>div{display:flex;flex-direction:column;gap:10px}
-  section{padding:110px 0}
-  footer{padding-bottom:30px}
+@media(min-width:1000px){
+ .links{display:flex}.ig-ic{display:grid}
+ .hero .ph::after{background:linear-gradient(90deg,var(--bg) 0%,rgba(243,242,238,.94) 28%,rgba(243,242,238,.45) 50%,rgba(243,242,238,0) 68%)}
+ .hero .wrap{justify-content:center;padding-top:60px;padding-bottom:60px;min-height:640px}
+ .hero h1{font-size:104px}
+ .social{display:flex}.based{display:block}
+ .ab{grid-template-columns:1fr 1.1fr;gap:70px}
+ .collage{height:480px}
+ .vert{display:block}
+ .bk{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+ .masonry{columns:4}
+ .navb{display:block}
+ section{padding:96px 0}
+ footer{padding-bottom:40px}
+ .stage{padding:0 80px}
 }
 </style>
 </head>
 <body>
 
-<div class="pbar">👋 Preview website untuk <b>HN Pixel</b> oleh <a href="https://rantautech.my" target="_blank" rel="noopener">Rantau Tech</a>. Harga di sini contoh sahaja. Sebahagian gambar ialah gambar stok sementara, akan diganti dengan foto HN Pixel.</div>
+<div class="pbar" data-t="pbar"></div>
 
 <header>
-  <div class="wrap">
-    <nav>
-      <a href="#top" class="logo" aria-label="HN Pixel"><img src="img/logo.png" alt="Logo HN Pixel" width="40" height="40"><b>HN <span>PIXEL</span></b></a>
-      <div class="links"><a href="#portfolio">Portfolio</a><a href="#servis">Servis</a><a href="#pakej">Pakej</a><a href="#tentang">Tentang</a><a href="#faq">FAQ</a></div>
-      <div class="nr"><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="ms">BM</button></div><a href="#tempah" class="nbtn">Tempah tarikh</a></div>
-    </nav>
+ <div class="wrap"><nav>
+  <a href="#top" class="logo" aria-label="HN Pixel"><img src="img/logo.png" alt="HN Pixel logo" width="40" height="40"><span><b>HN PIXEL</b><small>PHOTOGRAPHY</small></span></a>
+  <div class="links"><a href="#work" data-t="nWork">Portfolio</a><a href="#about" data-t="nAbout">About</a><a href="#highlights" data-t="nHl">Highlights</a><a href="#book" data-t="nPk">Packages</a><a href="#book" data-t="nContact">Contact</a></div>
+  <div class="nr">
+   <a class="ig-ic" href="https://www.instagram.com/hn.pixel/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+   <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="ms">BM</button></div>
+   <a href="#book" class="nbtn" data-t="nBook">Book a date</a>
   </div>
+ </nav></div>
 </header>
 
 <main id="top">
 <section class="hero" style="padding:0">
-  <img class="bg" src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=2000&q=75" alt="Perlawanan bola sepak waktu malam di bawah lampu stadium" fetchpriority="high">
-  <div class="wrap">
-    <div class="tag">Sport &amp; Event Photographer</div>
-    <h1 class="disp">Detik tu <em>laju.</em><br>Shutter saya lagi laju.</h1>
-    <p class="lead">Jurugambar sukan dan event freelance di Bangi, Kajang &amp; Putrajaya. Bola sepak, ragbi, larian dan event, dirakam tajam dari tepi padang.</p>
-    <div class="cta">
-      <a class="btn btn-wa" href="#" data-wa="Hi HN Pixel! Saya nak tanya tentang tempahan jurugambar untuk acara saya."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.6.9 3.5.7a3 3 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.2-.6-.4M12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.5-8.5"/></svg>WhatsApp HN Pixel</a>
-      <a class="btn btn-o" href="#portfolio">Lihat portfolio</a>
-    </div>
-    <div class="meta"><span>Bangi · Kajang · Putrajaya</span><span>Seluruh Lembah Klang</span><span>Outstation boleh</span></div>
+ <div class="ph"><img src="https://images.unsplash.com/photo-1512299286776-c18be8ed6a1a?auto=format&fit=crop&w=2000&q=75" alt="" fetchpriority="high"></div>
+ <div class="social">
+  <a href="https://www.instagram.com/hn.pixel/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+  <a href="#" data-wa="hero" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.5 11.5 0 0 1-4.6-4.1c-.3-.5-1-1.5-1-2.8s.7-2 1-2.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg></a>
+ </div>
+ <div class="wrap">
+  <div class="eyebrow" data-t="hey">Hey, I'm Hisyam</div>
+  <h1 class="disp" data-t="h1">Capturing<br><span>the game</span></h1>
+  <div class="bar"></div>
+  <p class="lead" data-t="lead"></p>
+  <div class="cta">
+   <a class="btn btn-p" href="#work"><span data-t="ctaP">View portfolio</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <a class="btn btn-o" href="#" data-wa="hero" data-t="ctaB">Book on WhatsApp</a>
   </div>
+ </div>
+ <div class="based"><small data-t="based1">Based in</small><small>Bangi · Kajang · Putrajaya</small><span class="script">Hisyam</span></div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div>
-  <span>Bola Sepak</span><span>Ragbi</span><span>Futsal</span><span>Larian</span><span>Event Korporat</span><span>Kejohanan</span><span>Potret Pasukan</span><span>Hari Sukan</span>
-  <span>Bola Sepak</span><span>Ragbi</span><span>Futsal</span><span>Larian</span><span>Event Korporat</span><span>Kejohanan</span><span>Potret Pasukan</span><span>Hari Sukan</span>
-</div></div>
-
-<section id="portfolio">
-  <div class="wrap">
-    <div class="head rv"><div><small>Portfolio</small><h2 class="disp">Dari tepi padang</h2></div><p>Tekan mana-mana gambar untuk lihat besar. Tapis ikut jenis acara.</p></div>
-    <div class="filters" role="tablist">
-      <button class="on" data-f="all">Semua</button>
-      <button data-f="bola">Bola Sepak</button>
-      <button data-f="ragbi">Ragbi</button>
-      <button data-f="event">Event &amp; Larian</button>
-    </div>
-    <div class="grid" id="grid">
-      <figure class="ph" data-c="bola"><img src="img/hn-bola-2.jpg" width="422" height="473" alt="Aksi tendangan akrobatik dalam perlawanan bola sepak"><span class="own">HN Pixel</span><figcaption>Bola Sepak</figcaption></figure>
-      <figure class="ph" data-c="ragbi"><img src="img/hn-ragbi-1.jpg" width="422" height="473" alt="Pemain ragbi menolak lawan sambil memegang bola"><span class="own">HN Pixel</span><figcaption>Ragbi</figcaption></figure>
-      <figure class="ph" data-c="bola"><img src="img/hn-bola-1.jpg" width="422" height="473" alt="Dua pemain bola sepak berebut bola"><span class="own">HN Pixel</span><figcaption>Bola Sepak</figcaption></figure>
-      <figure class="ph" data-c="ragbi"><img src="img/hn-ragbi-2.jpg" width="422" height="473" alt="Pemain ragbi di tepi padang"><span class="own">HN Pixel</span><figcaption>Ragbi</figcaption></figure>
-      <figure class="ph" data-c="ragbi"><img loading="lazy" src="https://images.unsplash.com/photo-1495329356033-eb76e0af9fd9?auto=format&fit=crop&w=900&q=70" width="900" height="601" alt="Lineout ragbi, pemain melompat menangkap bola"><figcaption>Ragbi</figcaption></figure>
-      <figure class="ph" data-c="bola"><img loading="lazy" src="https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?auto=format&fit=crop&w=900&h=1100&q=70" width="900" height="1100" alt="Pemain bola sepak menendang bola, sudut rendah"><figcaption>Bola Sepak</figcaption></figure>
-      <figure class="ph" data-c="event"><img loading="lazy" src="https://images.unsplash.com/photo-1760315972424-1637530daead?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="Peserta larian di jalan raya waktu pagi"><figcaption>Larian</figcaption></figure>
-      <figure class="ph" data-c="bola"><img loading="lazy" src="https://images.unsplash.com/photo-1626248801379-51a0748a5f96?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="Dua pemain bola sepak berlumba mengejar bola"><figcaption>Bola Sepak</figcaption></figure>
-      <figure class="ph" data-c="ragbi"><img loading="lazy" src="https://images.unsplash.com/photo-1512299286776-c18be8ed6a1a?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="Pemain ragbi berlari membawa bola"><figcaption>Ragbi</figcaption></figure>
-      <figure class="ph" data-c="event"><img loading="lazy" src="https://images.unsplash.com/photo-1759674804375-3d0c038a0a6a?auto=format&fit=crop&w=900&h=1200&q=70" width="900" height="1200" alt="Pelari dengan kesan gerakan kabur"><figcaption>Larian</figcaption></figure>
-      <figure class="ph" data-c="bola"><img loading="lazy" src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=900&q=70" width="900" height="503" alt="Tendangan penalti waktu malam"><figcaption>Bola Sepak</figcaption></figure>
-      <figure class="ph" data-c="ragbi"><img loading="lazy" src="https://images.unsplash.com/photo-1480099225005-2513c8947aec?auto=format&fit=crop&w=900&q=70" width="900" height="521" alt="Scrum ragbi dengan debu berterbangan"><figcaption>Ragbi</figcaption></figure>
-      <figure class="ph" data-c="event"><img loading="lazy" src="https://images.unsplash.com/photo-1781029103015-bd978c26df57?auto=format&fit=crop&w=900&q=70" width="900" height="696" alt="Ribuan peserta larian di jalan bandar"><figcaption>Event</figcaption></figure>
-      <figure class="ph" data-c="ragbi"><img loading="lazy" src="https://images.unsplash.com/photo-1779488388336-8b54e9284b02?auto=format&fit=crop&w=900&h=1150&q=70" width="900" height="1150" alt="Pemain ragbi membuat hantaran semasa latihan"><figcaption>Ragbi</figcaption></figure>
-      <figure class="ph" data-c="bola"><img loading="lazy" src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=70" width="900" height="526" alt="Kasut dan bola di atas padang"><figcaption>Bola Sepak</figcaption></figure>
-      <figure class="ph" data-c="bola"><img loading="lazy" src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="Perlawanan bola sepak malam di bawah lampu"><figcaption>Bola Sepak</figcaption></figure>
-    </div>
-    <p class="gnote"><b>●</b> Gambar bertanda “HN Pixel” ialah hasil kerja HN Pixel dari Instagram @hn.pixel. Yang lain gambar stok sementara; dalam website sebenar semuanya diganti dengan foto HN Pixel beresolusi penuh.</p>
-  </div>
+<section id="work">
+ <div class="wrap">
+  <div class="shead rv"><div><h2 class="disp" data-t="exp">Explore my work</h2><div class="bar" style="margin-bottom:0"></div></div><button class="more" data-open="all"><span data-t="viewAll">View all</span><i>→</i></button></div>
+  <div class="tiles" id="tiles"></div>
+ </div>
 </section>
 
-<section id="servis" style="background:var(--bg2);border-block:1px solid var(--line)">
-  <div class="wrap">
-    <div class="head rv"><div><small>Servis</small><h2 class="disp">Apa yang saya rakam</h2></div><p>Dari perlawanan liga tempatan sampai event besar. Fokus pada aksi, emosi dan detik yang orang nak simpan.</p></div>
-    <div class="svc">
-      <div class="s rv"><div class="n">01</div><h3>Bola sepak &amp; futsal</h3><p>Perlawanan liga, kejohanan dan perlawanan persahabatan. Aksi gol, sambutan dan detik penting.</p></div>
-      <div class="s rv"><div class="n">02</div><h3>Ragbi</h3><p>Scrum, tackle, lineout dan try. Ditangkap dengan shutter laju supaya setiap aksi tajam.</p></div>
-      <div class="s rv"><div class="n">03</div><h3>Larian &amp; event sukan</h3><p>Larian amal, marathon dan hari sukan. Gambar peserta di laluan dan garisan penamat.</p></div>
-      <div class="s rv"><div class="n">04</div><h3>Event korporat &amp; komuniti</h3><p>Majlis, pelancaran dan program komuniti. Liputan dari awal sampai akhir.</p></div>
-      <div class="s rv"><div class="n">05</div><h3>Potret pasukan &amp; pemain</h3><p>Gambar rasmi pasukan, potret pemain dan gambar untuk media sosial kelab.</p></div>
-      <div class="s rv"><div class="n">06</div><h3>Kandungan media sosial</h3><p>Gambar sedia untuk posting: highlight perlawanan, matchday dan behind the scenes.</p></div>
-    </div>
+<section class="about" id="about">
+ <div class="wrap ab">
+  <div class="collage rv">
+   <div class="dots"></div>
+   <div class="c c1"><img loading="lazy" src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=700&h=520&q=70" alt=""></div>
+   <div class="c c2"><img loading="lazy" src="https://images.unsplash.com/photo-1529663297269-6d349ec39b57?auto=format&fit=crop&w=520&h=420&q=70" alt=""></div>
+   <div class="c c3"><img loading="lazy" src="https://images.unsplash.com/photo-1676972523246-2ff4125551fb?auto=format&fit=crop&w=600&h=680&q=70" alt=""></div>
+   <div class="badge"><svg class="ring" viewBox="0 0 100 100"><defs><path id="cp" d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0"/></defs><text font-size="9.2" font-weight="700" letter-spacing="2.6" fill="#0E1330"><textPath href="#cp">CAPTURE THE MOMENT • HN PIXEL •</textPath></text></svg><svg class="cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+   <span class="script sig">Hisyam</span>
   </div>
+  <div class="rv">
+   <div class="eyebrow" data-t="abE">About me</div>
+   <h2 class="disp" style="margin-top:10px" data-t="abH">Hi, I'm Hisyam</h2>
+   <div class="bar"></div>
+   <p data-t="ab1"></p>
+   <p data-t="ab2"></p>
+   <div class="stats">
+    <div class="stat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><div><b>375+</b><small data-t="st1">Posts on Instagram</small></div></div>
+    <div class="stat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.7-3.6 3.3-5.5 6.5-5.5s5.8 1.9 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.6.8 2.7 2.5 3 5.2"/></svg><div><b>3.2K+</b><small data-t="st2">Instagram followers</small></div></div>
+    <div class="stat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>KV+</b><small data-t="st3">Klang Valley &amp; outstation</small></div></div>
+   </div>
+   <a class="btn btn-o" href="https://www.instagram.com/hn.pixel/" target="_blank" rel="noopener" data-t="abBtn">Follow @hn.pixel</a>
+  </div>
+ </div>
+ <div class="script vert" data-t="vert">Football. Rugby. Events.</div>
 </section>
 
-<section id="pakej">
-  <div class="wrap">
-    <div class="head rv"><div><small>Pakej</small><h2 class="disp">Pilih liputan anda</h2></div><p>Harga di bawah contoh susunan sahaja. HN Pixel akan tetapkan harga sebenar.</p></div>
-    <div class="pk">
-      <div class="p rv">
-        <h3>Perlawanan</h3><div class="dur">Satu perlawanan / sehingga 2 jam</div>
-        <div class="price"><b>RM XXX</b><small>/ perlawanan</small></div><span class="ph-tag">Harga contoh</span>
-        <ul><li>Liputan satu perlawanan penuh</li><li>Foto terpilih diedit</li><li>Dihantar melalui pautan Google Drive</li><li>Sesuai untuk kelab &amp; pemain</li></ul>
-        <a class="btn btn-o" href="#" data-wa="Hi HN Pixel! Saya berminat dengan pakej Perlawanan. Boleh saya tahu harga dan tarikh kosong?">Tanya pakej ini</a>
-      </div>
-      <div class="p hot rv">
-        <h3>Separuh Hari</h3><div class="dur">Sehingga 4 jam di lokasi</div>
-        <div class="price"><b>RM XXX</b><small>/ sesi</small></div><span class="ph-tag">Harga contoh</span>
-        <ul><li>Liputan beberapa perlawanan atau satu event</li><li>Lebih banyak foto diedit</li><li>Preview foto pilihan lebih awal</li><li>Dihantar melalui pautan Google Drive</li></ul>
-        <a class="btn btn-wa" href="#" data-wa="Hi HN Pixel! Saya berminat dengan pakej Separuh Hari. Boleh saya tahu harga dan tarikh kosong?">Tanya pakej ini</a>
-      </div>
-      <div class="p rv">
-        <h3>Kejohanan / Satu Hari</h3><div class="dur">Sehingga 8 jam, atau ikut jadual kejohanan</div>
-        <div class="price"><b>RM XXX</b><small>/ hari</small></div><span class="ph-tag">Harga contoh</span>
-        <ul><li>Liputan penuh kejohanan atau event</li><li>Foto semua pasukan / peserta</li><li>Gambar majlis penyampaian hadiah</li><li>Outstation boleh dibincang</li></ul>
-        <a class="btn btn-o" href="#" data-wa="Hi HN Pixel! Saya berminat dengan pakej Kejohanan / Satu Hari. Boleh saya tahu harga dan tarikh kosong?">Tanya pakej ini</a>
-      </div>
-    </div>
-    <p class="pnote">Ada acara lain atau nak pakej ikut bajet? WhatsApp sahaja, kita bincang.</p>
+<section id="highlights">
+ <div class="wrap">
+  <div class="shead rv"><div><h2 class="disp" data-t="hlH">Highlights</h2><div class="bar" style="margin-bottom:0"></div></div><a class="more" href="https://www.instagram.com/hn.pixel/" target="_blank" rel="noopener"><span data-t="onIg">On Instagram</span><i>→</i></a></div>
+  <div class="hl">
+   <button class="card rv" data-open="football"><span class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1767916732786-a83902ffc25c?auto=format&fit=crop&w=700&h=440&q=70" alt=""><span class="tg" data-t="cFb">Football</span></span><span class="bd"><h3>MPKJ FC</h3><p data-t="hl1"></p></span></button>
+   <button class="card rv" data-open="rugby"><span class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1495329356033-eb76e0af9fd9?auto=format&fit=crop&w=700&h=440&q=70" alt=""><span class="tg" data-t="cRg">Rugby</span></span><span class="bd"><h3 data-t="hl2h">Rugby season</h3><p data-t="hl2"></p></span></button>
+   <button class="card rv" data-open="runs"><span class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1777788613992-5f2655a97e72?auto=format&fit=crop&w=700&h=440&q=70" alt=""><span class="tg" data-t="cRun">Running</span></span><span class="bd"><h3>KLSCM</h3><p data-t="hl3"></p></span></button>
+   <button class="card rv" data-open="runs"><span class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1783102888206-feedff9b270d?auto=format&fit=crop&w=700&h=440&q=70" alt=""><span class="tg" data-t="cEv">Events</span></span><span class="bd"><h3 data-t="hl4h">Events</h3><p data-t="hl4"></p></span></button>
   </div>
+ </div>
 </section>
 
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv"><div><small>Cara tempah</small><h2 class="disp">Senang je</h2></div></div>
-    <div class="steps">
-      <div class="st rv"><h3>WhatsApp tarikh</h3><p>Beritahu tarikh, lokasi dan jenis acara.</p></div>
-      <div class="st rv"><h3>Sahkan pakej</h3><p>Pilih pakej dan kunci tarikh anda.</p></div>
-      <div class="st rv"><h3>Hari acara</h3><p>Saya datang awal dan rakam dari tepi padang.</p></div>
-      <div class="st rv"><h3>Terima foto</h3><p>Foto diedit dihantar terus melalui pautan.</p></div>
-    </div>
+<section id="book" style="padding-top:20px">
+ <div class="wrap bk">
+  <div class="rv">
+   <div class="eyebrow" data-t="pkE">Packages</div>
+   <h2 class="disp" style="font-size:clamp(34px,7vw,48px);margin-top:10px" data-t="pkH">Book a shoot</h2>
+   <div class="bar"></div>
+   <p style="color:var(--ink2);margin-bottom:22px" data-t="pkS"></p>
+   <div class="pk">
+    <div class="p"><h3 data-t="p1"></h3><div class="pr"><b>RM XXX</b><small data-t="samp"></small></div><div class="d" data-t="p1d"></div><ul><li data-t="p1a"></li><li data-t="gd"></li></ul></div>
+    <div class="p hot"><span class="hotb" data-t="pop"></span><h3 data-t="p2"></h3><div class="pr"><b>RM XXX</b><small data-t="samp"></small></div><div class="d" data-t="p2d"></div><ul><li data-t="p2a"></li><li data-t="p2b"></li><li data-t="gd"></li></ul></div>
+    <div class="p"><h3 data-t="p3"></h3><div class="pr"><b>RM XXX</b><small data-t="samp"></small></div><div class="d" data-t="p3d"></div><ul><li data-t="p3a"></li><li data-t="p3b"></li><li data-t="p3c"></li></ul></div>
+   </div>
   </div>
+  <form id="bf" class="rv">
+   <h3 data-t="fH">Check a date</h3>
+   <div class="row2">
+    <label><span data-t="fN">Name</span><input name="nama" required data-tp="fNp"></label>
+    <label><span data-t="fD">Event date</span><input name="tarikh" type="date" required></label>
+   </div>
+   <label><span data-t="fT">Event type</span>
+    <select name="jenis"><option data-t="o1"></option><option data-t="o2"></option><option data-t="o3"></option><option data-t="o4"></option><option data-t="o5"></option><option data-t="o6"></option></select>
+   </label>
+   <label><span data-t="fL">Venue</span><input name="lokasi" required data-tp="fLp"></label>
+   <label><span data-t="fO">Notes (optional)</span><textarea name="nota" data-tp="fOp"></textarea></label>
+   <button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.5 11.5 0 0 1-4.6-4.1c-.3-.5-1-1.5-1-2.8s.7-2 1-2.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg><span data-t="fS">Send via WhatsApp</span></button>
+   <p class="fine" data-t="fF"></p>
+  </form>
+ </div>
 </section>
 
-<section id="tentang" style="background:var(--bg2);border-block:1px solid var(--line)">
-  <div class="wrap about">
-    <div class="img rv"><img loading="lazy" src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=900&h=1125&q=70" alt="Gambar contoh"><span>Ruang untuk gambar Hisyam di padang</span></div>
-    <div class="rv">
-      <div class="head" style="margin:0"><small>Tentang</small></div>
-      <h2 class="disp">Hai, saya Hisyam.</h2>
-      <p>Saya jurugambar sukan dan event freelance di sebalik HN Pixel, berpangkalan di Bangi. Kebanyakan masa saya di tepi padang, merakam bola sepak dan ragbi, selain event dan larian.</p>
-      <p>Saya suka detik yang berlaku dalam sekelip mata: tackle, gol, sambutan pasukan. Itu yang saya cari dalam setiap perlawanan.</p>
-      <div class="areas"><span>Bangi</span><span>Kajang</span><span>Putrajaya</span><span>Lembah Klang</span><span class="out">+ Outstation</span></div>
-      <a class="ig" href="https://www.instagram.com/hn.pixel/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Ikuti @hn.pixel di Instagram</a>
-    </div>
-  </div>
-</section>
-
-<section id="tempah" class="book" style="border-top:0">
-  <div class="wrap bk">
-    <div class="rv">
-      <div class="head" style="margin-bottom:14px"><small>Tempah</small></div>
-      <h2 class="disp" style="font-size:clamp(40px,9vw,72px)">Kunci tarikh anda</h2>
-      <p style="color:var(--mute);margin-top:14px;max-width:460px">Isi butiran ringkas ni. Bila tekan hantar, WhatsApp akan terbuka dengan mesej siap ditulis. Tarikh hujung minggu cepat penuh, tempah awal.</p>
-      <div class="areas" style="margin-top:24px"><span>Balas dalam WhatsApp</span><span>Tiada borang panjang</span></div>
-    </div>
-    <form id="bf" class="rv">
-      <div class="row2">
-        <label>Nama<input name="nama" required placeholder="Nama anda"></label>
-        <label>Tarikh acara<input name="tarikh" type="date" required></label>
-      </div>
-      <label>Jenis acara
-        <select name="jenis"><option>Perlawanan bola sepak / futsal</option><option>Perlawanan ragbi</option><option>Larian / event sukan</option><option>Event korporat / komuniti</option><option>Potret pasukan</option><option>Lain-lain</option></select>
-      </label>
-      <label>Lokasi<input name="lokasi" required placeholder="Contoh: Stadium Bangi"></label>
-      <label>Nota (pilihan)<textarea name="nota" placeholder="Masa, bilangan perlawanan, apa-apa permintaan"></textarea></label>
-      <button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.6.9 3.5.7a3 3 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.2-.6-.4M12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.5-8.5"/></svg>Hantar melalui WhatsApp</button>
-      <p class="fine">Mesej dihantar terus ke WhatsApp HN Pixel.</p>
-    </form>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap" style="max-width:820px">
-    <div class="head rv"><div><small>FAQ</small><h2 class="disp">Soalan biasa</h2></div></div>
-    <details><summary>Kawasan mana yang HN Pixel cover?</summary><p>Bangi, Kajang dan Putrajaya, serta seluruh Lembah Klang. Acara di luar Lembah Klang (outstation) pun boleh, kos perjalanan dibincang ikut lokasi.</p></details>
-    <details><summary>Berapa lama nak dapat gambar?</summary><p>Tempoh penghantaran bergantung pada pakej dan jumlah gambar. Tanya melalui WhatsApp untuk anggaran tarikh siap.</p></details>
-    <details><summary>Gambar dihantar macam mana?</summary><p>Foto yang telah diedit dihantar melalui pautan dalam talian, senang untuk dimuat turun dan dikongsi.</p></details>
-    <details><summary>Macam mana nak kunci tarikh?</summary><p>WhatsApp tarikh dan lokasi acara. Bila pakej disahkan, tarikh anda dikunci.</p></details>
-  </div>
-</section>
-
-<section class="final">
-  <img loading="lazy" src="https://images.unsplash.com/photo-1495329356033-eb76e0af9fd9?auto=format&fit=crop&w=1800&q=60" alt="">
-  <div class="wrap">
-    <h2 class="disp">Ada game <em>minggu ni?</em></h2>
-    <p>Jangan biar detik terbaik pasukan anda hilang begitu sahaja. WhatsApp sekarang untuk semak tarikh kosong.</p>
-    <a class="btn btn-wa" href="#" data-wa="Hi HN Pixel! Saya nak semak tarikh kosong untuk acara saya.">WhatsApp HN Pixel</a>
-  </div>
+<section class="igs">
+ <div class="igw">
+  <a class="igt" href="https://www.instagram.com/hn.pixel/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span><b data-t="igT">Follow my work on Instagram</b><small>@hn.pixel</small></span></a>
+  <div class="igr" id="igr"></div>
+ </div>
 </section>
 </main>
 
 <footer><div class="wrap">
-  <div class="logo"><img src="img/logo.png" alt="" width="40" height="40"><b style="font-size:20px">HN <span>PIXEL</span></b></div>
-  <div>Jurugambar sukan &amp; event · Bangi, Kajang, Putrajaya</div>
-  <div>© 2026 HN Pixel · Website oleh <a href="https://rantautech.my" target="_blank" rel="noopener">Rantau Tech</a></div>
+ <div class="ft">
+  <div><a href="#top" class="logo"><img src="img/logo.png" alt="" width="40" height="40"><span><b>HN PIXEL</b><small>PHOTOGRAPHY</small></span></a><p style="margin-top:14px;max-width:260px" data-t="ftT"></p></div>
+  <div><h4 data-t="ftP">Portfolio</h4><ul><li><a href="#" data-open="football" data-t="cFb"></a></li><li><a href="#" data-open="rugby" data-t="cRg"></a></li><li><a href="#" data-open="runs" data-t="cRunEv"></a></li><li><a href="#" data-open="real" data-t="cReal"></a></li></ul></div>
+  <div><h4 data-t="ftM">Menu</h4><ul><li><a href="#about" data-t="nAbout"></a></li><li><a href="#highlights" data-t="nHl"></a></li><li><a href="#book" data-t="nPk"></a></li></ul></div>
+  <div><h4 data-t="ftC"></h4><ul><li><a href="#" data-wa="hero">WhatsApp: 012-334 7579</a></li><li><a href="https://www.instagram.com/hn.pixel/" target="_blank" rel="noopener">Instagram: @hn.pixel</a></li><li data-t="ftA"></li></ul></div>
+ </div>
+ <div class="copy"><span>© 2026 HN Pixel</span><span data-t="ftBy"></span></div>
 </div></footer>
 
-<a class="fab" href="#" data-wa="Hi HN Pixel! Saya nak tanya tentang tempahan jurugambar." aria-label="WhatsApp HN Pixel"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.6.9 3.5.7a3 3 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.2-.6-.4M12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.5-8.5"/></svg></a>
+<a class="fab" href="#" data-wa="hero" aria-label="WhatsApp HN Pixel"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.5 11.5 0 0 1-4.6-4.1c-.3-.5-1-1.5-1-2.8s.7-2 1-2.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg></a>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Paparan gambar"><button class="x" aria-label="Tutup">✕</button><button class="pv" aria-label="Sebelum">‹</button><img alt=""><button class="nx" aria-label="Seterusnya">›</button></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT">
+ <div class="sh"><div class="wrap"><button class="back" id="shBack" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><h2 class="disp" id="shT"></h2><span class="n" id="shN"></span></div>
+  <div class="chips" id="chips"></div></div>
+ <div class="sbody" id="sbody"><p class="sintro" id="shI"></p><div class="masonry" id="mas"></div></div>
+ <div class="sfoot"><a class="btn btn-p" href="#" id="shCta" style="min-height:48px;box-shadow:0 14px 30px -10px rgba(14,19,48,.6)"><span data-t="shCta"></span></a></div>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+ <div class="lbt"><span id="lbC"></span><button id="lbX" aria-label="Close">✕</button></div>
+ <div class="stage" id="stage"><button class="navb pv" id="lbP" aria-label="Previous">‹</button><img id="lbI" alt=""><button class="navb nx" id="lbN" aria-label="Next">›</button></div>
+ <div class="hint" data-t="swipe"></div>
+ <div class="thumbs" id="thumbs"></div>
+</div>
 
 <script>
 (function(){
-  var WA='60123347579';
-  function wa(msg){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
-  document.querySelectorAll('[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'));a.target='_blank';a.rel='noopener'});
+var WA='60123347579';
+function U(id,w,h){return 'https://images.unsplash.com/'+id+'?auto=format&fit='+(h?'crop':'max')+'&w='+w+(h?'&h='+h:'')+'&q=70'}
+var CATS={
+ real:{own:1,cover:'img/hn-ragbi-1.jpg',items:[['img/hn-bola-2.jpg',.89],['img/hn-ragbi-1.jpg',.89],['img/hn-bola-1.jpg',.89],['img/hn-ragbi-2.jpg',.92]]},
+ football:{cover:'photo-1626248801379-51a0748a5f96',items:[['photo-1626248801379-51a0748a5f96',1.5],['photo-1606925797300-0b35e9d1794e',1],['photo-1602674809970-89073c530b0a',1.5],['photo-1782471714754-4d0197e7570e',.67],['photo-1517927033932-b3d18e61fb3a',1.79],['flagged/photo-1550413231-202a9d53a331',1.5],['photo-1574629810360-7efbbe195018',1.71],['photo-1431324155629-1a6deb1dec8d',1.5],['photo-1767916732786-a83902ffc25c',1.5],['photo-1589487391730-58f20eb2c308',1.5]]},
+ rugby:{cover:'photo-1480099225005-2513c8947aec',items:[['photo-1480099225005-2513c8947aec',1.73],['photo-1613332331877-8a47030be80b',.67],['photo-1512299286776-c18be8ed6a1a',1.5],['photo-1495329356033-eb76e0af9fd9',1.5],['photo-1779488388336-8b54e9284b02',.72],['photo-1574602904329-56e2f95fb15e',1.5],['photo-1558151507-c1aa3d917dbb',1.5],['photo-1676972523246-2ff4125551fb',1.5],['photo-1529663297269-6d349ec39b57',1.5]]},
+ runs:{cover:'photo-1760315972424-1637530daead',items:[['photo-1760315972424-1637530daead',1.5],['photo-1758683658297-d7c2512dcb0a',.56],['photo-1781029103015-bd978c26df57',1.29],['photo-1759674804375-3d0c038a0a6a',.67],['photo-1590333748338-d629e4564ad9',1.64],['photo-1777788613992-5f2655a97e72',.67],['photo-1744868646521-2620c945a1fe',.67],['photo-1783102888206-feedff9b270d',1.5],['photo-1759674861540-afed9f86f94a',.67]]}
+};
+var ORDER=['football','rugby','runs','real'];
+function isOwn(id){return id.indexOf('img/')===0}
+function src(id,w,h){return isOwn(id)?id:U(id,w,h)}
+CATS.all={items:[]};['real','football','rugby','runs'].forEach(function(k){CATS[k].items.forEach(function(it){CATS.all.items.push(it)})});
 
+var T={
+pbar:["👋 Website preview for <b>HN Pixel</b> by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>. Prices are placeholders. Most photos are temporary stock images, to be replaced with HN Pixel's own.","👋 Preview website untuk <b>HN Pixel</b> oleh <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>. Harga contoh sahaja. Kebanyakan gambar ialah gambar stok sementara, akan diganti dengan foto HN Pixel."],
+nWork:["Portfolio","Portfolio"],nAbout:["About","Tentang"],nHl:["Highlights","Sorotan"],nPk:["Packages","Pakej"],nContact:["Contact","Hubungi"],nBook:["Book a date","Tempah tarikh"],
+hey:["Hey, I'm Hisyam","Hai, saya Hisyam"],h1:["Capturing<br><span>the game</span>","Merakam<br><span>setiap aksi</span>"],
+lead:["Freelance sport and event photographer based in Bangi, Kajang and Putrajaya. I capture the speed, the grit and the emotion of every match.","Jurugambar sukan dan event freelance di Bangi, Kajang dan Putrajaya. Saya rakam kelajuan, semangat dan emosi setiap perlawanan."],
+ctaP:["View portfolio","Lihat portfolio"],ctaB:["Book on WhatsApp","Tempah di WhatsApp"],based1:["Based in","Berpangkalan di"],
+exp:["Explore my work","Lihat hasil kerja"],viewAll:["View all","Lihat semua"],gal:["View gallery","Lihat galeri"],photos:["photos","gambar"],
+cFb:["Football","Bola Sepak"],cRg:["Rugby","Ragbi"],cRunEv:["Runs & Events","Larian & Event"],cReal:["From @hn.pixel","Dari @hn.pixel"],cRun:["Running","Larian"],cEv:["Events","Event"],cAll:["All work","Semua"],
+abE:["About me","Tentang saya"],abH:["Hi, I'm Hisyam","Hai, saya Hisyam"],
+ab1:["I'm the freelance photographer behind HN Pixel, based in Bangi. Most weekends you'll find me on the sidelines shooting football and rugby, as well as runs, marathons and events.","Saya jurugambar freelance di sebalik HN Pixel, berpangkalan di Bangi. Hujung minggu biasanya saya di tepi padang merakam bola sepak dan ragbi, selain larian, maraton dan event."],
+ab2:["I love the split-second moments: the tackle, the goal, the team celebration. That's what I chase in every game.","Saya suka detik sekelip mata: tackle, gol, sambutan pasukan. Itu yang saya kejar dalam setiap perlawanan."],
+st1:["Posts on Instagram","Posting di Instagram"],st2:["Instagram followers","Pengikut Instagram"],st3:["Klang Valley & outstation","Lembah Klang & outstation"],abBtn:["Follow @hn.pixel","Ikuti @hn.pixel"],vert:["Football. Rugby. Events.","Bola. Ragbi. Event."],
+hlH:["Highlights","Sorotan"],onIg:["On Instagram","Di Instagram"],
+hl1:["Club matchday coverage, from kick-off to the final whistle.","Liputan hari perlawanan kelab, dari sepak mula hingga wisel penamat."],hl2h:["Rugby season","Musim ragbi"],hl2:["Scrums, lineouts and tries, frozen in sharp detail.","Scrum, lineout dan try, dirakam tajam."],
+hl3:["Runners on the course and at the finish line.","Pelari di laluan dan di garisan penamat."],hl4h:["Events","Event"],hl4:["Community and corporate events, covered start to finish.","Event komuniti dan korporat, diliputi dari awal hingga akhir."],
+pkE:["Packages","Pakej"],pkH:["Book a shoot","Tempah sesi"],pkS:["Sample package layout. HN Pixel will set the real prices.","Contoh susunan pakej. HN Pixel akan tetapkan harga sebenar."],samp:["Sample price","Harga contoh"],pop:["Most popular","Paling dipilih"],
+p1:["Single Match","Satu Perlawanan"],p1d:["One match, up to 2 hours","Satu perlawanan, sehingga 2 jam"],p1a:["Edited selects","Foto pilihan diedit"],gd:["Google Drive delivery","Hantar melalui Google Drive"],
+p2:["Half Day","Separuh Hari"],p2d:["Up to 4 hours on location","Sehingga 4 jam di lokasi"],p2a:["Several matches or one event","Beberapa perlawanan atau satu event"],p2b:["Early preview","Preview awal"],
+p3:["Tournament / Full Day","Kejohanan / Satu Hari"],p3d:["Up to 8 hours or full schedule","Sehingga 8 jam atau ikut jadual"],p3a:["All teams / participants","Semua pasukan / peserta"],p3b:["Prize-giving","Majlis hadiah"],p3c:["Outstation OK","Outstation boleh"],
+fH:["Check a date","Semak tarikh"],fN:["Name","Nama"],fD:["Event date","Tarikh acara"],fT:["Event type","Jenis acara"],fL:["Venue","Lokasi"],fO:["Notes (optional)","Nota (pilihan)"],fS:["Send via WhatsApp","Hantar melalui WhatsApp"],fF:["Opens WhatsApp with your message ready to send to HN Pixel.","WhatsApp akan terbuka dengan mesej siap untuk dihantar kepada HN Pixel."],
+fNp:["Your name","Nama anda"],fLp:["e.g. Bangi Stadium","Contoh: Stadium Bangi"],fOp:["Time, number of matches, any requests","Masa, bilangan perlawanan, permintaan lain"],
+o1:["Football / futsal match","Perlawanan bola sepak / futsal"],o2:["Rugby match","Perlawanan ragbi"],o3:["Run / sports event","Larian / event sukan"],o4:["Corporate / community event","Event korporat / komuniti"],o5:["Team portraits","Potret pasukan"],o6:["Other","Lain-lain"],
+igT:["Follow my work on Instagram","Ikuti hasil kerja saya di Instagram"],ftT:["Sport & event photographer. Bangi, Kajang, Putrajaya.","Jurugambar sukan & event. Bangi, Kajang, Putrajaya."],ftP:["Portfolio","Portfolio"],ftM:["Menu","Menu"],ftC:["Let's connect","Hubungi"],ftA:["Klang Valley & outstation","Lembah Klang & outstation"],
+ftBy:["Website by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>","Website oleh <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>"],
+shCta:["Book this type of shoot","Tempah sesi macam ni"],swipe:["Swipe or use the arrows to browse","Leret atau guna anak panah untuk lihat"],
+iFb:["Match action, celebrations and stadium atmosphere.","Aksi perlawanan, sambutan dan suasana stadium."],iRg:["Scrums, lineouts, tackles and tries.","Scrum, lineout, tackle dan try."],iRun:["Marathons, fun runs and community events.","Maraton, larian santai dan event komuniti."],iReal:["Real shots from HN Pixel's Instagram. The full site will show the high-resolution originals.","Gambar sebenar dari Instagram HN Pixel. Website penuh akan guna fail resolusi tinggi."],iAll:["Everything in one place. Tap any photo to view it large.","Semua dalam satu tempat. Tekan gambar untuk lihat besar."],
+stock:["Stock placeholder","Gambar stok sementara"],own:["HN Pixel","HN Pixel"],
+waHero:["Hi HN Pixel! I'd like to ask about booking you for my event.","Hi HN Pixel! Saya nak tanya tentang tempahan jurugambar untuk acara saya."],
+waGal:["Hi HN Pixel! I saw your {c} gallery and I'd like to book a shoot.","Hi HN Pixel! Saya tengok galeri {c} anda dan nak tempah sesi."]
+};
+var CN={football:'cFb',rugby:'cRg',runs:'cRunEv',real:'cReal',all:'cAll'},CI={football:'iFb',rugby:'iRg',runs:'iRun',real:'iReal',all:'iAll'};
+var L='en',cur=null,list=[];
+function t(k){var v=T[k];return v?v[L==='en'?0:1]:k}
+function wa(m){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m)}
+var sheet=document.getElementById('sheet'),mas=document.getElementById('mas');
 
-  // ---- language (EN default, BM switch) ----
-  var T={
-"Tempah tarikh":"Book a date","Servis":"Services","Pakej":"Packages","Tentang":"About",
-"Lihat portfolio":"View portfolio","Seluruh Lembah Klang":"All of Klang Valley","Outstation boleh":"Outstation available",
-"Jurugambar sukan dan event freelance di Bangi, Kajang & Putrajaya. Bola sepak, ragbi, larian dan event, dirakam tajam dari tepi padang.":"Freelance sport and event photographer based in Bangi, Kajang & Putrajaya. Football, rugby, runs and events, captured sharp from the sidelines.",
-"Bola Sepak":"Football","Ragbi":"Rugby","Larian":"Running","Event Korporat":"Corporate Events","Kejohanan":"Tournaments","Potret Pasukan":"Team Portraits","Hari Sukan":"Sports Days",
-"Dari tepi padang":"From the sidelines","Tekan mana-mana gambar untuk lihat besar. Tapis ikut jenis acara.":"Tap any photo to view it large. Filter by event type.",
-"Semua":"All","Event & Larian":"Events & Runs",
-"Apa yang saya rakam":"What I shoot","Dari perlawanan liga tempatan sampai event besar. Fokus pada aksi, emosi dan detik yang orang nak simpan.":"From local league matches to big events. Focused on the action, the emotion and the moments people want to keep.",
-"Bola sepak & futsal":"Football & futsal","Perlawanan liga, kejohanan dan perlawanan persahabatan. Aksi gol, sambutan dan detik penting.":"League games, tournaments and friendlies. Goals, celebrations and the key moments.",
-"Scrum, tackle, lineout dan try. Ditangkap dengan shutter laju supaya setiap aksi tajam.":"Scrums, tackles, lineouts and tries. Shot with fast shutter speeds so every action stays sharp.",
-"Larian & event sukan":"Runs & sports events","Larian amal, marathon dan hari sukan. Gambar peserta di laluan dan garisan penamat.":"Charity runs, marathons and sports days. Runners on the course and at the finish line.",
-"Event korporat & komuniti":"Corporate & community events","Majlis, pelancaran dan program komuniti. Liputan dari awal sampai akhir.":"Ceremonies, launches and community programmes. Covered from start to finish.",
-"Potret pasukan & pemain":"Team & player portraits","Gambar rasmi pasukan, potret pemain dan gambar untuk media sosial kelab.":"Official team photos, player portraits and images for club social media.",
-"Kandungan media sosial":"Social media content","Gambar sedia untuk posting: highlight perlawanan, matchday dan behind the scenes.":"Ready-to-post photos: match highlights, matchday and behind the scenes.",
-"Pilih liputan anda":"Choose your coverage","Harga di bawah contoh susunan sahaja. HN Pixel akan tetapkan harga sebenar.":"Prices below are placeholders only. HN Pixel will set the real prices.",
-"Perlawanan":"Single Match","Satu perlawanan / sehingga 2 jam":"One match / up to 2 hours","/ perlawanan":"/ match","Harga contoh":"Sample price",
-"Liputan satu perlawanan penuh":"Full coverage of one match","Foto terpilih diedit":"Selected photos, edited","Dihantar melalui pautan Google Drive":"Delivered via Google Drive link","Sesuai untuk kelab & pemain":"Great for clubs & players",
-"Tanya pakej ini":"Ask about this package","Separuh Hari":"Half Day","Sehingga 4 jam di lokasi":"Up to 4 hours on location","/ sesi":"/ session",
-"Liputan beberapa perlawanan atau satu event":"Several matches or one event","Lebih banyak foto diedit":"More edited photos","Preview foto pilihan lebih awal":"Early preview of selected shots",
-"Kejohanan / Satu Hari":"Tournament / Full Day","Sehingga 8 jam, atau ikut jadual kejohanan":"Up to 8 hours, or follow the tournament schedule","/ hari":"/ day",
-"Liputan penuh kejohanan atau event":"Full tournament or event coverage","Foto semua pasukan / peserta":"Photos of every team / participant","Gambar majlis penyampaian hadiah":"Prize-giving ceremony photos","Outstation boleh dibincang":"Outstation can be arranged",
-"Ada acara lain atau nak pakej ikut bajet? WhatsApp sahaja, kita bincang.":"Have a different event or a set budget? Just WhatsApp and we'll work it out.",
-"Cara tempah":"How to book","Senang je":"Easy as that","WhatsApp tarikh":"WhatsApp the date","Beritahu tarikh, lokasi dan jenis acara.":"Tell me the date, venue and type of event.",
-"Sahkan pakej":"Confirm the package","Pilih pakej dan kunci tarikh anda.":"Pick a package and lock in your date.","Hari acara":"Event day","Saya datang awal dan rakam dari tepi padang.":"I arrive early and shoot from the sidelines.",
-"Terima foto":"Get your photos","Foto diedit dihantar terus melalui pautan.":"Edited photos are delivered straight to you via a link.",
-"Gambar contoh":"Sample photo","Ruang untuk gambar Hisyam di padang":"Space for a photo of Hisyam at work","Hai, saya Hisyam.":"Hi, I'm Hisyam.",
-"Saya jurugambar sukan dan event freelance di sebalik HN Pixel, berpangkalan di Bangi. Kebanyakan masa saya di tepi padang, merakam bola sepak dan ragbi, selain event dan larian.":"I'm the freelance sport and event photographer behind HN Pixel, based in Bangi. Most of my time is spent on the sidelines shooting football and rugby, as well as events and runs.",
-"Saya suka detik yang berlaku dalam sekelip mata: tackle, gol, sambutan pasukan. Itu yang saya cari dalam setiap perlawanan.":"I love the moments that happen in a split second: the tackle, the goal, the team celebration. That's what I look for in every game.",
-"Lembah Klang":"Klang Valley","Ikuti @hn.pixel di Instagram":"Follow @hn.pixel on Instagram","Tempah":"Book","Kunci tarikh anda":"Lock in your date",
-"Isi butiran ringkas ni. Bila tekan hantar, WhatsApp akan terbuka dengan mesej siap ditulis. Tarikh hujung minggu cepat penuh, tempah awal.":"Fill in a few quick details. When you hit send, WhatsApp opens with the message already written. Weekends fill up fast, so book early.",
-"Balas dalam WhatsApp":"Reply on WhatsApp","Tiada borang panjang":"No long forms","Nama":"Name","Tarikh acara":"Event date","Jenis acara":"Event type","Lokasi":"Venue","Nota (pilihan)":"Notes (optional)",
-"Perlawanan bola sepak / futsal":"Football / futsal match","Perlawanan ragbi":"Rugby match","Larian / event sukan":"Run / sports event","Event korporat / komuniti":"Corporate / community event","Potret pasukan":"Team portraits","Lain-lain":"Other",
-"Hantar melalui WhatsApp":"Send via WhatsApp","Mesej dihantar terus ke WhatsApp HN Pixel.":"Your message goes straight to HN Pixel's WhatsApp.","Soalan biasa":"Common questions",
-"Kawasan mana yang HN Pixel cover?":"Which areas does HN Pixel cover?","Bangi, Kajang dan Putrajaya, serta seluruh Lembah Klang. Acara di luar Lembah Klang (outstation) pun boleh, kos perjalanan dibincang ikut lokasi.":"Bangi, Kajang and Putrajaya, plus the whole Klang Valley. Events outside the Klang Valley (outstation) are welcome too, with travel costs based on location.",
-"Berapa lama nak dapat gambar?":"How soon will I get my photos?","Tempoh penghantaran bergantung pada pakej dan jumlah gambar. Tanya melalui WhatsApp untuk anggaran tarikh siap.":"Turnaround depends on the package and number of photos. Ask on WhatsApp for an estimated delivery date.",
-"Gambar dihantar macam mana?":"How are photos delivered?","Foto yang telah diedit dihantar melalui pautan dalam talian, senang untuk dimuat turun dan dikongsi.":"Edited photos are sent via an online link, easy to download and share.",
-"Macam mana nak kunci tarikh?":"How do I lock in a date?","WhatsApp tarikh dan lokasi acara. Bila pakej disahkan, tarikh anda dikunci.":"WhatsApp the date and venue. Once the package is confirmed, your date is locked in.",
-"Jangan biar detik terbaik pasukan anda hilang begitu sahaja. WhatsApp sekarang untuk semak tarikh kosong.":"Don't let your team's best moments slip by. WhatsApp now to check available dates.",
-"Jurugambar sukan & event · Bangi, Kajang, Putrajaya":"Sport & event photographer · Bangi, Kajang, Putrajaya",
-"Nama anda":"Your name","Contoh: Stadium Bangi":"e.g. Bangi Stadium","Masa, bilangan perlawanan, apa-apa permintaan":"Time, number of matches, any requests",
-"Tutup":"Close","Sebelum":"Previous","Seterusnya":"Next","Paparan gambar":"Photo viewer",
-"Hi HN Pixel! Saya nak tanya tentang tempahan jurugambar untuk acara saya.":"Hi HN Pixel! I'd like to ask about booking you for my event.",
-"Hi HN Pixel! Saya berminat dengan pakej Perlawanan. Boleh saya tahu harga dan tarikh kosong?":"Hi HN Pixel! I'm interested in the Single Match package. Could I get the price and available dates?",
-"Hi HN Pixel! Saya berminat dengan pakej Separuh Hari. Boleh saya tahu harga dan tarikh kosong?":"Hi HN Pixel! I'm interested in the Half Day package. Could I get the price and available dates?",
-"Hi HN Pixel! Saya berminat dengan pakej Kejohanan / Satu Hari. Boleh saya tahu harga dan tarikh kosong?":"Hi HN Pixel! I'm interested in the Tournament / Full Day package. Could I get the price and available dates?",
-"Hi HN Pixel! Saya nak semak tarikh kosong untuk acara saya.":"Hi HN Pixel! I'd like to check available dates for my event.",
-"Hi HN Pixel! Saya nak tanya tentang tempahan jurugambar.":"Hi HN Pixel! I'd like to ask about a photography booking."
-  };
-  var H={ // elements with inner markup
-".pbar":"👋 Website preview for <b>HN Pixel</b> by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>. Prices here are placeholders. Some photos are temporary stock images and will be replaced with HN Pixel's own.",
-".hero h1":"Fast <em>moments.</em><br>Faster shutter.",
-".final h2":"Got a game <em>this week?</em>",
-".gnote":"<b>●</b> Photos tagged “HN Pixel” are HN Pixel's own work from Instagram @hn.pixel. The rest are temporary stock images; on the real site they will all be replaced with full-resolution HN Pixel photos.",
-"footer .wrap>div:last-child":"© 2026 HN Pixel · Website by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>"
-  };
-  var ATTR=['placeholder','aria-label','data-wa','alt'],txt=[],att=[],htm=[];
-  var skip={SCRIPT:1,STYLE:1};
-  (function walk(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType===3){var k=c.nodeValue.trim();if(k&&T[k])txt.push([c,c.nodeValue,c.nodeValue.replace(k,T[k])])}else if(c.nodeType===1&&!skip[c.tagName])walk(c)}})(document.body);
-  document.querySelectorAll('*').forEach(function(el){ATTR.forEach(function(a){var v=el.getAttribute(a);if(v&&T[v])att.push([el,a,v,T[v]])})});
-  Object.keys(H).forEach(function(q){var el=document.querySelector(q);if(el)htm.push([el,el.innerHTML,H[q]])});
-  var MS={title:document.title,desc:document.querySelector('meta[name=description]').content};
-  var EN={title:'HN Pixel · Sport & Event Photographer · Bangi, Kajang, Putrajaya',desc:'HN Pixel: freelance sport and event photographer in Bangi, Kajang and Putrajaya. Football, rugby, runs and events. Covering the Klang Valley and outstation.'};
-  window.LANG='en';
-  function setLang(l){
-    var en=l==='en';window.LANG=l;document.documentElement.lang=en?'en':'ms';
-    txt.forEach(function(x){x[0].nodeValue=en?x[2]:x[1]});
-    att.forEach(function(x){x[0].setAttribute(x[1],en?x[3]:x[2])});
-    htm.forEach(function(x){x[0].innerHTML=en?x[2]:x[1]});
-    document.title=en?EN.title:MS.title;document.querySelector('meta[name=description]').content=en?EN.desc:MS.desc;
-    document.querySelectorAll('[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'))});
-    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l)});
-    try{localStorage.setItem('hnp-lang',l)}catch(e){}
-  }
-  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
-  var saved;try{saved=localStorage.getItem('hnp-lang')}catch(e){}
-  setLang(saved==='ms'?'ms':'en');
+function buildTiles(){var h='';ORDER.forEach(function(k){var c=CATS[k];
+ h+='<button class="tile'+(c.own?' real':'')+'" data-open="'+k+'"><img loading="lazy" src="'+src(c.cover,700,930)+'" alt=""><span class="cnt">'+c.items.length+' '+t('photos')+'</span><span class="tt"><b>'+t(CN[k])+'</b><span>'+t('gal')+' →</span></span></button>'});
+ document.getElementById('tiles').innerHTML=h}
+function setLang(l){L=l;document.documentElement.lang=l==='en'?'en':'ms';
+ document.querySelectorAll('[data-t]').forEach(function(e){e.innerHTML=t(e.dataset.t)});
+ document.querySelectorAll('[data-tp]').forEach(function(e){e.placeholder=t(e.dataset.tp)});
+ document.querySelectorAll('[data-wa=hero]').forEach(function(a){a.href=wa(t('waHero'));a.target='_blank';a.rel='noopener'});
+ document.querySelectorAll('.lang button').forEach(function(b){var on=b.dataset.l===l;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+ buildTiles();if(cur)renderSheet(cur,true);
+ try{localStorage.setItem('hnp-lang',l)}catch(e){}}
 
-  // booking form
-  var f=document.getElementById('bf');
-  f.addEventListener('submit',function(e){
-    e.preventDefault();var d=new FormData(f);
-    var t=d.get('tarikh');if(t){var p=t.split('-');t=p[2]+'/'+p[1]+'/'+p[0]}
-    var en=window.LANG==='en',sel=f.querySelector('select');var m=(en?'Hi HN Pixel! I\'d like to book you.\n\nName: ':'Hi HN Pixel! Saya nak tempah jurugambar.\n\nNama: ')+d.get('nama')+(en?'\nDate: ':'\nTarikh: ')+t+(en?'\nEvent: ':'\nAcara: ')+sel.options[sel.selectedIndex].text+(en?'\nVenue: ':'\nLokasi: ')+d.get('lokasi')+(d.get('nota')?(en?'\nNotes: ':'\nNota: ')+d.get('nota'):'');
-    window.open(wa(m),'_blank','noopener');
-  });
+var ig='';CATS.real.items.forEach(function(it,i){ig+='<a href="#" data-open="real" data-i="'+i+'"><img loading="lazy" src="'+it[0]+'" alt="HN Pixel"></a>'});
+ig+='<a href="https://www.instagram.com/hn.pixel/" target="_blank" rel="noopener" style="background:var(--grad);display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;text-align:center;padding:6px">@HN.PIXEL →</a>';
+document.getElementById('igr').innerHTML=ig;
 
-  // filters
-  var btns=document.querySelectorAll('.filters button'),items=[].slice.call(document.querySelectorAll('.ph'));
-  btns.forEach(function(b){b.onclick=function(){btns.forEach(function(x){x.classList.toggle('on',x===b)});var c=b.dataset.f;items.forEach(function(i){i.classList.toggle('hide',c!=='all'&&i.dataset.c!==c)})}});
+function renderSheet(k,keep){cur=k;list=CATS[k].items;
+ document.getElementById('shT').textContent=t(CN[k]);
+ document.getElementById('shN').textContent=list.length+' '+t('photos');
+ document.getElementById('shI').textContent=t(CI[k]);
+ var ch='';['all'].concat(ORDER).forEach(function(x){ch+='<button class="'+(x===k?'on':'')+'" data-chip="'+x+'">'+t(CN[x])+'</button>'});
+ document.getElementById('chips').innerHTML=ch;
+ var cta=document.getElementById('shCta');cta.href=wa(t('waGal').replace('{c}',t(CN[(k==='all'||k==='real')?'football':k])));cta.target='_blank';cta.rel='noopener';
+ if(keep)return;
+ var h='';list.forEach(function(it,i){
+  h+='<figure class="mi" data-i="'+i+'" style="animation-delay:'+Math.min(i*45,600)+'ms"><img loading="lazy" src="'+src(it[0],700)+'" width="700" height="'+Math.round(700/it[1])+'" alt="">'+(isOwn(it[0])?'<span class="own">HN Pixel</span>':'')+'</figure>'});
+ mas.innerHTML=h;document.getElementById('sbody').scrollTop=0}
+function openSheet(k,push){renderSheet(k);sheet.classList.add('on');document.body.style.overflow='hidden';if(push!==false)history.pushState({g:k},'','#gallery-'+k)}
+function closeSheet(){sheet.classList.remove('on');document.body.style.overflow='';cur=null}
+document.getElementById('shBack').onclick=function(){if(history.state&&history.state.g)history.back();else closeSheet()};
+document.getElementById('chips').onclick=function(e){var b=e.target.closest('[data-chip]');if(!b)return;renderSheet(b.dataset.chip);history.replaceState({g:b.dataset.chip},'','#gallery-'+b.dataset.chip);var a=document.querySelector('#chips .on');if(a)a.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'})};
+document.addEventListener('click',function(e){var o=e.target.closest('[data-open]');if(!o)return;e.preventDefault();openSheet(o.dataset.open);if(o.dataset.i!=null){var i=+o.dataset.i;setTimeout(function(){openLb(i)},380)}});
+mas.onclick=function(e){var f=e.target.closest('.mi');if(f)openLb(+f.dataset.i)};
 
-  // lightbox
-  var lb=document.getElementById('lb'),li=lb.querySelector('img'),cur=0;
-  function vis(){return items.filter(function(i){return !i.classList.contains('hide')})}
-  function show(k){var v=vis();cur=(k+v.length)%v.length;var im=v[cur].querySelector('img');li.src=im.src.replace(/w=900/,'w=1800').replace(/&h=\d+/,'');li.alt=im.alt;lb.classList.add('on')}
-  items.forEach(function(i){i.onclick=function(){show(vis().indexOf(i))}});
-  lb.querySelector('.x').onclick=function(){lb.classList.remove('on')};
-  lb.querySelector('.pv').onclick=function(e){e.stopPropagation();show(cur-1)};
-  lb.querySelector('.nx').onclick=function(e){e.stopPropagation();show(cur+1)};
-  lb.onclick=function(e){if(e.target===lb)lb.classList.remove('on')};
-  document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+var lb=document.getElementById('lb'),lbI=document.getElementById('lbI'),th=document.getElementById('thumbs'),ix=0;
+function openLb(i){var h='';list.forEach(function(it,j){h+='<img src="'+src(it[0],120,120)+'" data-j="'+j+'" alt="">'});th.innerHTML=h;lb.classList.add('on');history.pushState({g:cur,lb:1},'','#gallery-'+cur);show(i)}
+function show(i){ix=(i+list.length)%list.length;var it=list[ix];lbI.style.opacity=.2;var im=new Image();im.onload=function(){lbI.src=im.src;lbI.style.opacity=1};im.src=src(it[0],1800);
+ document.getElementById('lbC').textContent=(ix+1)+' / '+list.length+'  ·  '+(isOwn(it[0])?t('own'):t('stock'));
+ [].forEach.call(th.children,function(c,j){c.classList.toggle('on',j===ix)});var a=th.children[ix];if(a)a.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'})}
+function closeLb(){lb.classList.remove('on')}
+document.getElementById('lbX').onclick=function(){if(history.state&&history.state.lb)history.back();else closeLb()};
+document.getElementById('lbP').onclick=function(e){e.stopPropagation();show(ix-1)};document.getElementById('lbN').onclick=function(e){e.stopPropagation();show(ix+1)};
+th.onclick=function(e){var j=e.target.dataset.j;if(j!=null)show(+j)};
+var sx=null,sy=0;var st=document.getElementById('stage');
+st.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+st.addEventListener('touchmove',function(e){if(sx==null)return;lbI.style.transform='translateX('+(e.touches[0].clientX-sx)*.6+'px)'},{passive:true});
+st.addEventListener('touchend',function(e){if(sx==null)return;var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;lbI.style.transform='';if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))show(ix+(dx<0?1:-1));else if(dy>100)document.getElementById('lbX').click();sx=null});
+st.onclick=function(e){if(e.target===st)document.getElementById('lbX').click()};
+document.addEventListener('keydown',function(e){if(lb.classList.contains('on')){if(e.key==='ArrowLeft')show(ix-1);if(e.key==='ArrowRight')show(ix+1);if(e.key==='Escape')document.getElementById('lbX').click()}else if(sheet.classList.contains('on')&&e.key==='Escape')document.getElementById('shBack').click()});
+window.addEventListener('popstate',function(e){var s=e.state||{};if(!s.lb)closeLb();if(!s.g)closeSheet();else if(!sheet.classList.contains('on'))openSheet(s.g,false)});
 
-  // reveal
-  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})}
+var f=document.getElementById('bf');
+f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f),en=L==='en',sel=f.querySelector('select');
+ var tg=d.get('tarikh');if(tg){var p=tg.split('-');tg=p[2]+'/'+p[1]+'/'+p[0]}
+ var m=(en?"Hi HN Pixel! I'd like to book you.\n\nName: ":'Hi HN Pixel! Saya nak tempah jurugambar.\n\nNama: ')+d.get('nama')+(en?'\nDate: ':'\nTarikh: ')+tg+(en?'\nEvent: ':'\nAcara: ')+sel.options[sel.selectedIndex].text+(en?'\nVenue: ':'\nLokasi: ')+d.get('lokasi')+(d.get('nota')?(en?'\nNotes: ':'\nNota: ')+d.get('nota'):'');
+ window.open(wa(m),'_blank','noopener')});
+
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
+var saved;try{saved=localStorage.getItem('hnp-lang')}catch(e){}
+setLang(saved==='ms'?'ms':'en');
+var m=/^#gallery-(\w+)/.exec(location.hash);if(m&&CATS[m[1]]){history.replaceState(null,'',location.pathname+location.search);openSheet(m[1])}
+
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.1});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}else document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});
 })();
 </script>
 </body>
