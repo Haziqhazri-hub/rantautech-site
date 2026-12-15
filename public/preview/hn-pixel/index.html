@@ -205,15 +205,6 @@ footer{padding:46px 0 110px;font-size:13.5px;color:var(--ink2)}
 .vm video{max-width:100%;max-height:78vh;border-radius:14px;background:#000}
 .vmn{color:#B7BCD8;font-size:12.5px;margin-top:12px;text-align:center}
 .vx{position:absolute;top:14px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:28px;cursor:pointer}
-.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mqt{display:flex;gap:14px;width:max-content;animation:mq 32s linear infinite;padding:4px 0}
-.mq:hover .mqt{animation-play-state:paused}
-@keyframes mq{to{transform:translateX(-50%)}}
-.lg{display:flex;align-items:center;gap:12px;background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:14px 20px 14px 14px;white-space:nowrap}
-.lg i{width:42px;height:42px;border-radius:12px;background:var(--grad);color:#fff;font-style:normal;font-family:Anton,Impact,sans-serif;font-size:17px;letter-spacing:.04em;display:grid;place-items:center;opacity:.9}
-.lg span{font-weight:800;font-size:15px;letter-spacing:.02em;color:var(--ink2)}
-.cln{font-size:12px;color:var(--mute);margin-top:14px}
-@media(prefers-reduced-motion:reduce){.mqt{animation:none}}
 .fab{position:fixed;right:16px;bottom:16px;z-index:55;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7)}
 .fab svg{width:30px;height:30px}
 .fab{transition:opacity .3s,transform .3s}.fab.hide{opacity:0;transform:scale(.6) translateY(20px);pointer-events:none}
@@ -300,7 +291,7 @@ footer{padding:46px 0 110px;font-size:13.5px;color:var(--ink2)}
 <header>
  <div class="wrap"><nav>
   <a href="#top" class="logo" aria-label="HN Pixel"><img src="img/logo.png" alt="HN Pixel logo" width="40" height="40"><span><b>HN PIXEL</b><small>PHOTO · VIDEO</small></span></a>
-  <div class="links"><a href="#work" data-t="nWork">Portfolio</a><a href="#video" data-t="nVid">Video</a><a href="#about" data-t="nAbout">About</a><a href="#highlights" data-t="nHl">Highlights</a><a href="#clients" data-t="nCl">Clients</a><a href="#book" data-t="nPk">Packages</a></div>
+  <div class="links"><a href="#work" data-t="nWork">Portfolio</a><a href="#video" data-t="nVid">Video</a><a href="#about" data-t="nAbout">About</a><a href="#highlights" data-t="nHl">Highlights</a><a href="#book" data-t="nPk">Packages</a><a href="#book" data-t="nContact">Contact</a></div>
   <div class="nr">
    <a class="ig-ic" href="https://www.instagram.com/hn.pixel/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
    <button type="button" class="thm" id="thm" aria-label="Toggle dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="ms">BM</button></div>
@@ -384,15 +375,6 @@ footer{padding:46px 0 110px;font-size:13.5px;color:var(--ink2)}
  </div>
 </section>
 
-<section id="clients" style="padding-top:20px">
- <div class="wrap">
-  <div class="shead rv"><div><h2 class="disp" data-t="clH">Trusted by</h2><div class="bar" style="margin-bottom:0"></div></div></div>
-  <p class="vs rv" data-t="clS"></p>
- </div>
- <div class="mq rv"><div class="mqt"><div class="lg"><i>VS</i><span>Velocity Sports Club</span></div><div class="lg"><i>PR</i><span>Putra Runners</span></div><div class="lg"><i>DM</i><span>Dewan Mutiara</span></div><div class="lg"><i>NE</i><span>Nadi Events</span></div><div class="lg"><i>AU</i><span>Arena United FC</span></div><div class="lg"><i>TW</i><span>Teratai Wedding</span></div><div class="lg"><i>KC</i><span>Kajang Corporate</span></div><div class="lg"><i>SK</i><span>Seri Kenanga Hall</span></div><div class="lg"><i>VS</i><span>Velocity Sports Club</span></div><div class="lg"><i>PR</i><span>Putra Runners</span></div><div class="lg"><i>DM</i><span>Dewan Mutiara</span></div><div class="lg"><i>NE</i><span>Nadi Events</span></div><div class="lg"><i>AU</i><span>Arena United FC</span></div><div class="lg"><i>TW</i><span>Teratai Wedding</span></div><div class="lg"><i>KC</i><span>Kajang Corporate</span></div><div class="lg"><i>SK</i><span>Seri Kenanga Hall</span></div></div></div>
- <div class="wrap"><p class="cln" data-t="clN"></p></div>
-</section>
-
 <section id="book" style="padding-top:20px">
  <div class="wrap bk">
   <div class="rv">
@@ -414,7 +396,7 @@ footer{padding:46px 0 110px;font-size:13.5px;color:var(--ink2)}
    </div>
    <label><span data-t="fSv">Service</span><select name="servis"><option data-t="s1"></option><option data-t="s2"></option><option data-t="s3"></option></select></label>
    <label><span data-t="fT">Event type</span>
-    <select name="jenis" id="jenis"><option data-t="o1"></option><option data-t="o2"></option><option data-t="o3"></option><option data-t="o7"></option><option data-t="o4"></option><option data-t="o8"></option><option data-t="o5"></option><option data-t="o6"></option></select>
+    <select name="jenis" id="jenis"><option data-t="o1"></option><option data-t="o2"></option><option data-t="o3"></option><option data-t="o4"></option><option data-t="o5"></option><option data-t="o6"></option></select>
    </label>
    <label><span data-t="fL">Venue</span><input name="lokasi" required data-tp="fLp"></label>
    <label><span data-t="fO">Notes (optional)</span><textarea name="nota" data-tp="fOp"></textarea></label>
@@ -463,28 +445,25 @@ footer{padding:46px 0 110px;font-size:13.5px;color:var(--ink2)}
 var WA='60123347579';
 function U(id,w,h){return 'https://images.unsplash.com/'+id+'?auto=format&fit='+(h?'crop':'max')+'&w='+w+(h?'&h='+h:'')+'&q=70'}
 var CATS={
- wedding:{cover:'px:12908954',items:[['px:15430952',1.5],['px:34591126',0.67],['px:12908954',0.67],['px:5912649',1.5],['px:15865885',1.5],['px:37097208',0.67],['px:9709535',0.67],['px:15865936',0.67],['px:9709338',0.67],['px:15430953',1.5],['px:5166591',1.5],['px:15430837',1.5]]},
- event:{cover:'px:13914199',items:[['px:20738436',1.5],['px:30887767',1.5],['px:16873321',1.5],['px:13914199',0.67],['px:39579135',1.5],['px:18952636',1.5],['px:16873312',1.5],['px:7648472',1.5],['px:40048930',1.5],['px:39202990',1.5]]},
- dinner:{cover:'px:38446275',items:[['px:38446275',1.5],['px:16120239',1.5],['px:35017879',1.5],['px:16935968',0.67],['px:16935992',1.5],['px:12689009',1.5],['px:18343643',1.5],['px:29410669',1.5],['px:33200573',0.67],['px:12689014',1.5]]},
  real:{own:1,cover:'img/hn-ragbi-1.jpg',items:[['img/hn-bola-2.jpg',.89],['img/hn-ragbi-1.jpg',.89],['img/hn-bola-1.jpg',.89],['img/hn-ragbi-2.jpg',.92]]},
  football:{cover:'photo-1626248801379-51a0748a5f96',items:[['photo-1626248801379-51a0748a5f96',1.5],['photo-1606925797300-0b35e9d1794e',1],['photo-1602674809970-89073c530b0a',1.5],['photo-1782471714754-4d0197e7570e',.67],['photo-1517927033932-b3d18e61fb3a',1.79],['flagged/photo-1550413231-202a9d53a331',1.5],['photo-1574629810360-7efbbe195018',1.71],['photo-1431324155629-1a6deb1dec8d',1.5],['photo-1767916732786-a83902ffc25c',1.5],['photo-1589487391730-58f20eb2c308',1.5]]},
  rugby:{cover:'photo-1480099225005-2513c8947aec',items:[['photo-1480099225005-2513c8947aec',1.73],['photo-1613332331877-8a47030be80b',.67],['photo-1512299286776-c18be8ed6a1a',1.5],['photo-1495329356033-eb76e0af9fd9',1.5],['photo-1779488388336-8b54e9284b02',.72],['photo-1574602904329-56e2f95fb15e',1.5],['photo-1558151507-c1aa3d917dbb',1.5],['photo-1676972523246-2ff4125551fb',1.5],['photo-1529663297269-6d349ec39b57',1.5]]},
  runs:{cover:'photo-1760315972424-1637530daead',items:[['photo-1760315972424-1637530daead',1.5],['photo-1758683658297-d7c2512dcb0a',.56],['photo-1781029103015-bd978c26df57',1.29],['photo-1759674804375-3d0c038a0a6a',.67],['photo-1590333748338-d629e4564ad9',1.64],['photo-1777788613992-5f2655a97e72',.67],['photo-1744868646521-2620c945a1fe',.67],['photo-1783102888206-feedff9b270d',1.5],['photo-1759674861540-afed9f86f94a',.67]]}
 };
-var ORDER=['football','rugby','runs','wedding','event','dinner','real'];
+var ORDER=['football','rugby','runs','real'];
 function isOwn(id){return id.indexOf('img/')===0}
-function src(id,w,h){if(id.indexOf('px:')===0){var n=id.slice(3);return 'https://images.pexels.com/photos/'+n+'/pexels-photo-'+n+'.jpeg?auto=compress&cs=tinysrgb&w='+w+(h?'&h='+h+'&fit=crop':'')}return isOwn(id)?id:U(id,w,h)}
-CATS.all={items:[]};['real','football','rugby','runs','wedding','event','dinner'].forEach(function(k){CATS[k].items.forEach(function(it){CATS.all.items.push(it)})});
+function src(id,w,h){return isOwn(id)?id:U(id,w,h)}
+CATS.all={items:[]};['real','football','rugby','runs'].forEach(function(k){CATS[k].items.forEach(function(it){CATS.all.items.push(it)})});
 
 var T={
 pbarS:["👋 Preview by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a> · sample prices &amp; photos","👋 Preview oleh <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a> · harga &amp; gambar contoh"],
 pbar:["👋 Website preview for <b>HN Pixel</b> by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>. Prices are placeholders. Most photos are temporary stock images, to be replaced with HN Pixel's own.","👋 Preview website untuk <b>HN Pixel</b> oleh <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>. Harga contoh sahaja. Kebanyakan gambar ialah gambar stok sementara, akan diganti dengan foto HN Pixel."],
-nWork:["Portfolio","Portfolio"],nVid:["Video","Video"],nAbout:["About","Tentang"],nHl:["Highlights","Sorotan"],nCl:["Clients","Klien"],clH:["Trusted by","Dipercayai oleh"],clS:["Clubs, organisers, couples and companies I've shot for.","Kelab, penganjur, pasangan dan syarikat yang pernah saya rakam."],clN:["Sample names only. HN Pixel's real client list and logos will go here.","Contoh nama sahaja. Senarai dan logo client sebenar HN Pixel akan diletak di sini."],nPk:["Packages","Pakej"],nContact:["Contact","Hubungi"],nBook:["Book a date","Tempah tarikh"],nBookS:["Book","Tempah"],
+nWork:["Portfolio","Portfolio"],nVid:["Video","Video"],nAbout:["About","Tentang"],nHl:["Highlights","Sorotan"],nPk:["Packages","Pakej"],nContact:["Contact","Hubungi"],nBook:["Book a date","Tempah tarikh"],nBookS:["Book","Tempah"],
 hey:["Hey, I'm Hisyam","Hai, saya Hisyam"],h1:["Capturing<br><span>the game</span>","Capturing<br><span>the game</span>"],
-lead:["Freelance photographer and videographer based in Bangi, Kajang and Putrajaya. Sports, weddings, events and dinners, captured with the speed, the grit and the emotion of every moment.","Jurugambar dan videografer freelance di Bangi, Kajang dan Putrajaya. Sukan, perkahwinan, event dan dinner, dirakam dengan semangat dan emosi setiap detik."],
+lead:["Freelance sport and event photographer and videographer based in Bangi, Kajang and Putrajaya. Photos and video that capture the speed, the grit and the emotion of every match.","Jurugambar dan videografer sukan &amp; event freelance di Bangi, Kajang dan Putrajaya. Foto dan video yang merakam kelajuan, semangat dan emosi setiap perlawanan."],
 ctaP:["View portfolio","Lihat portfolio"],ctaB:["Book on WhatsApp","Tempah di WhatsApp"],based1:["Based in","Berpangkalan di"],
 exp:["Explore my work","Lihat hasil kerja"],viewAll:["View all","Lihat semua"],gal:["View gallery","Lihat galeri"],photos:["photos","gambar"],
-cFb:["Football","Bola Sepak"],cWed:["Wedding","Perkahwinan"],cEvt:["Corporate & Events","Korporat & Event"],cDin:["Dinner & Gala","Dinner & Gala"],cRg:["Rugby","Ragbi"],cRunEv:["Runs & Events","Larian & Event"],cReal:["From @hn.pixel","Dari @hn.pixel"],cRun:["Running","Larian"],cEv:["Events","Event"],cAll:["All work","Semua"],
+cFb:["Football","Bola Sepak"],cRg:["Rugby","Ragbi"],cRunEv:["Runs & Events","Larian & Event"],cReal:["From @hn.pixel","Dari @hn.pixel"],cRun:["Running","Larian"],cEv:["Events","Event"],cAll:["All work","Semua"],
 abE:["About me","Tentang saya"],abH:["Hi, I'm Hisyam","Hai, saya Hisyam"],
 ab1:["I'm the freelance photographer and videographer behind HN Pixel, based in Bangi. Most weekends you'll find me on the sidelines shooting photos and video of football and rugby, as well as runs, marathons and events.","Saya jurugambar dan videografer freelance di sebalik HN Pixel, berpangkalan di Bangi. Hujung minggu biasanya saya di tepi padang merakam foto dan video bola sepak dan ragbi, selain larian, maraton dan event."],
 ab2:["I love the split-second moments: the tackle, the goal, the team celebration. That's what I chase in every game.","Saya suka detik sekelip mata: tackle, gol, sambutan pasukan. Itu yang saya kejar dalam setiap perlawanan."],
@@ -500,17 +479,16 @@ fH:["Check a date","Semak tarikh"],fSv:["Service","Servis"],s1:["Photography","F
 vH:["Video &amp; reels","Video &amp; reel"],vMore:["Reels on IG","Reel di IG"],vS:["Highlight reels, matchday recaps and event videos, ready for Instagram and TikTok.","Reel highlight, rumusan hari perlawanan dan video event, sedia untuk Instagram dan TikTok."],v1t:["Highlight reel","Reel highlight"],v1:["Goal of the day","Gol hari ini"],v2t:["Matchday recap","Rumusan perlawanan"],v2:["One on one","Satu lawan satu"],v3t:["Slow motion","Gerak perlahan"],v3:["Penalty moment","Detik penalti"],vNote:["Sample stock clip. The full site will show HN Pixel's own videos.","Klip stok contoh. Website penuh akan guna video HN Pixel sendiri."],
 fN:["Name","Nama"],fD:["Event date","Tarikh acara"],fT:["Event type","Jenis acara"],fL:["Venue","Lokasi"],fO:["Notes (optional)","Nota (pilihan)"],fS:["Send via WhatsApp","Hantar melalui WhatsApp"],fF:["Opens WhatsApp with your message ready to send to HN Pixel.","WhatsApp akan terbuka dengan mesej siap untuk dihantar kepada HN Pixel."],
 fNp:["Your name","Nama anda"],fLp:["e.g. Bangi Stadium","Contoh: Stadium Bangi"],fOp:["Time, number of matches, any requests","Masa, bilangan perlawanan, permintaan lain"],
-o1:["Football / futsal match","Perlawanan bola sepak / futsal"],o2:["Rugby match","Perlawanan ragbi"],o3:["Run / sports event","Larian / event sukan"],o4:["Corporate / community event","Event korporat / komuniti"],o7:["Wedding / engagement","Perkahwinan / pertunangan"],o8:["Annual dinner / gala","Makan malam tahunan / gala"],o5:["Team portraits","Potret pasukan"],o6:["Other","Lain-lain"],
+o1:["Football / futsal match","Perlawanan bola sepak / futsal"],o2:["Rugby match","Perlawanan ragbi"],o3:["Run / sports event","Larian / event sukan"],o4:["Corporate / community event","Event korporat / komuniti"],o5:["Team portraits","Potret pasukan"],o6:["Other","Lain-lain"],
 igT:["Follow my work on Instagram","Ikuti hasil kerja saya di Instagram"],ftT:["Sport & event photography and videography. Bangi, Kajang, Putrajaya.","Fotografi & videografi sukan dan event. Bangi, Kajang, Putrajaya."],ftP:["Portfolio","Portfolio"],ftM:["Menu","Menu"],ftC:["Let's connect","Hubungi"],ftA:["Klang Valley & outstation","Lembah Klang & outstation"],
 ftBy:["Website by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>","Website oleh <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>"],
 shCta:["Book this type of shoot","Tempah sesi macam ni"],swipe:["Swipe or use the arrows to browse","Leret atau guna anak panah untuk lihat"],
-iWed:["Akad nikah, sanding and the moments in between.","Akad nikah, bersanding dan detik-detik di antaranya."],iEvt:["Launches, conferences, graduations and community events.","Pelancaran, konferens, konvokesyen dan event komuniti."],iDin:["Annual dinners, gala nights and award ceremonies.","Makan malam tahunan, malam gala dan majlis anugerah."],
 iFb:["Match action, celebrations and stadium atmosphere.","Aksi perlawanan, sambutan dan suasana stadium."],iRg:["Scrums, lineouts, tackles and tries.","Scrum, lineout, tackle dan try."],iRun:["Marathons, fun runs and community events.","Maraton, larian santai dan event komuniti."],iReal:["Real shots from HN Pixel's Instagram. The full site will show the high-resolution originals.","Gambar sebenar dari Instagram HN Pixel. Website penuh akan guna fail resolusi tinggi."],iAll:["Everything in one place. Tap any photo to view it large.","Semua dalam satu tempat. Tekan gambar untuk lihat besar."],
 stock:["Stock placeholder","Gambar stok sementara"],own:["HN Pixel","HN Pixel"],
 waHero:["Hi HN Pixel! I'd like to ask about booking photo/video for my event.","Hi HN Pixel! Saya nak tanya tentang tempahan foto/video untuk acara saya."],
 waGal:["Hi HN Pixel! I saw your {c} gallery and I'd like to book a shoot.","Hi HN Pixel! Saya tengok galeri {c} anda dan nak tempah sesi."]
 };
-var CN={football:'cFb',rugby:'cRg',runs:'cRunEv',wedding:'cWed',event:'cEvt',dinner:'cDin',real:'cReal',all:'cAll'},CI={football:'iFb',rugby:'iRg',runs:'iRun',wedding:'iWed',event:'iEvt',dinner:'iDin',real:'iReal',all:'iAll'};
+var CN={football:'cFb',rugby:'cRg',runs:'cRunEv',real:'cReal',all:'cAll'},CI={football:'iFb',rugby:'iRg',runs:'iRun',real:'iReal',all:'iAll'};
 var L='en',cur=null,list=[];
 function t(k){var v=T[k];return v?v[L==='en'?0:1]:k}
 function wa(m){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m)}
