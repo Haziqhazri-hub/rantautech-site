@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tide &amp; Wind pro2027 · Beli &amp; Aktif Online (Preview)</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#06121c">
+<link rel="icon" href="img/logo.png">
+<style>
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-700-normal.woff2) format("woff2");font-weight:700 800;font-display:swap}
+:root{--bg:#06121c;--bg2:#0a1b29;--card:#0d2233;--line:rgba(148,200,235,.14);--tx:#e7f0f7;--mut:#93a9ba;--sky:#38bdf8;--blue:#2563eb;--grn:#10b981;--gold:#fbbf24;--red:#f43f5e;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.55;overflow-x:hidden}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.wm{position:fixed;inset:0;z-index:300;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220'%3E%3Ctext x='170' y='118' text-anchor='middle' transform='rotate(-24 170 110)' font-family='Arial,sans-serif' font-size='17' font-weight='700' letter-spacing='4' fill='rgba(255,255,255,.06)'%3EPREVIEW %C2%B7 RANTAU TECH%3C/text%3E%3C/svg%3E")}
+.pbar{background:#E8A845;color:#1a1204;font-size:12.5px;text-align:center;padding:7px 14px;line-height:1.45;font-weight:500}
+.pbar a{text-decoration:underline;font-weight:700}
+.pbar .ps{display:none}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(6,18,28,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo img{width:40px;height:40px;border-radius:10px}
+.logo b{display:block;font-size:16px;font-weight:800;letter-spacing:-.01em;line-height:1.1}
+.logo b i{font-style:normal;color:var(--sky)}
+.logo small{display:block;font-size:11px;color:var(--gold);font-style:italic}
+nav{display:flex;gap:22px;margin-left:auto;font-size:14px;color:var(--mut)}
+nav a:hover{color:var(--tx)}
+.hbtn{flex:none;background:linear-gradient(135deg,var(--sky),var(--blue));color:#fff;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px;box-shadow:0 6px 20px -6px rgba(56,189,248,.6);border:0;cursor:pointer}
+/* hero */
+.hero{position:relative;padding:56px 0 40px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-20% -10% auto;height:620px;background:radial-gradient(600px 320px at 78% 30%,rgba(56,189,248,.18),transparent 70%),radial-gradient(500px 300px at 10% 10%,rgba(16,185,129,.12),transparent 70%);pointer-events:none}
+.waves{position:absolute;left:0;right:0;bottom:0;height:120px;opacity:.5;pointer-events:none}
+.hg{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(251,191,36,.35);background:rgba(251,191,36,.08);padding:6px 12px;border-radius:999px}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+h1{font-size:clamp(34px,5.6vw,58px);line-height:1.04;letter-spacing:-.03em;font-weight:800;margin:18px 0 12px}
+h1 span{background:linear-gradient(90deg,var(--sky),#818cf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:17px;max-width:540px}
+.lead b{color:var(--tx)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 22px;border-radius:14px;font-weight:700;font-size:15.5px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.b1{background:linear-gradient(135deg,var(--sky),var(--blue));color:#fff;box-shadow:0 12px 30px -10px rgba(37,99,235,.8)}
+.b2{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--tx)}
+.paywith{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12.5px;color:var(--mut)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--tx);font-weight:600;font-size:12px}
+.lockic{color:var(--grn)}
+.phone{position:relative;justify-self:center;width:min(300px,78vw)}
+.phone .fr{border-radius:38px;padding:10px;background:linear-gradient(160deg,#1e3a52,#0b1a27);box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08) inset}
+.phone img{border-radius:30px;width:100%;aspect-ratio:506/900;object-fit:cover;object-position:top}
+.toast{position:absolute;left:-46px;bottom:70px;background:rgba(13,34,51,.95);border:1px solid rgba(16,185,129,.4);border-radius:14px;padding:11px 14px;display:flex;gap:10px;align-items:center;box-shadow:0 18px 40px -16px rgba(0,0,0,.8);animation:fl 5s ease-in-out infinite}
+.toast .ok{width:32px;height:32px;border-radius:50%;background:var(--grn);display:grid;place-items:center;font-weight:800;color:#03251a;flex:none}
+.toast b{display:block;font-size:13px}.toast small{color:var(--mut);font-size:11.5px}
+.toast2{left:auto;right:-30px;top:40px;bottom:auto;border-color:rgba(56,189,248,.4);animation-delay:-2.5s}
+.toast2 .ok{background:var(--sky);color:#04202e}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px;max-width:560px}
+.st{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center}
+.st b{display:block;font-size:20px;font-weight:800}
+.st small{font-size:11.5px;color:var(--mut)}
+/* sections */
+section{padding:72px 0;position:relative}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eh{text-align:center;max-width:640px;margin:0 auto 38px}
+.ey{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+h2{font-size:clamp(26px,3.6vw,38px);line-height:1.15;letter-spacing:-.02em;font-weight:800;margin:10px 0 10px}
+.eh p{color:var(--mut)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.sp{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 22px;position:relative}
+.sp .n{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,var(--sky),var(--blue));margin-bottom:14px}
+.sp h3{font-size:17px;margin-bottom:6px}
+.sp p{color:var(--mut);font-size:14.5px}
+.sp .old{margin-top:12px;font-size:12.5px;color:#6f8597;text-decoration:line-through}
+.compare{margin:22px auto 0;max-width:760px;display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:14px}
+.compare div{border-radius:14px;padding:14px 16px;border:1px solid var(--line)}
+.compare .bad{background:rgba(244,63,94,.06);border-color:rgba(244,63,94,.25)}
+.compare .good{background:rgba(16,185,129,.07);border-color:rgba(16,185,129,.35)}
+.compare b{display:block;margin-bottom:4px}
+.compare ul{list-style:none;color:var(--mut)}
+.compare li{padding:2px 0}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:stretch}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 18px;display:flex;flex-direction:column;position:relative}
+.pl.hot{border:1.5px solid var(--gold);background:linear-gradient(180deg,rgba(251,191,36,.08),var(--card) 40%)}
+.pl .tag{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sky);background:rgba(56,189,248,.1);padding:4px 9px;border-radius:999px;align-self:flex-start}
+.pl.hot .tag{color:var(--gold);background:rgba(251,191,36,.12)}
+.ribbon{position:absolute;top:-12px;right:14px;background:var(--gold);color:#2a1d00;font-size:11.5px;font-weight:800;padding:4px 10px;border-radius:999px}
+.pl h3{font-size:19px;margin:12px 0 2px}
+.price{font-size:34px;font-weight:800;letter-spacing:-.02em}
+.price small{font-size:13px;color:var(--mut);font-weight:500}
+.pl p.d{color:var(--mut);font-size:13.5px;margin:4px 0 12px}
+.pl ul{list-style:none;font-size:13.5px;flex:1;margin-bottom:16px}
+.pl li{padding:4px 0 4px 22px;position:relative}
+.pl li:before{content:"✓";position:absolute;left:0;color:var(--grn);font-weight:800}
+.pl li.no{color:#6f8597}.pl li.no:before{content:"🔒";font-size:11px;top:6px}
+.pl .btn{width:100%;padding:13px 14px;font-size:14.5px}
+.pl .free{background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.pl .sub{display:block;text-align:center;margin-top:8px;font-size:12px;color:var(--mut)}
+.secure{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:var(--mut);font-size:13px}
+.secure span{display:flex;align-items:center;gap:6px}
+/* features */
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ft{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.ft .ic{font-size:24px;width:44px;height:44px;display:grid;place-items:center;background:rgba(56,189,248,.1);border-radius:12px;margin-bottom:10px}
+.ft h3{font-size:16px;margin-bottom:4px}
+.ft p{color:var(--mut);font-size:14px}
+/* founder */
+.fd{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;max-width:820px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.fd .av{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#1e3a52,#0b1a27);display:grid;place-items:center;font-size:30px;font-weight:800;color:var(--gold);border:2px solid rgba(251,191,36,.4)}
+.fd q{display:block;color:#c9d8e4;font-size:15.5px;quotes:"“" "”"}
+.fd b{display:block;margin-top:12px}
+.fd small{color:var(--gold);font-size:13px}
+/* faq */
+.faq{max-width:760px;margin:0 auto;display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 18px}
+summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:600;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:12px;font-size:22px;color:var(--sky)}
+details[open] summary:after{content:"–"}
+details p{color:var(--mut);font-size:14.5px;padding-bottom:16px}
+/* cta */
+.cta{text-align:center;background:radial-gradient(500px 200px at 50% 0,rgba(56,189,248,.2),transparent),var(--card);border:1px solid var(--line);border-radius:26px;padding:44px 22px}
+.cta p{color:var(--mut);margin-bottom:22px}
+footer{padding:34px 0 110px;color:var(--mut);font-size:13px;text-align:center;border-top:1px solid var(--line)}
+footer a{text-decoration:underline}
+.fwa{position:fixed;right:16px;bottom:16px;z-index:60;background:#25d366;color:#04230f;font-weight:700;padding:12px 16px;border-radius:999px;box-shadow:0 12px 30px -8px rgba(0,0,0,.6);display:flex;gap:7px;align-items:center;font-size:14px}
+.fwa svg{width:18px;height:18px}
+/* sticky buy bar (phone) */
+.sbar{display:none}
+/* ===== checkout sheet ===== */
+.ov{position:fixed;inset:0;z-index:200;background:rgba(2,8,14,.72);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:16px}
+.ov.on{display:flex}
+.sheet{width:100%;max-width:480px;max-height:calc(100dvh - 32px);overflow:auto;background:#0b1d2b;border:1px solid var(--line);border-radius:24px;box-shadow:0 40px 100px -30px #000;animation:up .28s ease}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+.sh{display:flex;align-items:center;gap:10px;padding:16px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b1d2b;z-index:2}
+.sh img{width:34px;height:34px;border-radius:9px}
+.sh b{font-size:15px}.sh small{display:block;color:var(--mut);font-size:12px}
+.x{margin-left:auto;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.04);cursor:pointer;font-size:18px;line-height:1}
+.prog{display:flex;gap:6px;padding:12px 18px 0}
+.prog i{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.1)}
+.prog i.on{background:linear-gradient(90deg,var(--sky),var(--blue))}
+.sb{padding:16px 18px 20px}
+.step{display:none}.step.on{display:block;animation:fi .25s}
+@keyframes fi{from{opacity:0;transform:translateX(10px)}}
+.lbl{font-size:12.5px;font-weight:600;color:var(--mut);margin:14px 0 6px;display:flex;justify-content:space-between}
+.lbl:first-child{margin-top:0}
+.vsel{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.vo{border:1.5px solid var(--line);border-radius:12px;padding:10px 8px;text-align:center;cursor:pointer;background:rgba(255,255,255,.03)}
+.vo b{display:block;font-size:14px}.vo small{color:var(--mut);font-size:12px}
+.vo.on{border-color:var(--sky);background:rgba(56,189,248,.1)}
+.vo.on small{color:var(--sky)}
+.in{width:100%;background:#06121c;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font-size:16px;outline:none}
+.in:focus{border-color:var(--sky)}
+.in.err{border-color:var(--red)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hint{font-size:12px;color:var(--mut);margin-top:6px}
+.hint b{color:var(--gold)}
+.promo{display:flex;gap:8px}
+.promo .in{flex:1;text-transform:uppercase}
+.promo button{border:1px solid var(--line);background:rgba(255,255,255,.06);border-radius:12px;padding:0 14px;font-weight:700;cursor:pointer}
+.pmsg{font-size:12.5px;margin-top:6px;min-height:0}
+.sum{margin-top:16px;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px}
+.sum div{display:flex;justify-content:space-between;padding:3px 0}
+.sum .disc{color:var(--grn)}
+.sum .tot{border-top:1px dashed var(--line);margin-top:6px;padding-top:9px;font-weight:800;font-size:17px}
+.go{width:100%;margin-top:16px;padding:16px;font-size:16px}
+.go:disabled{opacity:.6;cursor:wait}
+.note{text-align:center;font-size:12px;color:var(--mut);margin-top:10px}
+.mth{display:grid;gap:8px}
+.mo{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;background:rgba(255,255,255,.03)}
+.mo.on{border-color:var(--sky);background:rgba(56,189,248,.08)}
+.mo .mi{width:42px;height:30px;border-radius:7px;display:grid;place-items:center;font-size:11px;font-weight:800;flex:none;color:#fff}
+.mo b{font-size:14.5px;display:block}.mo small{color:var(--mut);font-size:12px}
+.mo .rd{margin-left:auto;width:20px;height:20px;border-radius:50%;border:2px solid var(--line);flex:none}
+.mo.on .rd{border:6px solid var(--sky)}
+.banks{display:none;margin-top:10px}
+.banks.on{display:block}
+.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.bk{border:1.5px solid var(--line);border-radius:10px;padding:9px 4px;text-align:center;font-size:12.5px;font-weight:600;cursor:pointer;background:#06121c}
+.bk.on{border-color:var(--sky);background:rgba(56,189,248,.1)}
+.back{background:none;border:0;color:var(--mut);font-size:13.5px;cursor:pointer;padding:6px 0;margin-bottom:6px}
+/* simulated gateway */
+.gw{border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.gwh{background:#f1f5f9;color:#0f172a;padding:12px 14px;display:flex;align-items:center;gap:8px;font-size:13px}
+.gwh .lk{color:#059669;font-weight:700}
+.gwb{background:#fff;color:#0f172a;padding:20px 16px;text-align:center}
+.gwb .amt{font-size:30px;font-weight:800;margin:4px 0}
+.gwb small{color:#64748b}
+.gwb .bkn{display:inline-block;margin:12px 0 4px;font-weight:700;padding:8px 14px;border-radius:10px;background:#f1f5f9}
+.spin{width:38px;height:38px;border-radius:50%;border:4px solid #e2e8f0;border-top-color:#2563eb;margin:16px auto 8px;animation:sp 0.8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.gwb .ok2{display:none}
+/* success */
+.done{text-align:center}
+.tick{width:72px;height:72px;margin:6px auto 12px;border-radius:50%;background:var(--grn);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(16,185,129,.15);animation:pop .4s cubic-bezier(.3,1.6,.6,1)}
+.tick svg{width:38px;height:38px}
+@keyframes pop{from{transform:scale(.3)}}
+.done h3{font-size:22px}
+.done p{color:var(--mut);font-size:14px}
+.code{margin:16px 0 6px;border:1.5px dashed var(--gold);border-radius:14px;padding:14px;background:rgba(251,191,36,.06)}
+.code small{display:block;color:var(--gold);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.code b{display:block;font-size:26px;letter-spacing:.12em;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;margin:4px 0}
+.code button{border:0;background:var(--gold);color:#2a1d00;font-weight:800;border-radius:10px;padding:8px 14px;cursor:pointer;font-size:13px}
+.rcpt{text-align:left;font-size:13px;margin-top:14px;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.rcpt div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.rcpt span:first-child{color:var(--mut)}
+.sent{display:grid;gap:6px;margin-top:12px;text-align:left;font-size:13px}
+.sent div{display:flex;gap:8px;align-items:center;color:var(--mut)}
+.sent div:before{content:"✓";color:var(--grn);font-weight:800}
+.demo{margin-top:14px;font-size:11.5px;color:#7d93a4;background:rgba(232,168,69,.08);border:1px solid rgba(232,168,69,.25);border-radius:10px;padding:8px 10px;text-align:left}
+@media(max-width:980px){.plans{grid-template-columns:1fr 1fr}.feats{grid-template-columns:1fr 1fr}nav{display:none}.hbtn{margin-left:auto}}
+@media(max-width:760px){
+ .pbar .pl2{display:none}.pbar .ps{display:inline}.pbar{font-size:12px;padding:6px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .hg{grid-template-columns:1fr;gap:34px}.hero{padding:34px 0 26px}
+ .lead{font-size:15.5px}
+ .ctas .btn{flex:1 1 100%}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .toast{left:-14px;bottom:40px}.toast2{right:-14px;top:24px}
+ .steps{grid-template-columns:1fr}.compare{grid-template-columns:1fr}
+ .plans{grid-template-columns:1fr}.feats{grid-template-columns:1fr}
+ section{padding:56px 0}
+ .fd{grid-template-columns:1fr;text-align:center;justify-items:center}
+ .logo small{display:none}.logo b{font-size:15px}.logo img{width:36px;height:36px}
+ .hbtn{padding:9px 14px;font-size:13px}
+ .fwa{bottom:84px}
+ .fwa span{display:none}.fwa{padding:13px}
+ .sbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;gap:10px;align-items:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(6,18,28,.95);border-top:1px solid var(--line);backdrop-filter:blur(12px);transform:translateY(110%);transition:transform .25s}
+ .sbar.on{transform:none}
+ .sbar div{flex:1;font-size:12px;color:var(--mut);line-height:1.3}.sbar div b{display:block;color:var(--tx);font-size:14px}
+ .sbar .btn{padding:12px 18px;font-size:14.5px}
+ .ov{padding:0;align-items:flex-end}
+ .sheet{max-width:none;border-radius:22px 22px 0 0;max-height:94dvh}
+ @keyframes up{from{transform:translateY(100%)}}
+}
+</style>
+</head>
+<body>
+<div class="wm" aria-hidden="true"></div>
+<div class="pbar"><span class="pl2">👋 Preview website untuk <b>Tide &amp; Wind pro2027</b> oleh <a href="https://rantautech.my" target="_blank" rel="noopener">Rantau Tech</a>. Bayaran di halaman ini ialah simulasi, tiada wang sebenar ditolak.</span><span class="ps">👋 Preview oleh <a href="https://rantautech.my" target="_blank" rel="noopener">Rantau Tech</a> · bayaran simulasi</span></div>
+
+<header>
+ <div class="wrap hd">
+  <a class="logo" href="#"><img src="img/logo.png" alt="Logo Tide &amp; Wind"><span><b>Tide &amp; Wind <i>pro2027</i></b><small>Dari Bangsa untuk Nusa</small></span></a>
+  <nav><a href="#cara">Cara Beli</a><a href="#harga">Versi &amp; Harga</a><a href="#fungsi">Fungsi</a><a href="#faq">Soalan Lazim</a></nav>
+  <button class="hbtn" data-buy="pro">Beli Sekarang</button>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <svg class="waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C 240 20 480 110 720 60 S 1200 20 1440 70 V120 H0Z" fill="rgba(56,189,248,.06)"/><path d="M0 90 C 260 50 520 120 780 80 S 1240 60 1440 95 V120 H0Z" fill="rgba(56,189,248,.05)"/></svg>
+ <div class="wrap hg">
+  <div>
+   <span class="pill">Edisi Rasmi 2027 · Kini boleh bayar online</span>
+   <h1>Bayar sekarang,<br><span>terus guna di laut.</span></h1>
+   <p class="lead">Aplikasi pasang surut, cuaca maritim, ramalan ombak 7 hari dan rekod lubuk untuk pemancing Malaysia, dengan <b>142 stesen seluruh negara</b>. Pilih versi, bayar guna FPX, kad atau e-wallet, dan <b>kod pengaktifan dihantar terus ke WhatsApp anda</b>.</p>
+   <div class="ctas">
+    <button class="btn b1" data-buy="pro">🔓 Beli &amp; Aktif Sekarang</button>
+    <a class="btn b2" href="#harga">⬇️ Lihat 4 Versi &amp; Harga</a>
+   </div>
+   <div class="paywith"><span class="lockic">🔒</span> Bayaran selamat: <span class="chip">FPX</span><span class="chip">Visa / Mastercard</span><span class="chip">DuitNow QR</span><span class="chip">TNG eWallet</span></div>
+   <div class="stats">
+    <div class="st"><b style="color:var(--sky)">142</b><small>Stesen Malaysia</small></div>
+    <div class="st"><b style="color:var(--gold)">365 Hari</b><small>Jadual 2027</small></div>
+    <div class="st"><b style="color:var(--grn)">Offline</b><small>Guna di laut</small></div>
+    <div class="st"><b style="color:var(--red)">SOS K1</b><small>Kecemasan</small></div>
+   </div>
+  </div>
+  <div class="phone">
+   <div class="fr"><img src="img/app-kalendar.jpg" alt="Paparan kalendar pasang surut Tide &amp; Wind pro2027"></div>
+   <div class="toast toast2"><span class="ok" style="font-size:11px">RM</span><span><b>Bayaran diterima</b><small>Pro+ · RM130 · FPX</small></span></div>
+   <div class="toast"><span class="ok">✓</span><span><b>Kod dihantar ke WhatsApp</b><small>Aktif dalam 1 minit</small></span></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="cara">
+ <div class="wrap">
+  <div class="eh"><span class="ey">Cara Beli</span><h2>3 langkah, tak perlu tunggu balasan</h2><p>Dulu kena WhatsApp, tunggu nombor akaun, buat transfer dan hantar resit. Sekarang semuanya siap dalam satu halaman, 24 jam sehari.</p></div>
+  <div class="steps">
+   <div class="sp"><div class="n">1</div><h3>Pilih versi</h3><p>Lite, Pro atau Pro+. Masukkan nama, nombor WhatsApp dan <b>ID Peranti 4-digit</b> dari aplikasi.</p></div>
+   <div class="sp"><div class="n">2</div><h3>Bayar online</h3><p>FPX semua bank utama, kad debit/kredit, DuitNow QR atau e-wallet. Resit dihantar ke emel.</p></div>
+   <div class="sp"><div class="n">3</div><h3>Terima kod &amp; aktif</h3><p>Kod pengaktifan keluar di skrin dan dihantar ke WhatsApp anda. Masukkan dalam aplikasi, siap.</p></div>
+  </div>
+  <div class="compare">
+   <div class="bad"><b>❌ Cara lama</b><ul><li>WhatsApp dan tunggu dibalas</li><li>Transfer manual, hantar resit</li><li>Malam atau hujung minggu terpaksa tunggu</li></ul></div>
+   <div class="good"><b>✅ Cara baru</b><ul><li>Bayar sendiri bila-bila masa</li><li>Pengesahan bayaran automatik</li><li>Kod terus sampai, boleh terus ke laut</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="harga">
+ <div class="wrap">
+  <div class="eh"><span class="ey">Pilihan Pakej 2027</span><h2>4 versi ikut keperluan anda</h2><p>Mula dengan versi percuma, naik taraf bila-bila masa. Semua harga untuk langganan setahun.</p></div>
+  <div class="plans">
+   <article class="pl">
+    <span class="tag">Percuma</span><h3>Tide &amp; Wind Free</h3>
+    <div class="price">RM0 <small>/ 3 bulan</small></div>
+    <p class="d">Cuba sendiri paparan &amp; ketepatan jadual sebelum naik taraf.</p>
+    <ul><li>Jadual Pasang Surut 3 Bulan (142 Stesen)</li><li>Waktu Solat &amp; Arah Kiblat</li><li>SOS Kelas 1 &amp; Kongsi Lokasi</li><li>Banner Amaran Cuaca METMalaysia</li><li>Trial 3 hari fungsi Pro</li></ul>
+    <a class="btn free" href="https://dl.tidewindpro.com/TideWind-Free-2027.apk" rel="noopener">⬇️ Muat Turun FREE (.APK)</a>
+    <span class="sub">Tiada bayaran diperlukan</span>
+   </article>
+   <article class="pl">
+    <span class="tag">Jimat &amp; Lengkap Asas</span><h3>Tide &amp; Wind Lite</h3>
+    <div class="price">RM30 <small>/ setahun</small></div>
+    <p class="d">Untuk pemancing pantai &amp; muara yang fokus pada jadual air.</p>
+    <ul><li>Jadual Pasang Surut 12 Bulan</li><li>Fasa Bulan &amp; Status Air Hijrah</li><li>Barometer &amp; Meter Ikan Hijrah</li><li>Graf Pasang &amp; Surut (24 Jam)</li><li>Waktu Solat, SOS K1 &amp; Kongsi Lokasi</li><li class="no">Tab Angin &amp; Cuaca</li><li class="no">Peta &amp; Jurnal Lubuk</li></ul>
+    <button class="btn b1" data-buy="lite">Beli Lite · RM30</button>
+    <span class="sub">Kod terus ke WhatsApp</span>
+   </article>
+   <article class="pl">
+    <span class="tag">Tiada Fungsi Dikunci</span><h3>Tide &amp; Wind Pro</h3>
+    <div class="price">RM60 <small>/ setahun</small></div>
+    <p class="d">Pakej harian lengkap dengan Peta Lubuk, Radar Hujan &amp; Cuaca Langsung.</p>
+    <ul><li><b>Semua fungsi Lite</b> (12 bulan)</li><li>Tab Angin &amp; Cuaca Langsung</li><li>Peta Satelit, Radar Hujan &amp; Jurnal Lubuk</li><li>Chartplotter Offline &amp; 3 Ciri Sandaran</li><li>SOS Kelas 1 &amp; Kongsi Lokasi</li></ul>
+    <button class="btn b1" data-buy="pro">Beli Pro · RM60</button>
+    <span class="sub">Kod terus ke WhatsApp</span>
+   </article>
+   <article class="pl hot">
+    <span class="ribbon">★ Paling Lengkap</span>
+    <span class="tag">Edisi Penuh</span><h3>Tide &amp; Wind Pro+</h3>
+    <div class="price">RM130 <small>/ setahun</small></div>
+    <p class="d">Untuk pemancing tegar, tekong bot &amp; perairan laut dalam.</p>
+    <ul><li><b>Semua fungsi Pro</b> (12 bulan)</li><li>Graf Pasang Surut 7 Hari (Golden Hour &amp; Tide Brake)</li><li>Graf Ombak &amp; Alun 7 Hari Skrin Penuh</li><li>Bacaan Indeks UV LIVE</li><li>Jurnal Lubuk, 3 Backup &amp; Chartplotter</li></ul>
+    <button class="btn b1" data-buy="proplus" style="background:linear-gradient(135deg,#fbbf24,#f59e0b);color:#2a1d00">Beli Pro+ · RM130</button>
+    <span class="sub">Kod terus ke WhatsApp</span>
+   </article>
+  </div>
+  <div class="secure"><span>🔒 Pembayaran disulitkan SSL</span><span>🏦 FPX semua bank utama</span><span>🧾 Resit automatik ke emel</span><span>💬 Sokongan WhatsApp</span></div>
+ </div>
+</section>
+
+<section class="alt" id="fungsi">
+ <div class="wrap">
+  <div class="eh"><span class="ey">Keupayaan Aplikasi</span><h2>Semua keperluan pemancing dalam satu aplikasi</h2><p>Direka untuk keadaan laut sebenar di perairan Malaysia, pantas dibuka, jimat data dan berfungsi di luar liputan.</p></div>
+  <div class="feats">
+   <div class="ft"><div class="ic">🌊</div><h3>142 Stesen Pasang Surut</h3><p>Data 365 hari bagi Semenanjung, Sabah, Sarawak dan Labuan, tersimpan dalam aplikasi.</p></div>
+   <div class="ft"><div class="ic">📈</div><h3>Graf 7 Hari &amp; Kalendar Hijrah</h3><p>Fasa bulan, status air, Golden Hour dan Tide Brake untuk rancang trip.</p></div>
+   <div class="ft"><div class="ic">🐟</div><h3>Barometer &amp; Meter Ikan</h3><p>Tekanan udara (hPa) dan petunjuk aktiviti ikan mengikut kiraan Hijrah.</p></div>
+   <div class="ft"><div class="ic">💨</div><h3>Cuaca, Ombak &amp; UV</h3><p>Angin (knots), arus laut, graf ombak 7 hari skrin penuh dan Indeks UV LIVE.</p></div>
+   <div class="ft"><div class="ic">🗺️</div><h3>Chartplotter &amp; Jurnal Lubuk</h3><p>Rekod lubuk, ikan, umpan dan kedalaman, dengan 3 kaedah sandaran.</p></div>
+   <div class="ft"><div class="ic">🚨</div><h3>SOS Kecemasan Kelas 1</h3><p>Hantar koordinat tepat kepada waris melalui WhatsApp atau SMS walaupun 1 bar.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="fd">
+   <div class="av">SM</div>
+   <div><q>Aplikasi ini hasil tangan anak kampung untuk memudahkan komuniti nelayan, pemancing, pengusaha bot, rumah rakit serta kelong di seluruh Malaysia. Ia sengaja tidak diletakkan di Play Store bagi mengelakkan caj komisen 15%, supaya harganya lebih mampu milik.</q><b>Saifudin bin Mazlan</b><small>Pengasas &amp; Pengarah Teknikal, Tide &amp; Wind</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="faq">
+ <div class="wrap">
+  <div class="eh"><span class="ey">Soalan Lazim</span><h2>Tentang pembayaran &amp; pengaktifan</h2></div>
+  <div class="faq">
+   <details open><summary>Berapa lama kod pengaktifan sampai selepas bayar?</summary><p>Serta-merta. Kod keluar di skrin sebaik bayaran disahkan, dan salinannya dihantar ke WhatsApp serta emel anda.</p></details>
+   <details><summary>Di mana saya boleh cari ID Peranti 4-digit?</summary><p>Buka aplikasi Tide &amp; Wind, tekan ikon ⓘ di bahagian atas. ID Peranti 4-digit dipaparkan di situ. Kod pengaktifan dijana khas untuk ID ini.</p></details>
+   <details><summary>Kaedah bayaran apa yang diterima?</summary><p>FPX (Maybank2u, CIMB Clicks, Bank Islam, RHB, Public Bank, BSN dan bank lain), kad debit/kredit Visa &amp; Mastercard, DuitNow QR serta e-wallet seperti Touch 'n Go.</p></details>
+   <details><summary>Selamat ke bayar online di sini?</summary><p>Ya. Bayaran diproses oleh gerbang pembayaran berlesen Malaysia. Maklumat bank dan kad anda tidak disimpan di laman ini.</p></details>
+   <details><summary>Saya tukar telefon. Perlu bayar semula?</summary><p>Tidak. WhatsApp kami dengan nombor resit anda, dan kami keluarkan kod baru untuk ID peranti baru dalam tempoh langganan.</p></details>
+   <details><summary>Bayaran berjaya tapi kod tak sampai?</summary><p>Semak folder spam emel anda, atau WhatsApp kami di 017-650 5644 bersama nombor resit. Kami akan bantu segera.</p></details>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="cta"><h2>Sedia turun ke laut?</h2><p>Aktifkan Tide &amp; Wind pro2027 sekarang. Bayar dalam 1 minit, kod terus ke WhatsApp.</p>
+   <div class="ctas" style="justify-content:center;margin:0"><button class="btn b1" data-buy="proplus">🔓 Beli Pro+ · RM130</button><button class="btn b2" data-buy="pro">Pilih versi lain</button></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><b style="color:var(--tx)">Tide &amp; Wind pro2027</b> · <i>Dari Bangsa untuk Nusa</i><br>Pakej Rasmi: com.kl.sesumpahhitam · © 2026–2027 Hak Cipta Terpelihara<br><br>Website oleh <a href="https://rantautech.my" target="_blank" rel="noopener">Rantau Tech</a></div></footer>
+
+<a class="fwa" href="https://wa.me/60176505644?text=Salam%2C%20saya%20ingin%20bertanya%20tentang%20Tide%20%26%20Wind%20pro2027." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-3-1-5-3.6-5.2-3.8-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+
+<div class="sbar" id="sbar"><div><b>Pro+ · RM130/tahun</b>Bayar online, kod terus ke WhatsApp</div><button class="btn b1" data-buy="proplus">Beli Sekarang</button></div>
+
+<!-- ===== CHECKOUT ===== -->
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Pembayaran">
+ <div class="sheet">
+  <div class="sh"><img src="img/logo.png" alt=""><span><b>Beli Kod Pengaktifan</b><small>Tide &amp; Wind pro2027</small></span><button class="x" id="xbtn" aria-label="Tutup">×</button></div>
+  <div class="prog"><i class="on"></i><i></i><i></i></div>
+  <div class="sb">
+
+   <!-- step 1 -->
+   <div class="step on" id="s1">
+    <div class="lbl">Pilih versi</div>
+    <div class="vsel">
+     <div class="vo" data-v="lite"><b>Lite</b><small>RM30</small></div>
+     <div class="vo" data-v="pro"><b>Pro</b><small>RM60</small></div>
+     <div class="vo" data-v="proplus"><b>Pro+ ★</b><small>RM130</small></div>
+    </div>
+    <div class="lbl">Nama penuh</div>
+    <input class="in" id="fn" placeholder="Contoh: Abang Din" autocomplete="name">
+    <div class="row2">
+     <div><div class="lbl">No. WhatsApp</div><input class="in" id="fw" inputmode="tel" placeholder="012-345 6789" autocomplete="tel"></div>
+     <div><div class="lbl"><span>ID Peranti</span><span style="color:var(--gold)">4-digit</span></div><input class="in" id="fid" inputmode="numeric" maxlength="4" placeholder="0000"></div>
+    </div>
+    <div class="hint">ID Peranti ada dalam aplikasi: tekan ikon <b>ⓘ</b> di atas skrin utama.</div>
+    <div class="lbl">Emel (untuk resit)</div>
+    <input class="in" id="fe" type="email" inputmode="email" placeholder="nama@email.com" autocomplete="email">
+    <div class="lbl"><span>Kod promo</span><span>pilihan</span></div>
+    <div class="promo"><input class="in" id="fp" placeholder="Cth: LAUT10"><button type="button" id="pbtn">Guna</button></div>
+    <div class="pmsg" id="pmsg"></div>
+    <div class="sum" id="sum1"></div>
+    <button class="btn b1 go" id="to2">Teruskan ke pembayaran →</button>
+    <div class="note">🔒 Maklumat anda hanya digunakan untuk menghantar kod pengaktifan.</div>
+   </div>
+
+   <!-- step 2 -->
+   <div class="step" id="s2">
+    <button class="back" data-back="1">← Ubah butiran</button>
+    <div class="lbl">Kaedah pembayaran</div>
+    <div class="mth">
+     <div class="mo on" data-m="fpx"><span class="mi" style="background:#1d4ed8">FPX</span><span><b>Perbankan Online (FPX)</b><small>Semua bank utama Malaysia</small></span><span class="rd"></span></div>
+     <div class="banks on" id="banks"><div class="bgrid">
+      <div class="bk on">Maybank2u</div><div class="bk">CIMB Clicks</div><div class="bk">Bank Islam</div><div class="bk">RHB</div><div class="bk">Public Bank</div><div class="bk">BSN</div><div class="bk">Hong Leong</div><div class="bk">AmBank</div><div class="bk">Bank Rakyat</div>
+     </div></div>
+     <div class="mo" data-m="card"><span class="mi" style="background:linear-gradient(135deg,#1a1f71,#eb001b)">KAD</span><span><b>Kad Debit / Kredit</b><small>Visa, Mastercard</small></span><span class="rd"></span></div>
+     <div class="mo" data-m="qr"><span class="mi" style="background:#e11d48">QR</span><span><b>DuitNow QR</b><small>Imbas dengan mana-mana app bank</small></span><span class="rd"></span></div>
+     <div class="mo" data-m="ew"><span class="mi" style="background:#0ea5e9">eW</span><span><b>E-Wallet</b><small>Touch 'n Go, GrabPay, Boost</small></span><span class="rd"></span></div>
+    </div>
+    <div class="sum" id="sum2"></div>
+    <button class="btn b1 go" id="pay">Bayar sekarang</button>
+    <div class="note">🔒 Anda akan dibawa ke gerbang pembayaran selamat (Billplz / Stripe).</div>
+   </div>
+
+   <!-- step 3: simulated gateway -->
+   <div class="step" id="s3">
+    <div class="gw">
+     <div class="gwh"><span class="lk">🔒</span> Gerbang pembayaran (simulasi preview)</div>
+     <div class="gwb">
+      <small>Bayaran kepada</small><div style="font-weight:700">Tide &amp; Wind pro2027</div>
+      <div class="amt" id="gamt">RM130.00</div>
+      <span class="bkn" id="gbank">Maybank2u</span>
+      <div class="spin"></div>
+      <small id="gst">Menghubungi bank anda…</small>
+     </div>
+    </div>
+    <div class="note">Dalam versi sebenar, pelanggan log masuk ke bank / kad seperti biasa. Preview ini tidak menolak wang sebenar.</div>
+   </div>
+
+   <!-- step 4: success -->
+   <div class="step done" id="s4">
+    <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#03251a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h3>Bayaran berjaya!</h3>
+    <p id="dmsg">Terima kasih. Langganan anda aktif sehingga Disember 2027.</p>
+    <div class="code"><small>Kod Pengaktifan · ID <span id="did">0000</span></small><b id="dcode">TW-0000-0000</b><button id="cpy">Salin kod</button></div>
+    <div class="sent"><div id="swa">Salinan kod dihantar ke WhatsApp</div><div id="sem">Resit dihantar ke emel</div><div>Buka aplikasi › Aktifkan › tampal kod</div></div>
+    <div class="rcpt" id="rcpt"></div>
+    <button class="btn b2 go" id="fin">Selesai</button>
+    <div class="demo">ℹ️ Preview: kod di atas ialah contoh rawak. Dalam versi sebenar, kod dijana mengikut sistem pengaktifan Tide &amp; Wind dan dihantar automatik.</div>
+   </div>
+
+  </div>
+ </div>
+</div>
+
+<script>
+const P={lite:{n:"Lite",p:30},pro:{n:"Pro",p:60},proplus:{n:"Pro+",p:130}};
+const PROMO={LAUT10:.10,PANCING5:.05};
+let st={v:"proplus",disc:0,code:"",m:"fpx",bank:"Maybank2u"};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const rm=n=>"RM"+n.toFixed(2);
+function tot(){const b=P[st.v].p;return {b,d:Math.round(b*st.disc*100)/100,t:Math.round(b*(1-st.disc)*100)/100}}
+function sum(el){const t=tot();el.innerHTML=`<div><span>Tide &amp; Wind ${P[st.v].n} · 12 bulan</span><span>${rm(t.b)}</span></div>`+(t.d?`<div class="disc"><span>Promo ${st.code}</span><span>−${rm(t.d)}</span></div>`:"")+`<div class="tot"><span>Jumlah</span><span>${rm(t.t)}</span></div>`}
+function setV(v){st.v=v;$$(".vo").forEach(e=>e.classList.toggle("on",e.dataset.v===v));sum($("#sum1"));sum($("#sum2"));$("#pay").textContent="Bayar "+rm(tot().t)+" sekarang"}
+function go(n){$$(".step").forEach((e,i)=>e.classList.toggle("on",i===n-1));$$(".prog i").forEach((e,i)=>e.classList.toggle("on",i<Math.min(n,3)));$(".sheet").scrollTop=0}
+function open(v){setV(v||"proplus");go(1);$("#ov").classList.add("on");document.body.classList.add("lock")}
+function close(){$("#ov").classList.remove("on");document.body.classList.remove("lock")}
+$$("[data-buy]").forEach(b=>b.addEventListener("click",()=>open(b.dataset.buy)));
+$$(".vo").forEach(e=>e.addEventListener("click",()=>setV(e.dataset.v)));
+$("#xbtn").onclick=close;$("#fin").onclick=close;
+$("#ov").addEventListener("click",e=>{if(e.target.id==="ov")close()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+$$("[data-back]").forEach(b=>b.onclick=()=>go(+b.dataset.back));
+$("#fid").addEventListener("input",e=>e.target.value=e.target.value.replace(/\D/g,"").slice(0,4));
+$("#pbtn").onclick=()=>{const c=$("#fp").value.trim().toUpperCase(),m=$("#pmsg");if(PROMO[c]){st.disc=PROMO[c];st.code=c;m.style.color="var(--grn)";m.textContent=`✓ Kod ${c} digunakan: diskaun ${PROMO[c]*100}%`}else{st.disc=0;st.code="";m.style.color="var(--red)";m.textContent=c?"Kod promo tidak sah. Cuba LAUT10 (contoh).":""}setV(st.v)};
+$("#to2").onclick=()=>{let ok=true;const chk=(id,f)=>{const el=$(id),g=f(el.value.trim());el.classList.toggle("err",!g);if(!g)ok=false};
+ chk("#fn",v=>v.length>1);chk("#fw",v=>v.replace(/\D/g,"").length>=9);chk("#fid",v=>/^\d{4}$/.test(v));chk("#fe",v=>/^\S+@\S+\.\S+$/.test(v));
+ if(ok)go(2);else{const e=$(".in.err");e&&e.focus()}};
+$$(".mo").forEach(e=>e.addEventListener("click",()=>{st.m=e.dataset.m;$$(".mo").forEach(x=>x.classList.toggle("on",x===e));$("#banks").classList.toggle("on",st.m==="fpx")}));
+$$(".bk").forEach(e=>e.addEventListener("click",()=>{st.bank=e.textContent;$$(".bk").forEach(x=>x.classList.toggle("on",x===e))}));
+const ML={fpx:()=>"FPX · "+st.bank,card:()=>"Kad Visa •••• 4242",qr:()=>"DuitNow QR",ew:()=>"Touch 'n Go eWallet"};
+$("#pay").onclick=()=>{$("#gamt").textContent=rm(tot().t);$("#gbank").textContent=ML[st.m]();$("#gst").textContent="Menghubungi bank anda…";go(3);
+ setTimeout(()=>$("#gst").textContent="Mengesahkan bayaran…",1300);
+ setTimeout(done,2700)};
+function rnd(n){const a="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";let s="";for(let i=0;i<n;i++)s+=a[Math.floor(Math.random()*a.length)];return s}
+function done(){const id=$("#fid").value,code=`TW-${rnd(4)}-${rnd(4)}`,ref="TW"+Date.now().toString().slice(-8),t=tot(),wa=$("#fw").value.trim();
+ $("#did").textContent=id;$("#dcode").textContent=code;
+ $("#dmsg").textContent=`Terima kasih, ${$("#fn").value.trim().split(" ")[0]}. Tide & Wind ${P[st.v].n} aktif sehingga Disember 2027.`;
+ $("#swa").textContent="Salinan kod dihantar ke WhatsApp "+wa;$("#sem").textContent="Resit dihantar ke "+$("#fe").value.trim();
+ const d=new Date();$("#rcpt").innerHTML=`<div><span>No. resit</span><span>${ref}</span></div><div><span>Pakej</span><span>${P[st.v].n} · 12 bulan</span></div><div><span>Kaedah</span><span>${ML[st.m]()}</span></div><div><span>Jumlah dibayar</span><span><b>${rm(t.t)}</b></span></div><div><span>Tarikh</span><span>${d.toLocaleDateString("ms-MY",{day:"numeric",month:"short",year:"numeric"})}, ${d.toLocaleTimeString("ms-MY",{hour:"2-digit",minute:"2-digit"})}</span></div>`;
+ go(4);$$(".prog i").forEach(e=>e.classList.add("on"))}
+$("#cpy").onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText($("#dcode").textContent);$("#cpy").textContent="✓ Disalin"};
+// sticky buy bar on phone after hero
+const io=new IntersectionObserver(([en])=>$("#sbar").classList.toggle("on",!en.isIntersecting&&!$("#ov").classList.contains("on")),{threshold:0});io.observe($(".hero .ctas"));
+setV("proplus");
+</script>
+</body>
+</html>
