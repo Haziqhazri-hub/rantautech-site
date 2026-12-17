@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PhotoBooth · Sewa Photobooth Self-Service untuk Majlis Anda</title>
+<meta name="description" content="Sewa photobooth self-service untuk majlis kahwin, hari jadi, korporat dan graduasi. Ambil gambar sendiri, cetak segera, muat turun melalui QR.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFF6EC">
+<link rel="icon" type="image/png" href="img/logo.png"><link rel="apple-touch-icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.pexels.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF6EC;--paper:#FFFBF5;--ink:#3A0B18;--ink2:#6B3A47;--mute:#98707A;--line:rgba(58,11,24,.1);--pink:#E03C67;--pink2:#C42A55;--blush:#FDE3EA;--cream:#FDE7A6;--sun:#FFC83D;--navy:#1E2F8F;--violet:#7A3FD1;--r:20px}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(700px 500px at 100% 0%,rgba(224,60,103,.13),transparent 60%),
+ radial-gradient(700px 520px at 0% 45%,rgba(255,200,61,.16),transparent 60%),
+ radial-gradient(600px 500px at 90% 95%,rgba(122,63,209,.08),transparent 60%),
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='2' cy='2' r='1.1' fill='%23E03C67' fill-opacity='.13'/%3E%3C/svg%3E"),var(--bg)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.fd{font-family:Fredoka,"Plus Jakarta Sans",sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.05}
+.scr{font-family:Pacifico,cursive;font-weight:400;color:var(--pink)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--pink)}
+.eyebrow::before{content:"";width:18px;height:3px;border-radius:3px;background:var(--pink)}
+h2.fd{font-size:clamp(32px,4.6vw,50px);margin:12px 0 12px}
+.lead{color:var(--ink2);font-size:17px;max-width:620px}
+
+/* preview bar + watermark */
+.pbar{background:var(--ink);color:#F7DDE3;font-size:12.5px;text-align:center;padding:7px 14px;line-height:1.45}
+.pbar b{color:#fff}.pbar .ps{display:none}
+.wm{position:fixed;inset:0;z-index:300;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220'%3E%3Ctext x='170' y='118' text-anchor='middle' transform='rotate(-24 170 110)' font-family='Arial,sans-serif' font-size='17' font-weight='700' letter-spacing='4' fill='rgba(58,11,24,.075)'%3EPREVIEW %C2%B7 RANTAU TECH%3C/text%3E%3C/svg%3E")}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,246,236,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+header.sc{border-color:var(--line);box-shadow:0 6px 24px -18px rgba(58,11,24,.4)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{width:52px;height:50px;object-fit:contain}
+.logo b{font-family:Fredoka;font-size:22px;font-weight:700;line-height:1}
+.logo b span{color:var(--pink)}
+.links{display:flex;gap:26px;font-weight:600;font-size:15px;color:var(--ink2)}
+.links a:hover{color:var(--pink)}
+.nr{display:flex;align-items:center;gap:10px}
+.lang{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{font-size:12px;font-weight:800;color:var(--mute);background:none;border:0;padding:6px 10px;border-radius:999px;cursor:pointer;letter-spacing:.04em}
+.lang button.on{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:15.5px;border-radius:999px;padding:15px 26px;border:0;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-p{background:var(--pink);color:#fff;box-shadow:0 12px 26px -10px rgba(224,60,103,.75),inset 0 -3px 0 rgba(0,0,0,.12)}
+.btn-p:hover{background:var(--pink2);transform:translateY(-2px)}
+.btn-o{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.btn-o:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--ink)}
+.nbtn{padding:11px 18px;font-size:14px}.nbtn .ns{display:none}
+
+/* hero */
+.hero{padding:56px 0 40px;position:relative}
+.hg{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 8px;font-size:13px;font-weight:700;color:var(--ink2);box-shadow:0 6px 18px -12px rgba(58,11,24,.35)}
+.pill i{width:22px;height:22px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-style:normal;font-size:12px}
+.hero h1{font-size:clamp(44px,6.6vw,80px);margin:20px 0 18px}
+.hero h1 .scr{font-size:.92em;display:inline-block;transform:rotate(-3deg);margin-right:.08em;line-height:1.25}
+.hero h1 .hl{position:relative;white-space:nowrap;z-index:0}
+.hero h1 .hl::after{content:"";position:absolute;left:-4px;right:-4px;bottom:.08em;height:.32em;background:var(--sun);border-radius:6px;z-index:-1;transform:rotate(-1deg)}
+.trio{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:Fredoka;font-weight:600;font-size:18px;color:var(--navy);margin-bottom:28px}
+.trio span{display:inline-flex;align-items:center;gap:8px}
+.trio span+span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--pink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin-top:16px;font-size:13px;color:var(--mute);display:flex;align-items:center;gap:8px}
+.note svg{width:16px;height:16px;color:var(--pink)}
+
+/* booth mockup */
+.stage{position:relative;height:540px}
+.kiosk{position:absolute;left:50%;top:6px;transform:translateX(-50%);width:250px;display:flex;flex-direction:column;align-items:center;z-index:2}
+.cam{width:64px;height:18px;background:#1b1b22;border-radius:8px 8px 4px 4px;position:relative}
+.cam::after{content:"";position:absolute;left:50%;top:4px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#7aa0ff,#0b1640 60%)}
+.scrn{width:250px;height:340px;background:#15151c;border-radius:16px;padding:10px;box-shadow:0 30px 60px -24px rgba(30,47,143,.55),inset 0 0 0 2px #2a2a35}
+.scrn-in{width:100%;height:100%;border-radius:9px;background:#fff;overflow:hidden;position:relative}
+.shot{position:absolute;inset:0;opacity:0;transition:opacity .6s}
+.shot.on{opacity:1}
+.shot img{width:100%;height:100%;object-fit:cover}
+.hud{position:absolute;left:0;right:0;bottom:0;padding:10px;background:linear-gradient(transparent,rgba(0,0,0,.6));color:#fff;font-size:11.5px;font-weight:700;display:flex;justify-content:space-between;align-items:flex-end}
+.cnt{position:absolute;inset:0;display:grid;place-items:center;font-family:Fredoka;font-size:92px;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45);pointer-events:none;opacity:0}
+.cnt.go{animation:cnt .9s ease-out}
+@keyframes cnt{0%{opacity:0;transform:scale(1.6)}25%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.8)}}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.flash.go{animation:fl .5s ease-out}
+@keyframes fl{0%{opacity:.95}100%{opacity:0}}
+.qr{width:40px;height:40px;background:#fff;border-radius:6px;padding:4px}
+.qr svg{width:100%;height:100%}
+.pole{width:18px;height:120px;background:linear-gradient(90deg,#24242c,#3a3a46,#24242c)}
+.base{width:150px;height:16px;border-radius:8px;background:#1b1b22;box-shadow:0 18px 30px -12px rgba(0,0,0,.35)}
+.strip{position:absolute;width:118px;background:#fff;padding:8px 8px 22px;border-radius:4px;box-shadow:0 22px 40px -20px rgba(58,11,24,.55);z-index:3}
+.strip img{width:100%;aspect-ratio:1/1;object-fit:cover;margin-bottom:6px;border-radius:2px}
+.strip small{position:absolute;bottom:5px;left:0;right:0;text-align:center;font-family:Pacifico;font-size:11px;color:var(--pink)}
+.s1{left:0;top:60px;transform:rotate(-9deg);animation:bob 6s ease-in-out infinite}
+.s2{right:0;top:170px;transform:rotate(8deg);animation:bob 7s ease-in-out infinite reverse}
+@keyframes bob{50%{translate:0 -10px}}
+.stk{position:absolute;z-index:4;font-family:Fredoka;font-weight:700;border-radius:999px;padding:9px 16px;font-size:14px;box-shadow:0 12px 24px -14px rgba(58,11,24,.6);display:flex;align-items:center;gap:7px}
+.stk svg{width:17px;height:17px}
+.k1{left:10px;bottom:70px;background:var(--sun);color:var(--ink);transform:rotate(-5deg)}
+.k2{right:4px;bottom:120px;background:var(--navy);color:#fff;transform:rotate(4deg)}
+.blob{position:absolute;inset:40px 30px 20px;background:var(--blush);border-radius:46% 54% 40% 60%/55% 45% 55% 45%;z-index:0}
+.spark{position:absolute;z-index:1;color:var(--pink)}
+
+/* features */
+.feat{padding:26px 0 70px}
+.fg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.fc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;gap:14px;align-items:flex-start;transition:transform .2s,box-shadow .2s}
+.fc:hover{transform:translateY(-4px);box-shadow:0 18px 30px -22px rgba(58,11,24,.5)}
+.fi{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none;color:#fff}
+.fi svg{width:24px;height:24px}
+.fc b{display:block;font-family:Fredoka;font-size:18px;font-weight:600;line-height:1.2;margin-bottom:4px}
+.fc p{font-size:14px;color:var(--ink2);line-height:1.5}
+
+/* packages */
+section{scroll-margin-top:80px}
+.pk{padding:76px 0;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative}
+.pk::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px;background:radial-gradient(circle at 10px 14px,#fff 9px,transparent 10px) 0 0/20px 14px repeat-x}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.tag{font-size:12.5px;font-weight:700;color:var(--mute);background:var(--bg);border:1px dashed rgba(58,11,24,.25);border-radius:999px;padding:7px 14px}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.pc{border:2px solid var(--line);border-radius:26px;padding:28px 26px 26px;display:flex;flex-direction:column;background:var(--paper);position:relative;transition:transform .2s,box-shadow .2s,border-color .2s}
+.pc:hover{transform:translateY(-6px);box-shadow:0 26px 46px -30px rgba(58,11,24,.55);border-color:rgba(224,60,103,.35)}
+.pc.hot{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pc.hot .pd,.pc.hot li{color:#F2D5DC}
+.pc.hot li svg{color:var(--sun)}
+.badge{position:absolute;top:-14px;right:22px;background:var(--sun);color:var(--ink);font-weight:800;font-size:12px;border-radius:999px;padding:6px 12px;letter-spacing:.04em;transform:rotate(3deg)}
+.hrs{display:flex;align-items:baseline;gap:8px}
+.hrs .fd{font-size:62px;color:var(--pink)}
+.pc.hot .hrs .fd{color:var(--sun)}
+.hrs span{font-family:Fredoka;font-weight:600;font-size:22px}
+.pd{font-size:14px;color:var(--ink2);margin:4px 0 18px}
+.pr{display:flex;align-items:baseline;gap:8px;padding:16px 0;border-top:1px dashed rgba(127,127,127,.35);border-bottom:1px dashed rgba(127,127,127,.35);margin-bottom:18px}
+.pr b{font-family:Fredoka;font-size:36px;font-weight:700}
+.pr small{font-size:12px;color:var(--mute);font-weight:600}
+.pc.hot .pr small{color:#D7A9B5}
+.pc ul{list-style:none;display:grid;gap:10px;margin-bottom:24px;flex:1}
+.pc li{display:flex;gap:10px;font-size:14.5px;color:var(--ink2);line-height:1.45}
+.pc li svg{width:18px;height:18px;flex:none;color:var(--pink);margin-top:2px}
+.pc .btn{width:100%}
+.pc.hot .btn-o{background:transparent;color:#fff;border-color:#fff}
+.addon{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;color:var(--ink2)}
+.addon b{font-weight:800;color:var(--ink);margin-right:4px}
+.addon span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-weight:600}
+
+/* events */
+.ev{padding:70px 0 20px}
+.eg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.ec{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#eee}
+.ec img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ec:hover img{transform:scale(1.06)}
+.ec::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(30,6,14,.78))}
+.ec b{position:absolute;left:16px;bottom:14px;z-index:1;color:#fff;font-family:Fredoka;font-size:21px;font-weight:600}
+
+/* gallery */
+.gal{padding:70px 0}
+.dm{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--violet);background:rgba(122,63,209,.08);border-radius:999px;padding:6px 12px}
+.gg{columns:4 220px;column-gap:14px;margin-top:30px}
+.gi{break-inside:avoid;margin-bottom:14px;border-radius:16px;overflow:hidden;cursor:zoom-in;position:relative;background:#f3e6e9;border:6px solid #fff;box-shadow:0 14px 28px -22px rgba(58,11,24,.6);transition:transform .25s}
+.gi:nth-child(3n+1){transform:rotate(-1.2deg)}.gi:nth-child(3n+2){transform:rotate(1deg)}
+.gi:hover{transform:rotate(0) scale(1.02);z-index:2}
+.gi img{width:100%;height:auto}
+
+/* steps */
+.st{padding:20px 0 80px}
+.sb{background:linear-gradient(135deg,var(--navy),var(--violet));border-radius:32px;color:#fff;padding:48px;position:relative;overflow:hidden}
+.sb::before{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;border:40px solid rgba(255,255,255,.06)}
+.sb h2.fd{color:#fff}
+.sb .eyebrow{color:var(--sun)}.sb .eyebrow::before{background:var(--sun)}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:30px 0 32px;counter-reset:s}
+.sc2{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:20px;position:relative}
+.sc2::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--sun);color:var(--ink);font-family:Fredoka;font-weight:700;font-size:19px;margin-bottom:14px}
+.sc2 b{display:block;font-family:Fredoka;font-weight:600;font-size:18px;margin-bottom:4px}
+.sc2 p{font-size:14px;color:#DCDDF5;line-height:1.5}
+.sb .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.sb .row small{color:#DCDDF5;font-size:13.5px}
+
+footer{background:var(--ink);color:#E9CDD4;padding:46px 0 34px;font-size:14px}
+.fgrid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+.flogo{display:flex;align-items:center;gap:12px}
+.flogo img{width:64px;height:62px;object-fit:contain;background:#fff;border-radius:16px;padding:4px}
+.flogo b{font-family:Fredoka;font-size:24px;color:#fff;display:block}
+.fl{display:grid;gap:8px}
+.fl a:hover{color:#fff}
+.fl b{color:#fff;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.cp{margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:12.5px;color:#B88E99;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.cp a{text-decoration:underline}
+
+/* lightbox + modal */
+.lb{position:fixed;inset:0;z-index:200;background:rgba(20,4,10,.92);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb img{max-width:min(92vw,1000px);max-height:84vh;border-radius:12px;border:8px solid #fff}
+.lbx{position:absolute;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.12);border:0;color:#fff;font-size:24px;cursor:pointer;display:grid;place-items:center}
+.lbx:hover{background:rgba(255,255,255,.22)}
+.lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%;margin-top:-24px}.lb .nx{right:18px;top:50%;margin-top:-24px}
+.md{position:fixed;inset:0;z-index:210;background:rgba(20,4,10,.6);display:none;align-items:center;justify-content:center;padding:20px}
+.md.on{display:flex}
+.mdc{background:#fff;border-radius:26px;max-width:440px;width:100%;padding:30px;text-align:center;position:relative;animation:pop .25s ease-out}
+@keyframes pop{from{transform:scale(.92);opacity:0}}
+.mdc img{width:84px;margin:0 auto 10px}
+.mdc h3{font-family:Fredoka;font-size:26px;margin-bottom:8px}
+.mdc p{color:var(--ink2);font-size:15px;margin-bottom:20px}
+.mdc .mono{font-family:ui-monospace,monospace;font-size:13px;background:var(--bg);border:1px dashed rgba(58,11,24,.25);border-radius:10px;padding:9px;margin-bottom:20px;color:var(--ink);word-break:break-all}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1000px){.links{display:none}.hg{grid-template-columns:1fr;gap:20px}.stage{height:500px;max-width:460px;margin:0 auto;width:100%}.fg{grid-template-columns:1fr 1fr}.pg{grid-template-columns:1fr;max-width:460px;margin:0 auto}.eg{grid-template-columns:1fr 1fr}.sg{grid-template-columns:1fr 1fr}.hero{padding-top:36px;text-align:left}}
+@media(max-width:600px){.pbar .pl{display:none}.pbar .ps{display:inline}.pbar{font-size:12px;padding:6px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .nav{height:64px}.logo img{width:42px;height:40px}.logo b{font-size:19px}.nbtn .nl{display:none}.nbtn .ns{display:inline}.nbtn{padding:10px 14px;font-size:13px}.lang button{padding:6px 8px}.nr{gap:7px}
+ .fg{grid-template-columns:1fr}.sb{padding:30px 20px;border-radius:26px}.sg{grid-template-columns:1fr}.cta .btn{flex:1 1 100%}
+ .stage{height:470px}.kiosk{transform:translateX(-50%) scale(.86);transform-origin:top center}.strip{width:96px}.s1{left:-6px}.s2{right:-6px}
+ .gg{columns:2;column-gap:10px}.gi{margin-bottom:10px;border-width:4px}.ec b{font-size:18px}.hero h1{margin-top:16px}}
+@media(max-width:380px){.logo b{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wm" aria-hidden="true"></div>
+<div class="pbar"><span class="pl" data-t="pbar"></span><span class="ps" data-t="pbarS"></span></div>
+
+<header id="hd">
+ <div class="wrap nav">
+  <a href="#" class="logo"><img src="img/logo.png" alt="PhotoBooth"><b>Photo<span>Booth</span></b></a>
+  <nav class="links"><a href="#pakej" data-t="nPk"></a><a href="#majlis" data-t="nEv"></a><a href="#galeri" data-t="nGl"></a><a href="#cara" data-t="nSt"></a></nav>
+  <div class="nr">
+   <div class="lang" role="group" aria-label="Language"><button type="button" data-l="ms">BM</button><button type="button" data-l="en">EN</button></div>
+   <a href="#tempah" class="btn btn-p nbtn js-book"><span class="nl" data-t="book"></span><span class="ns" data-t="bookS"></span></a>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap hg">
+  <div class="rv">
+   <span class="pill"><i>📸</i><span data-t="pill"></span></span>
+   <h1 class="fd"><span class="scr" data-t="h1a"></span> <span data-t="h1b"></span> <span class="hl" data-t="h1c"></span></h1>
+   <div class="trio"><span>Self-Service</span><span>Instant</span><span>Fun &amp; Easy</span></div>
+   <p class="lead" data-t="hsub"></p>
+   <div class="cta" style="margin-top:28px">
+    <a href="#tempah" class="btn btn-p js-book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 11h18"/></svg><span data-t="book"></span></a>
+    <a href="#pakej" class="btn btn-o" data-t="seePk"></a>
+   </div>
+   <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l7 3v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V5l7-3z"/><path d="M9 12l2 2 4-4"/></svg><span data-t="hnote"></span></p>
+  </div>
+
+  <div class="stage rv" aria-hidden="true">
+   <div class="blob"></div>
+   <svg class="spark" style="left:52px;top:18px;width:34px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+   <svg class="spark" style="right:40px;top:70px;width:22px;color:var(--sun)" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+   <div class="kiosk">
+    <div class="cam"></div>
+    <div class="scrn"><div class="scrn-in" id="scr">
+     <div class="hud"><span data-t="hud"></span><span class="qr"><svg viewBox="0 0 7 7" shape-rendering="crispEdges"><path fill="#111" d="M0 0h3v3H0zM4 0h3v3H4zM0 4h3v3H0zM1 1h1v1H1zM5 1h1v1H5zM1 5h1v1H1zM4 4h1v1H4zM6 4h1v1H6zM5 5h1v1H5zM4 6h1v1H4zM6 6h1v1H6z"/><path fill="#fff" d="M1 1h1v1H1zM5 1h1v1H5zM1 5h1v1H1z"/></svg></span></div>
+     <div class="cnt" id="cnt">3</div><div class="flash" id="fls"></div>
+    </div></div>
+    <div class="pole"></div><div class="base"></div>
+   </div>
+   <div class="strip s1"><img id="sa1" alt=""><img id="sa2" alt=""><small>majlis kita ♥</small></div>
+   <div class="strip s2"><img id="sb1" alt=""><img id="sb2" alt=""><small>best day!</small></div>
+   <div class="stk k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></svg><span data-t="k1"></span></div>
+   <div class="stk k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M21 14v7h-7"/></svg><span data-t="k2"></span></div>
+  </div>
+ </div>
+</section>
+
+<section class="feat">
+ <div class="wrap fg">
+  <div class="fc rv"><div class="fi" style="background:var(--pink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><div><b data-t="f1"></b><p data-t="f1p"></p></div></div>
+  <div class="fc rv"><div class="fi" style="background:var(--navy)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></svg></div><div><b data-t="f2"></b><p data-t="f2p"></p></div></div>
+  <div class="fc rv"><div class="fi" style="background:var(--violet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M21 14v7h-7"/></svg></div><div><b data-t="f3"></b><p data-t="f3p"></p></div></div>
+  <div class="fc rv"><div class="fi" style="background:#E7A81B"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5.5"/></svg></div><div><b data-t="f4"></b><p data-t="f4p"></p></div></div>
+ </div>
+</section>
+
+<section class="pk" id="pakej">
+ <div class="wrap">
+  <div class="ph rv">
+   <div><span class="eyebrow" data-t="pkE"></span><h2 class="fd" data-t="pkH"></h2><p class="lead" data-t="pkS"></p></div>
+   <span class="tag" data-t="pkTag"></span>
+  </div>
+  <div class="pg">
+   <div class="pc rv">
+    <div class="hrs"><span class="fd">2</span><span data-t="jam"></span></div>
+    <p class="pd" data-t="p1d"></p>
+    <div class="pr"><b>RM XXX</b><small data-t="sample"></small></div>
+    <ul data-list="p1"></ul>
+    <a href="#tempah" class="btn btn-o js-book" data-pk="2" data-t="pick"></a>
+   </div>
+   <div class="pc hot rv">
+    <span class="badge" data-t="pop"></span>
+    <div class="hrs"><span class="fd">3</span><span data-t="jam"></span></div>
+    <p class="pd" data-t="p2d"></p>
+    <div class="pr"><b>RM XXX</b><small data-t="sample"></small></div>
+    <ul data-list="p2"></ul>
+    <a href="#tempah" class="btn btn-p js-book" data-pk="3" data-t="pick"></a>
+   </div>
+   <div class="pc rv">
+    <div class="hrs"><span class="fd">4</span><span data-t="jam"></span></div>
+    <p class="pd" data-t="p3d"></p>
+    <div class="pr"><b>RM XXX</b><small data-t="sample"></small></div>
+    <ul data-list="p3"></ul>
+    <a href="#tempah" class="btn btn-o js-book" data-pk="4" data-t="pick"></a>
+   </div>
+  </div>
+  <div class="addon rv"><b data-t="addT"></b><span data-t="a1"></span><span data-t="a2"></span><span data-t="a3"></span><span data-t="a4"></span></div>
+ </div>
+</section>
+
+<section class="ev" id="majlis">
+ <div class="wrap">
+  <div class="rv"><span class="eyebrow" data-t="evE"></span><h2 class="fd" data-t="evH"></h2></div>
+  <div class="eg">
+   <div class="ec rv"><img data-px="13788485" data-w="600" alt=""><b data-t="e1"></b></div>
+   <div class="ec rv"><img data-px="29324789" data-w="600" alt=""><b data-t="e2"></b></div>
+   <div class="ec rv"><img data-px="6519369" data-w="600" alt=""><b data-t="e3"></b></div>
+   <div class="ec rv"><img data-px="9342943" data-w="600" alt=""><b data-t="e4"></b></div>
+  </div>
+ </div>
+</section>
+
+<section class="gal" id="galeri">
+ <div class="wrap">
+  <div class="ph rv" style="margin-bottom:0">
+   <div><span class="eyebrow" data-t="glE"></span><h2 class="fd" data-t="glH"></h2><p class="lead" data-t="glS"></p></div>
+   <span class="dm" data-t="dummy"></span>
+  </div>
+  <div class="gg" id="gg"></div>
+ </div>
+</section>
+
+<section class="st" id="cara">
+ <div class="wrap">
+  <div class="sb rv">
+   <span class="eyebrow" data-t="stE"></span>
+   <h2 class="fd" data-t="stH"></h2>
+   <div class="sg">
+    <div class="sc2"><b data-t="s1"></b><p data-t="s1p"></p></div>
+    <div class="sc2"><b data-t="s2"></b><p data-t="s2p"></p></div>
+    <div class="sc2"><b data-t="s3"></b><p data-t="s3p"></p></div>
+    <div class="sc2"><b data-t="s4"></b><p data-t="s4p"></p></div>
+   </div>
+   <div class="row"><a href="#tempah" class="btn btn-p js-book" style="background:var(--sun);color:var(--ink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 11h18"/></svg><span data-t="book"></span></a><small data-t="stN"></small></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div class="flogo"><img src="img/logo.png" alt=""><div><b>PhotoBooth</b><span data-t="ftag"></span></div></div>
+   <div class="fl"><b data-t="fNav"></b><a href="#pakej" data-t="nPk"></a><a href="#galeri" data-t="nGl"></a><a href="#tempah" class="js-book" data-t="book"></a></div>
+   <div class="fl"><b data-t="fCt"></b><a href="tel:+60172085005">017-208 5005</a><span>photobooth.dalyanun.com</span></div>
+  </div>
+  <div class="cp"><span>© 2026 PhotoBooth</span><span data-h="credit"></span></div>
+ </div>
+</footer>
+
+<div class="lb" id="lb"><button class="lbx x" aria-label="Tutup">✕</button><button class="lbx pv" aria-label="Sebelum">‹</button><img alt=""><button class="lbx nx" aria-label="Seterusnya">›</button></div>
+<div class="md" id="md"><div class="mdc"><img src="img/logo.png" alt=""><h3 data-t="mH"></h3><p data-t="mP"></p><div class="mono">photobooth.dalyanun.com/<span data-t="mUrl"></span></div><button class="btn btn-p" id="mdx" data-t="mOk"></button></div></div>
+
+<script>
+var T={
+ms:{pbar:"<b>Preview</b> oleh Rantau Tech untuk PhotoBooth · gambar galeri & harga ialah contoh",pbarS:"<b>Preview</b> · Rantau Tech",
+nPk:"Pakej",nEv:"Majlis",nGl:"Galeri",nSt:"Cara Tempah",book:"Tempah Sekarang",bookS:"Tempah",
+pill:"Sewa photobooth untuk majlis anda",h1a:"Senyum,",h1b:"snap &",h1c:"terus cetak!",
+hsub:"Photobooth self-service untuk majlis kahwin, hari jadi, korporat dan graduasi. Tetamu ambil gambar sendiri, cetak segera, dan muat turun terus ke telefon melalui QR.",
+seePk:"Lihat Pakej",hnote:"Tempah dan bayar online dengan selamat melalui borang kami",hud:"Gambar anda dah siap!",k1:"Cetak segera",k2:"Imbas QR",
+f1:"Ambil Gambar Sendiri",f1p:"Skrin sentuh mudah. Tetamu tekan, senyum, siap.",f2:"Cetak Segera",f2p:"Gambar keluar dalam beberapa saat, terus jadi cenderahati.",f3:"Muat Turun Melalui QR",f3p:"Imbas QR di skrin untuk simpan gambar dalam telefon.",f4:"Sesuai Pelbagai Acara",f4p:"Kahwin, hari jadi, korporat, sekolah dan banyak lagi.",
+pkE:"Pakej & Harga",pkH:"Pilih tempoh ikut majlis anda",pkS:"Semua pakej termasuk penghantaran, setup dan krew yang jaga booth sepanjang majlis.",pkTag:"Harga contoh · akan dikemaskini",
+jam:"jam",sample:"· Harga contoh",pick:"Tempah pakej ini",pop:"PALING POPULAR",
+p1d:"Sesuai untuk majlis kecil, hari jadi & event pejabat.",p2d:"Pilihan biasa untuk majlis kahwin dan dinner.",p3d:"Untuk majlis besar dengan ramai tetamu.",
+addT:"Tambahan:",a1:"Jam tambahan",a2:"Backdrop tema",a3:"Prop tambahan",a4:"Album tetamu",
+evE:"Untuk Majlis Apa?",evH:"Satu booth, macam-macam majlis",e1:"Majlis Kahwin",e2:"Hari Jadi & Keluarga",e3:"Korporat & Dinner",e4:"Graduasi & Sekolah",
+glE:"Galeri",glH:"Momen dari majlis lepas",glS:"Tekan gambar untuk tengok lebih besar.",dummy:"Gambar contoh · ganti dengan gambar sebenar",
+stE:"Cara Tempah",stH:"Tempah dalam 4 langkah mudah",s1:"Pilih pakej",s1p:"2, 3 atau 4 jam ikut saiz majlis.",s2:"Pilih tarikh & masa",s2p:"Semak kekosongan untuk tarikh majlis anda.",s3:"Isi borang tempahan",s3p:"Nama, lokasi majlis dan maklumat penting.",s4:"Bayar online",s4p:"Bayaran selamat melalui FPX. Siap, slot anda disahkan.",stN:"Pautan terus ke borang tempahan di laman ini.",
+ftag:"Self-Service · Instant · Fun & Easy",fNav:"Menu",fCt:"Hubungi",
+mH:"Borang Tempahan",mP:"Dalam website sebenar, butang ini terus bawa pelanggan ke borang tempahan WordPress anda (pilih pakej, tarikh, masa dan bayar).",mUrl:"public-booking/",mOk:"Faham",
+credit:"Website oleh <a href='https://rantautech.my' target='_blank' rel='noopener'>Rantau Tech</a>"},
+en:{pbar:"<b>Preview</b> by Rantau Tech for PhotoBooth · gallery photos & prices are samples",pbarS:"<b>Preview</b> · Rantau Tech",
+nPk:"Packages",nEv:"Events",nGl:"Gallery",nSt:"How to Book",book:"Book Now",bookS:"Book",
+pill:"Photobooth rental for your event",h1a:"Smile,",h1b:"snap &",h1c:"print instantly!",
+hsub:"Self-service photobooth for weddings, birthdays, corporate events and graduations. Guests take their own photos, print on the spot, and download straight to their phone via QR.",
+seePk:"See Packages",hnote:"Book and pay online securely through our booking form",hud:"Your photos are ready!",k1:"Instant print",k2:"Scan QR",
+f1:"Take Your Own Photos",f1p:"Simple touch screen. Tap, smile, done.",f2:"Instant Prints",f2p:"Photos print in seconds and become a keepsake.",f3:"Download via QR",f3p:"Scan the QR on screen to save photos to your phone.",f4:"Fits Any Event",f4p:"Weddings, birthdays, corporate, school and more.",
+pkE:"Packages & Prices",pkH:"Pick the right duration for your event",pkS:"Every package includes delivery, setup and a crew who looks after the booth throughout your event.",pkTag:"Sample prices · to be updated",
+jam:"hours",sample:"· Sample price",pick:"Book this package",pop:"MOST POPULAR",
+p1d:"Great for small events, birthdays & office functions.",p2d:"The usual pick for weddings and dinners.",p3d:"For big events with lots of guests.",
+addT:"Add-ons:",a1:"Extra hour",a2:"Themed backdrop",a3:"Extra props",a4:"Guest album",
+evE:"Which Events?",evH:"One booth, all kinds of events",e1:"Weddings",e2:"Birthdays & Family",e3:"Corporate & Dinners",e4:"Graduation & School",
+glE:"Gallery",glH:"Moments from past events",glS:"Tap a photo to see it bigger.",dummy:"Sample photos · to be replaced with real ones",
+stE:"How to Book",stH:"Book in 4 easy steps",s1:"Pick a package",s1p:"2, 3 or 4 hours depending on your event.",s2:"Pick date & time",s2p:"Check availability for your event date.",s3:"Fill in the booking form",s3p:"Name, event location and key details.",s4:"Pay online",s4p:"Secure payment via FPX. Done, your slot is confirmed.",stN:"Links straight to the booking form on this site.",
+ftag:"Self-Service · Instant · Fun & Easy",fNav:"Menu",fCt:"Contact",
+mH:"Booking Form",mP:"On the real website, this button takes customers straight to your WordPress booking form (pick a package, date, time and pay).",mUrl:"public-booking/",mOk:"Got it",
+credit:"Website by <a href='https://rantautech.my' target='_blank' rel='noopener'>Rantau Tech</a>"}};
+var L={ms:{p1:["Cetakan tanpa had (4R / strip)","Muat turun digital melalui QR","Prop & backdrop asas","1 krew bertugas"],p2:["Semua dalam pakej 2 jam","Reka bentuk frame ikut tema majlis","Backdrop pilihan","Galeri online semua gambar"],p3:["Semua dalam pakej 3 jam","Album tetamu (guestbook)","Prop premium","Salinan semua gambar dalam pendrive"]},
+en:{p1:["Unlimited prints (4R / strip)","Digital download via QR","Basic props & backdrop","1 on-site crew"],p2:["Everything in 2 hours","Custom frame design for your theme","Backdrop of your choice","Online gallery of all photos"],p3:["Everything in 3 hours","Guest album (guestbook)","Premium props","All photos on a pendrive"]}};
+var chk='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+function px(id,w){return "https://images.pexels.com/photos/"+id+"/pexels-photo-"+id+".jpeg?auto=compress&cs=tinysrgb&w="+w}
+var lang;try{lang=localStorage.getItem("pb-lang")}catch(e){}if(!lang)lang="ms";
+function setLang(l){lang=l;document.documentElement.lang=l;var d=T[l];
+ document.querySelectorAll("[data-t]").forEach(function(e){var k=e.dataset.t;if(d[k]!=null)e.innerHTML=d[k]});
+ document.querySelectorAll("[data-h]").forEach(function(e){e.innerHTML=d[e.dataset.h]});
+ document.querySelectorAll("[data-list]").forEach(function(u){u.innerHTML=L[l][u.dataset.list].map(function(s){return "<li>"+chk+"<span>"+s+"</span></li>"}).join("")});
+ document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.l==l)});
+ try{localStorage.setItem("pb-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
+setLang(lang);
+document.querySelectorAll("img[data-px]").forEach(function(i){i.src=px(i.dataset.px,i.dataset.w||800);i.loading="lazy"});
+
+/* booth screen slideshow */
+var shots=[4858865,39219340,6519367,4858867,6030108];
+var scr=document.getElementById("scr"),cnt=document.getElementById("cnt"),fls=document.getElementById("fls");
+shots.forEach(function(id,i){var d=document.createElement("div");d.className="shot"+(i?"":" on");d.innerHTML='<img src="'+px(id,500)+'" alt="">';scr.insertBefore(d,scr.firstChild)});
+[["sa1",39219340],["sa2",6519369],["sb1",4858867],["sb2",13788485]].forEach(function(a){document.getElementById(a[0]).src=px(a[1],260)});
+var si=0,sh=scr.querySelectorAll(".shot");sh=[].slice.call(sh).reverse();
+function snap(){var n=3;(function tick(){cnt.textContent=n;cnt.classList.remove("go");void cnt.offsetWidth;cnt.classList.add("go");
+ if(--n>0)setTimeout(tick,900);else setTimeout(function(){fls.classList.remove("go");void fls.offsetWidth;fls.classList.add("go");sh[si].classList.remove("on");si=(si+1)%sh.length;sh[si].classList.add("on")},900)})()}
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(snap,5200);
+
+/* gallery (dummy) */
+var G=[27381454,39219340,2606402,6030108,4858865,9342943,5137955,6519367,4550433,15513975,29324789,13788485];
+var gg=document.getElementById("gg");
+G.forEach(function(id,i){var a=document.createElement("div");a.className="gi rv";a.innerHTML='<img loading="lazy" src="'+px(id,600)+'" alt="">';a.onclick=function(){openLb(i)};gg.appendChild(a)});
+var lb=document.getElementById("lb"),lbi=lb.querySelector("img"),li=0;
+function openLb(i){li=(i+G.length)%G.length;lbi.src=px(G[li],1400);lb.classList.add("on")}
+lb.querySelector(".x").onclick=function(){lb.classList.remove("on")};
+lb.querySelector(".pv").onclick=function(e){e.stopPropagation();openLb(li-1)};
+lb.querySelector(".nx").onclick=function(e){e.stopPropagation();openLb(li+1)};
+lb.onclick=function(e){if(e.target===lb)lb.classList.remove("on")};
+document.addEventListener("keydown",function(e){if(!lb.classList.contains("on"))return;if(e.key=="Escape")lb.classList.remove("on");if(e.key=="ArrowLeft")openLb(li-1);if(e.key=="ArrowRight")openLb(li+1)});
+var tx=0;lb.addEventListener("touchstart",function(e){tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener("touchend",function(e){var d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)openLb(li+(d<0?1:-1))});
+
+/* booking button: in the real site this is a plain link to the WordPress order form */
+var md=document.getElementById("md");
+document.querySelectorAll(".js-book").forEach(function(b){b.addEventListener("click",function(e){e.preventDefault();md.classList.add("on")})});
+document.getElementById("mdx").onclick=function(){md.classList.remove("on")};
+md.onclick=function(e){if(e.target===md)md.classList.remove("on")};
+
+/* header + reveal */
+var hd=document.getElementById("hd");addEventListener("scroll",function(){hd.classList.toggle("sc",scrollY>10)},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+</script>
+</body>
+</html>
