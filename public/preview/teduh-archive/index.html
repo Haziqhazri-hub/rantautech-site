@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teduh Archive · Jurugambar Perkahwinan Melayu</title>
+<meta name="description" content="Teduh Archive: jurugambar perkahwinan Melayu. Akad nikah, bersanding, outdoor dan potret pengantin, dirakam dengan tenang dan disimpan sebagai arkib keluarga.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2321302A'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23E9DCC4'%3Et%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.pexels.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4EFE6;--paper:#FBF8F2;--ink:#21302A;--ink2:#4A554E;--mute:#7E857D;--line:rgba(33,48,42,.13);--sage:#8C9A84;--clay:#A8794B;--clay2:#8E6238;--card:#FFFFFF;--shade:rgba(33,48,42,.06);--hero-ink:#F7F1E6}
+[data-theme="dark"]{--bg:#121613;--paper:#181D19;--ink:#EDE5D6;--ink2:#C3BCAE;--mute:#8F978E;--line:rgba(237,229,214,.12);--sage:#9DAC94;--clay:#D1A574;--clay2:#E2BA8C;--card:#1C221E;--shade:rgba(237,229,214,.05)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:16px/1.7 Jost,system-ui,sans-serif;font-weight:400;color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background .35s,color .35s}
+body::after{content:"";position:fixed;inset:0;z-index:299;pointer-events:none;opacity:.32;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+[data-theme="dark"] body::after{mix-blend-mode:screen;opacity:.18}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1.02}
+.it{font-style:italic;font-weight:400}
+.kick{display:inline-flex;align-items:center;gap:12px;font-size:11.5px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--clay)}
+.kick::before{content:"";width:28px;height:1px;background:currentColor}
+h2.serif{font-size:clamp(38px,5.4vw,64px);margin:14px 0 16px}
+.lead{color:var(--ink2);font-size:17px;max-width:600px;font-weight:300}
+section{padding:96px 0;position:relative}
+
+/* preview bar + watermark */
+.pbar{background:#21302A;color:#D9D1C1;font-size:12.5px;text-align:center;padding:7px 14px;line-height:1.45;letter-spacing:.01em}
+.pbar b{color:#fff;font-weight:500}.pbar .ps{display:none}
+.wm{position:fixed;inset:0;z-index:300;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220'%3E%3Ctext x='170' y='118' text-anchor='middle' transform='rotate(-24 170 110)' font-family='Arial,sans-serif' font-size='17' font-weight='700' letter-spacing='4' fill='rgba(120,110,95,.11)'%3EPREVIEW %C2%B7 RANTAU TECH%3C/text%3E%3C/svg%3E")}
+
+/* header */
+header{position:fixed;left:0;right:0;top:var(--pb,34px);z-index:60;transition:background .3s,border-color .3s,top .25s,color .3s;border-bottom:1px solid transparent;color:var(--hero-ink)}
+header.sc{top:0;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-color:var(--line);color:var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;height:76px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo .t{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:31px;font-weight:500;letter-spacing:-.01em}
+.logo .a{font-size:9.5px;letter-spacing:.52em;text-transform:uppercase;margin-top:3px;opacity:.85;padding-left:2px}
+.links{display:flex;gap:30px;font-size:14px;letter-spacing:.06em}
+.links a{opacity:.85;position:relative}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:-3px;height:1px;background:currentColor;transition:right .3s}
+.links a:hover{opacity:1}.links a:hover::after{right:0}
+.nr{display:flex;align-items:center;gap:8px}
+.tg{display:inline-flex;border:1px solid currentColor;border-radius:999px;padding:2px;opacity:.9}
+.tg button{font-size:11px;font-weight:500;letter-spacing:.1em;background:none;border:0;padding:5px 9px;border-radius:999px;cursor:pointer;color:inherit}
+.tg button.on{background:currentColor}
+.tg button.on span{color:var(--bg);mix-blend-mode:normal}
+header:not(.sc) .tg button.on span{color:#21302A}
+.ib{width:34px;height:34px;border-radius:50%;border:1px solid currentColor;background:none;display:grid;place-items:center;cursor:pointer;opacity:.9}
+.ib svg{width:16px;height:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:14px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:16px 28px;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .25s,color .25s,border-color .25s;white-space:nowrap}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-p{background:var(--clay);color:#fff}
+.btn-p:hover{background:var(--clay2);transform:translateY(-2px)}
+.btn-g{border-color:currentColor;background:transparent}
+.btn-g:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.nbtn{padding:11px 18px;font-size:12px}
+.nbtn .ns{display:none}
+
+/* hero */
+.hero{height:100svh;min-height:620px;max-height:1000px;position:relative;color:var(--hero-ink);overflow:hidden;display:flex;align-items:flex-end;padding:0}
+.slides{position:absolute;inset:0;background:#2a2a26}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.6s ease,transform 8s linear}
+.slides img.on{opacity:1;transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,22,19,.55) 0%,rgba(18,22,19,.08) 30%,rgba(18,22,19,.2) 55%,rgba(18,22,19,.8) 100%),linear-gradient(90deg,rgba(18,22,19,.55) 0%,rgba(18,22,19,.15) 55%,transparent 80%)}
+.hin{position:relative;z-index:2;width:100%;padding-bottom:64px}
+.hgrid{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+.hero .kick{color:#E9D5B5}
+.hero h1{font-size:clamp(52px,8.6vw,118px);margin:18px 0 20px;font-weight:400;line-height:.96;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.hero h1 em{font-style:italic;color:#EBD8B9}
+.hero p.lead{color:rgba(247,241,230,.88);font-size:18px;max-width:520px;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.frame{border:1px solid rgba(247,241,230,.4);padding:14px 16px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;min-width:200px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);background:rgba(18,22,19,.2)}
+.frame b{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:400;letter-spacing:0;text-transform:none;font-size:22px;margin:4px 0 8px}
+.dots{display:flex;gap:6px}
+.dots i{width:22px;height:2px;background:rgba(247,241,230,.35);transition:background .3s}
+.dots i.on{background:#F7F1E6}
+.scrollcue{position:absolute;z-index:2;left:50%;bottom:18px;transform:translateX(-50%);font-size:10px;letter-spacing:.3em;text-transform:uppercase;opacity:.7;display:flex;flex-direction:column;align-items:center;gap:6px}
+.scrollcue::after{content:"";width:1px;height:26px;background:currentColor;animation:cue 2s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* intro */
+.intro{padding:110px 0 90px}
+.ig{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.intro blockquote{font-family:"Cormorant Garamond",serif;font-size:clamp(30px,3.7vw,46px);line-height:1.18;font-weight:400}
+.intro blockquote em{color:var(--clay)}
+.sig{margin-top:26px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.pillars{display:grid;gap:0;border-top:1px solid var(--line)}
+.pillars>div{display:grid;grid-template-columns:54px 1fr;gap:12px;padding:22px 0;border-bottom:1px solid var(--line)}
+.pillars span{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;color:var(--clay);line-height:1}
+.pillars h3{font-weight:500;font-size:17px;letter-spacing:.02em;margin-bottom:2px}
+.pillars p{color:var(--ink2);font-size:15px;font-weight:300}
+
+/* stories */
+.stories{background:var(--paper)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.srow{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.story{cursor:pointer;text-align:left;background:none;border:0;padding:0}
+.story .ph{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--shade)}
+.story img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s}
+.story:hover img{transform:scale(1.05)}
+.story .no{position:absolute;top:12px;left:12px;font-size:10.5px;letter-spacing:.24em;color:#F7F1E6;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.story .ct{position:absolute;bottom:12px;right:12px;background:rgba(247,241,230,.92);color:#21302A;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:999px;display:flex;gap:6px;align-items:center}
+.story .ct svg{width:13px;height:13px}
+.story h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:28px;margin-top:16px;line-height:1.1}
+.story p{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:6px}
+.tag{display:inline-block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--line);color:var(--mute);padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
+
+/* gallery */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.chip{border:1px solid var(--line);background:transparent;padding:10px 18px;border-radius:999px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:var(--ink2);transition:all .25s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip sup{font-size:10px;margin-left:4px;opacity:.6}
+.grid{columns:3 300px;column-gap:16px}
+.gi{break-inside:avoid;margin-bottom:16px;position:relative;cursor:zoom-in;overflow:hidden;background:var(--shade);display:block;width:100%;border:0;padding:0}
+.gi img{width:100%;height:auto;transition:transform 1s cubic-bezier(.2,.7,.2,1),opacity .6s;opacity:0}
+.gi img.ld{opacity:1}
+.gi:hover img{transform:scale(1.04)}
+.gi figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;background:linear-gradient(transparent,rgba(18,22,19,.6));color:#F7F1E6;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:0;transform:translateY(6px);transition:all .35s;text-align:left}
+.gi:hover figcaption,.gi:focus-visible figcaption{opacity:1;transform:none}
+.gi.hide{display:none}
+.more{text-align:center;margin-top:30px}
+.btn-o{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-o:hover{background:var(--ink);color:var(--bg)}
+
+/* band */
+.band{padding:0;height:min(70vh,620px);position:relative;overflow:hidden;color:#F7F1E6;display:grid;place-items:center;text-align:center}
+.band img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;background:rgba(18,22,19,.45);z-index:1}
+.band div{position:relative;z-index:2;padding:0 22px;max-width:860px}
+.band p{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(32px,4.8vw,58px);line-height:1.14}
+.band small{display:block;margin-top:18px;font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;opacity:.8}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:46px}
+.sv{background:var(--card);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
+.sv .ph{aspect-ratio:4/3;overflow:hidden}
+.sv img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.sv:hover img{transform:scale(1.05)}
+.sv div.b{padding:22px 22px 26px}
+.sv span{font-size:11px;letter-spacing:.24em;color:var(--clay);text-transform:uppercase}
+.sv h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:29px;line-height:1.1;margin:6px 0 8px}
+.sv p{font-size:14.5px;color:var(--ink2);font-weight:300}
+
+/* packages */
+.pk{background:var(--paper)}
+.pkg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px;align-items:stretch}
+.pc{border:1px solid var(--line);background:var(--card);padding:34px 30px;display:flex;flex-direction:column;position:relative}
+.pc.ft{background:#21302A;color:#EFE7D8;border-color:#21302A}
+[data-theme="dark"] .pc.ft{background:#2A3630;border-color:#3A4740}
+.pc .bd{position:absolute;top:-12px;left:30px;background:var(--clay);color:#fff;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;padding:4px 12px;border-radius:999px}
+.pc h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;line-height:1}
+.pc .sub{font-size:13px;color:var(--mute);margin-top:6px;letter-spacing:.04em}
+.pc.ft .sub{color:#B9B3A6}
+.pc .pr{font-family:"Cormorant Garamond",serif;font-size:46px;margin:22px 0 2px;line-height:1}
+.pc .pr small{display:block;font-family:Jost;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-top:8px}
+.pc.ft .pr small{color:#B9B3A6}
+.pc ul{list-style:none;margin:22px 0 28px;display:grid;gap:10px;font-size:15px;font-weight:300;flex:1}
+.pc li{display:flex;gap:10px;align-items:flex-start}
+.pc li::before{content:"";width:14px;height:1px;background:var(--clay);margin-top:13px;flex:none}
+.pc.ft .btn-o{border-color:#EFE7D8;color:#EFE7D8}
+.pc.ft .btn-o:hover{background:#EFE7D8;color:#21302A}
+.pnote{margin-top:22px;font-size:13.5px;color:var(--mute);text-align:center}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:50px;border-top:1px solid var(--line)}
+.st{padding:30px 26px 10px 0;border-right:1px solid var(--line);margin-right:26px}
+.st:last-child{border-right:0;margin-right:0}
+.st b{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:400;font-size:52px;color:var(--clay);line-height:1}
+.st h3{font-size:17px;font-weight:500;margin:14px 0 6px;letter-spacing:.02em}
+.st p{font-size:14.5px;color:var(--ink2);font-weight:300}
+
+/* faq */
+.fg{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;position:relative;font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:500;line-height:1.25}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:18px;font-family:Jost;font-weight:300;font-size:26px;color:var(--clay);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:var(--ink2);font-weight:300;max-width:620px}
+
+/* booking */
+.book{background:#21302A;color:#EFE7D8;color-scheme:dark}
+[data-theme="dark"] .book{background:#1A221E}
+.book .kick{color:#D8B98F}
+.book .lead{color:#C9C2B4}
+.bg2{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.bimg{margin-top:34px;aspect-ratio:4/3;overflow:hidden}
+.bimg img{width:100%;height:100%;object-fit:cover}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:flex;flex-direction:column;gap:7px}
+.f.w{grid-column:1/-1}
+.f label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#B9B3A6}
+.f input,.f select,.f textarea{background:transparent;border:0;border-bottom:1px solid rgba(239,231,216,.3);padding:10px 0;color:#EFE7D8;font-size:16px;font-weight:300;outline:none;border-radius:0;transition:border-color .25s}
+.f select option{color:#21302A}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:#D8B98F}
+.f textarea{resize:vertical;min-height:80px}
+.f input::placeholder,.f textarea::placeholder{color:rgba(239,231,216,.4)}
+form .btn{grid-column:1/-1;justify-self:start;margin-top:12px}
+.fnote{grid-column:1/-1;font-size:13px;color:#9D978A}
+.ok{display:none;grid-column:1/-1;font-size:14px;color:#D8B98F}
+
+/* footer */
+footer{padding:64px 0 40px;border-top:1px solid var(--line)}
+.fr{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+footer .logo .t{font-size:44px}
+footer nav{display:flex;gap:22px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);flex-wrap:wrap}
+.fb{margin-top:40px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12.5px;color:var(--mute)}
+.fb a{color:var(--clay)}
+
+/* floating wa */
+.fwa{position:fixed;right:18px;bottom:18px;z-index:80;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.4);border:0;cursor:pointer;transition:transform .3s,opacity .3s}
+.fwa svg{width:28px;height:28px}
+.fwa.off{opacity:0;transform:scale(.6);pointer-events:none}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:200;background:rgba(14,17,15,.96);display:none;flex-direction:column;color:#EFE7D8}
+.lb.open{display:flex}
+.lbt{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.lbt button{background:none;border:1px solid rgba(239,231,216,.35);color:inherit;width:40px;height:40px;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+.lbt button svg{width:18px;height:18px}
+.lbs{flex:1;display:flex;align-items:center;justify-content:center;position:relative;padding:0 64px 10px;touch-action:pan-y}
+.lbs img{max-width:100%;max-height:calc(100svh - 130px);object-fit:contain;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);transition:opacity .25s}
+.lbn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(239,231,216,.08);border:1px solid rgba(239,231,216,.25);color:inherit;width:48px;height:48px;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+.lbn svg{width:20px;height:20px}
+.lbn.p{left:10px}.lbn.n{right:10px}
+.lbc{text-align:center;padding:0 18px 18px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:20px;color:#CFC6B5}
+
+/* modal */
+.md{position:fixed;inset:0;z-index:210;background:rgba(14,17,15,.6);display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px)}
+.md.open{display:flex}
+.mdb{background:var(--paper);color:var(--ink);max-width:460px;width:100%;padding:30px 28px;border:1px solid var(--line);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.mdb h3{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:500;line-height:1.1;margin-bottom:10px}
+.mdb p{color:var(--ink2);font-size:15px;font-weight:300}
+.mdb pre{white-space:pre-wrap;font:14px/1.6 Jost,sans-serif;background:var(--shade);border-left:2px solid #25D366;padding:12px 14px;margin:16px 0;max-height:220px;overflow:auto}
+.mdb .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.mdb .btn{padding:13px 20px;font-size:12px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.slides img{transition:opacity .4s}}
+
+@media (max-width:1020px){
+ .links{display:none}
+ .svc{grid-template-columns:repeat(2,1fr)}
+ .srow{grid-template-columns:repeat(2,1fr)}
+ .pkg{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}
+ .steps{grid-template-columns:repeat(2,1fr)}
+ .st:nth-child(2){border-right:0;margin-right:0}
+ .ig,.fg,.bg2{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:640px){
+ section{padding:72px 0}
+ .pbar .pl{display:none}.pbar .ps{display:inline}
+ .nav{height:64px}
+ .logo .t{font-size:26px}.logo .a{font-size:8.5px;letter-spacing:.42em}
+ .nbtn{display:none}
+ .tg button{padding:4px 7px;font-size:10.5px}
+ .ib{width:31px;height:31px}
+ .hgrid{grid-template-columns:1fr}
+ .frame{display:none}
+ .hin{padding-bottom:70px}
+ .hero p.lead{font-size:16px}
+ .btn{padding:15px 22px;font-size:12.5px}
+ .svc{grid-template-columns:1fr}
+ .srow{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:76%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 22px;margin:0 -22px;padding:0 22px 8px;scrollbar-width:none}
+ .srow::-webkit-scrollbar{display:none}
+ .story{scroll-snap-align:start}
+ .grid{columns:2;column-gap:10px}.gi{margin-bottom:10px}
+ .chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -22px 24px;padding:0 22px;scrollbar-width:none}
+ .chips::-webkit-scrollbar{display:none}
+ .chip{flex:none;padding:9px 15px;font-size:12px}
+ .steps{grid-template-columns:1fr}
+ .st{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding:24px 0}
+ form{grid-template-columns:1fr}
+ .lbs{padding:0 0 10px}
+ .lbn{display:none}
+ summary{font-size:21px}
+}
+</style>
+</head>
+<body>
+<div class="pbar" id="pbar"><span class="pl" data-i="pbar"><b>Preview percuma</b> oleh Rantau Tech untuk Teduh Archive. Gambar ialah stok contoh, bukan hasil kerja sebenar.</span><span class="ps" data-i="pbarS"><b>Preview</b> oleh Rantau Tech · gambar stok contoh</span></div>
+<div class="wm" aria-hidden="true"></div>
+
+<header id="hdr">
+ <div class="wrap nav">
+  <a href="#top" class="logo" aria-label="Teduh Archive"><span class="t">teduh</span><span class="a">Archive</span></a>
+  <nav class="links">
+   <a href="#cerita" data-i="nCerita">Cerita</a>
+   <a href="#portfolio" data-i="nPort">Portfolio</a>
+   <a href="#servis" data-i="nSvc">Servis</a>
+   <a href="#pakej" data-i="nPkg">Pakej</a>
+   <a href="#soalan" data-i="nFaq">Soalan</a>
+  </nav>
+  <div class="nr">
+   <div class="tg" role="group" aria-label="Bahasa"><button data-l="ms"><span>BM</span></button><button data-l="en"><span>EN</span></button></div>
+   <button class="ib" id="thm" aria-label="Tukar tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+   <a href="#tempah" class="btn btn-p nbtn"><span data-i="nBook">Semak Tarikh</span></a>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="slides" id="slides"></div>
+ <div class="hin wrap">
+  <div class="hgrid">
+   <div>
+    <span class="kick" data-i="hKick">Jurugambar Perkahwinan Melayu</span>
+    <h1 class="serif" data-i="hH1">Setiap detik,<br><em>diarkibkan</em> dengan tenang.</h1>
+    <p class="lead" data-i="hLead">Akad nikah, bersanding dan sesi outdoor, dirakam secara candid dan disimpan sebagai arkib keluarga yang anda tatap bertahun lamanya.</p>
+    <div class="cta">
+     <a href="#portfolio" class="btn btn-p"><span data-i="hBtn1">Lihat Portfolio</span></a>
+     <a href="#tempah" class="btn btn-g"><span data-i="hBtn2">Semak Tarikh Kosong</span></a>
+    </div>
+   </div>
+   <div class="frame" aria-hidden="true">
+    <span data-i="hFrame">Arkib no.</span> <span id="fno">001</span>
+    <b id="fcap">Senja di Johor</b>
+    <div class="dots" id="dots"></div>
+   </div>
+  </div>
+ </div>
+ <div class="scrollcue" data-i="scroll">Skrol</div>
+</section>
+
+<section class="intro">
+ <div class="wrap ig">
+  <div class="rv">
+   <span class="kick" data-i="iKick">Tentang kami</span>
+   <blockquote style="margin-top:20px" data-i="iQuote">"Kami tak mengarah. Kami <em>memerhati</em>. Gelak ibu ketika lafaz sah, genggaman tangan sebelum naik pelamin, semua itu kami simpan untuk anda."</blockquote>
+   <div class="sig" data-i="iSig">Teduh Archive · Lembah Klang &amp; seluruh Semenanjung</div>
+  </div>
+  <div class="pillars rv">
+   <div><span>i.</span><div><h3 data-i="p1t">Gaya candid &amp; dokumentari</h3><p data-i="p1d">Sedikit arahan, lebih banyak momen sebenar. Pengantin rasa selesa, gambar rasa hidup.</p></div></div>
+   <div><span>ii.</span><div><h3 data-i="p2t">Warna lembut, tona filem</h3><p data-i="p2d">Edit hangat dan semula jadi yang tak lapuk dimakan zaman, sesuai dicetak jadi album.</p></div></div>
+   <div><span>iii.</span><div><h3 data-i="p3t">Galeri online peribadi</h3><p data-i="p3d">Semua gambar dalam satu pautan, mudah dikongsi dengan keluarga dan dimuat turun.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="stories" id="cerita">
+ <div class="wrap">
+  <div class="sh rv">
+   <div><span class="kick" data-i="sKick">Arkib cerita</span><h2 class="serif" data-i="sH">Kisah yang <span class="it">kami simpan</span></h2></div>
+   <p class="lead" style="max-width:380px" data-i="sLead">Tekan mana-mana cerita untuk lihat koleksi penuh pasangan tersebut.</p>
+  </div>
+  <div class="srow" id="srow"></div>
+ </div>
+</section>
+
+<section id="portfolio">
+ <div class="wrap">
+  <div class="rv">
+   <span class="kick" data-i="gKick">Portfolio</span>
+   <h2 class="serif" data-i="gH">Dari akad hingga <span class="it">senja</span></h2>
+   <p class="lead" style="margin-bottom:34px" data-i="gLead">Pilih kategori. Tekan gambar untuk paparan penuh, leret untuk gambar seterusnya.</p>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <div class="more"><button class="btn btn-o" id="moreBtn"><span data-i="gMore">Lihat lagi</span></button></div>
+ </div>
+</section>
+
+<section class="band" id="band">
+ <img data-px="12909092" data-w="1800" alt="" loading="lazy">
+ <div class="rv"><p data-i="bandQ">"Gambar ialah satu-satunya cara untuk hari ini kekal selamanya."</p><small>Teduh Archive</small></div>
+</section>
+
+<section id="servis">
+ <div class="wrap">
+  <div class="rv">
+   <span class="kick" data-i="vKick">Servis</span>
+   <h2 class="serif" data-i="vH">Apa yang <span class="it">kami rakam</span></h2>
+  </div>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section class="pk" id="pakej">
+ <div class="wrap">
+  <div class="rv" style="text-align:center">
+   <span class="kick" data-i="kKick">Pakej</span>
+   <h2 class="serif" data-i="kH">Pilih <span class="it">pakej</span> anda</h2>
+   <p class="lead" style="margin:0 auto" data-i="kLead">Semua pakej boleh diubah suai ikut majlis. Tanya kami untuk sebut harga penuh.</p>
+  </div>
+  <div class="pkg" id="pkg"></div>
+  <p class="pnote" data-i="kNote">Harga contoh. Harga sebenar akan dikemas kini oleh Teduh Archive.</p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="rv">
+   <span class="kick" data-i="rKick">Cara tempahan</span>
+   <h2 class="serif" data-i="rH">Empat langkah <span class="it">mudah</span></h2>
+  </div>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section style="padding-top:20px" id="soalan">
+ <div class="wrap fg">
+  <div class="rv">
+   <span class="kick" data-i="qKick">Soalan lazim</span>
+   <h2 class="serif" data-i="qH">Yang selalu <span class="it">ditanya</span></h2>
+  </div>
+  <div id="faq"></div>
+ </div>
+</section>
+
+<section class="book" id="tempah">
+ <div class="wrap bg2">
+  <div class="rv">
+   <span class="kick" data-i="tKick">Tempahan</span>
+   <h2 class="serif" data-i="tH">Semak tarikh <span class="it">anda</span></h2>
+   <p class="lead" data-i="tLead">Isi borang ringkas ini dan mesej akan terus dihantar ke WhatsApp kami. Kami balas dalam masa 24 jam.</p>
+   <div class="bimg"><img data-px="9709404" data-w="900" alt="" loading="lazy"></div>
+  </div>
+  <form id="fm" class="rv" novalidate>
+   <div class="f"><label for="fn" data-i="fName">Nama pengantin</label><input id="fn" required data-ph="fNameP" placeholder="cth. Aina &amp; Hakim"></div>
+   <div class="f"><label for="fd" data-i="fDate">Tarikh majlis</label><input id="fd" type="date" required></div>
+   <div class="f"><label for="ft" data-i="fType">Jenis majlis</label><select id="ft"></select></div>
+   <div class="f"><label for="fp" data-i="fPkg">Pakej</label><select id="fp"></select></div>
+   <div class="f w"><label for="fl" data-i="fLoc">Lokasi majlis</label><input id="fl" data-ph="fLocP" placeholder="cth. Dewan Seri Melati, Shah Alam"></div>
+   <div class="f w"><label for="fmsg" data-i="fMsg">Mesej (pilihan)</label><textarea id="fmsg" data-ph="fMsgP" placeholder="Ceritakan sedikit tentang majlis anda"></textarea></div>
+   <p class="ok" id="fok" data-i="fErr">Sila isi nama dan tarikh majlis.</p>
+   <button class="btn btn-p" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg><span data-i="fBtn">Hantar ke WhatsApp</span></button>
+   <p class="fnote" data-i="fNote">Tarikh hujung minggu cepat penuh. Tempah awal 3 hingga 6 bulan sebelum majlis.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fr">
+   <div class="logo"><span class="t">teduh</span><span class="a">Archive</span></div>
+   <nav><a href="#portfolio">Portfolio</a><a href="#pakej" data-i="nPkg">Pakej</a><a href="#tempah" data-i="nBook2">Tempah</a><a href="#" id="igl">Instagram</a></nav>
+  </div>
+  <div class="fb"><span>© 2027 Teduh Archive</span><span data-i="foot">Website oleh <a href="https://rantautech.my" target="_blank" rel="noopener">Rantau Tech</a></span></div>
+ </div>
+</footer>
+
+<button class="fwa off" id="fwa" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg></button>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true">
+ <div class="lbt"><span id="lbk"></span><button id="lbx" aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <div class="lbs" id="lbs">
+  <button class="lbn p" id="lbp" aria-label="Sebelum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <img id="lbi" alt="">
+  <button class="lbn n" id="lbnx" aria-label="Seterusnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+ </div>
+ <div class="lbc" id="lbc"></div>
+</div>
+
+<div class="md" id="md" role="dialog" aria-modal="true">
+ <div class="mdb">
+  <h3 data-i="mH">Ini preview website</h3>
+  <p data-i="mP">Dalam website sebenar, butang ini terus buka WhatsApp Teduh Archive dengan mesej di bawah:</p>
+  <pre id="mmsg"></pre>
+  <p data-i="mP2">Suka rekaan ini? Website seperti ini dibina oleh Rantau Tech.</p>
+  <div class="row"><a class="btn btn-p" href="https://wa.me/60176567217?text=Hi%20Rantau%20Tech%2C%20saya%20nak%20tanya%20pasal%20website%20portfolio%20jurugambar" target="_blank" rel="noopener" data-i="mB1">Tanya Rantau Tech</a><button class="btn btn-o" id="mx" data-i="mB2">Tutup</button></div>
+ </div>
+</div>
+
+<script>
+/* Nombor WhatsApp Teduh Archive. Kosong = mod preview (popup ganti WhatsApp). */
+const WA_NUMBER = "";
+const IG_URL = "";
+
+const px=(id,w)=>`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
+
+/* gallery: [id, cat] ; cats: a=akad, s=sanding, o=outdoor, p=potret */
+const G=[
+ [12909027,"o"],[10258452,"a"],[15430953,"s"],[34591126,"s"],[11969451,"p"],[9709465,"o"],
+ [5235286,"a"],[37112279,"s"],[12908954,"o"],[10957422,"p"],[6191054,"a"],[15430837,"s"],
+ [13270001,"o"],[34184054,"p"],[5166591,"a"],[37870810,"s"],[11965412,"o"],[10258585,"p"],
+ [5235410,"a"],[15430952,"s"],[5912649,"o"],[11969449,"p"],[10957421,"a"],[37820445,"s"],
+ [9709404,"o"],[10957423,"p"],[10258456,"a"],[34591071,"s"],[12909055,"o"],[18775435,"p"],
+ [37097258,"s"],[15865926,"o"],[16617740,"s"],[5912648,"o"],[12909092,"p"],[37760941,"s"],
+ [10258486,"o"],[15865936,"o"],[9709535,"o"]
+];
+const STORIES=[
+ {n:"Balqis & Adam",l:{ms:"Outdoor senja · Johor",en:"Sunset outdoor · Johor"},ids:[12908954,12909027,12909055,12909092]},
+ {n:"Nur Aina & Hakim",l:{ms:"Rumah kayu · Melaka",en:"Wooden house · Melaka"},ids:[9709465,9709404,9709535]},
+ {n:"Sofea & Irfan",l:{ms:"Pelamin bunga · Shah Alam",en:"Floral dais · Shah Alam"},ids:[37097258,37112279,37112277,37097208,37097255]},
+ {n:"Hana & Luqman",l:{ms:"Istana kayu · Terengganu",en:"Wooden palace · Terengganu"},ids:[37820445,37760941,37870810]}
+];
+const HERO=[[12909055,{ms:"Senja di Johor",en:"Sunset in Johor"}],[15430953,{ms:"Hari bersanding",en:"The bersanding day"}],[11965412,{ms:"Tepi pantai, selepas majlis",en:"By the sea, after the ceremony"}],[9709535,{ms:"Rumah pusaka",en:"The family home"}]];
+
+const T={
+ms:{pbar:"<b>Preview percuma</b> oleh Rantau Tech untuk Teduh Archive. Gambar ialah stok contoh, bukan hasil kerja sebenar.",pbarS:"<b>Preview</b> oleh Rantau Tech · gambar stok contoh",
+nCerita:"Cerita",nPort:"Portfolio",nSvc:"Servis",nPkg:"Pakej",nFaq:"Soalan",nBook:"Semak Tarikh",nBook2:"Tempah",
+hKick:"Jurugambar Perkahwinan Melayu",hH1:"Setiap detik,<br><em>diarkibkan</em> dengan tenang.",hLead:"Akad nikah, bersanding dan sesi outdoor, dirakam secara candid dan disimpan sebagai arkib keluarga yang anda tatap bertahun lamanya.",hBtn1:"Lihat Portfolio",hBtn2:"Semak Tarikh Kosong",hFrame:"Arkib no.",scroll:"Skrol",
+iKick:"Tentang kami",iQuote:"\"Kami tak mengarah. Kami <em>memerhati</em>. Senyum ibu ketika lafaz sah, genggaman tangan sebelum naik pelamin, semua itu kami simpan untuk anda.\"",iSig:"Teduh Archive · Lembah Klang &amp; seluruh Semenanjung",
+p1t:"Gaya candid &amp; dokumentari",p1d:"Sedikit arahan, lebih banyak momen sebenar. Pengantin rasa selesa, gambar rasa hidup.",p2t:"Warna lembut, tona filem",p2d:"Edit hangat dan semula jadi yang tak lapuk dimakan zaman, sesuai dicetak jadi album.",p3t:"Galeri online peribadi",p3d:"Semua gambar dalam satu pautan, mudah dikongsi dengan keluarga dan dimuat turun.",
+sKick:"Arkib cerita",sH:"Kisah yang <span class=\"it\">kami simpan</span>",sLead:"Tekan mana-mana cerita untuk lihat koleksi penuh pasangan tersebut.",sTag:"Contoh",sPh:"gambar",
+gKick:"Portfolio",gH:"Dari akad hingga <span class=\"it\">senja</span>",gLead:"Pilih kategori. Tekan gambar untuk paparan penuh, leret untuk gambar seterusnya.",gMore:"Lihat lagi",
+cAll:"Semua",ca:"Akad Nikah",cs:"Bersanding",co:"Outdoor",cp:"Potret Pengantin",
+bandQ:"\"Gambar ialah satu-satunya cara untuk hari ini kekal selamanya.\"",
+vKick:"Servis",vH:"Apa yang <span class=\"it\">kami rakam</span>",
+kKick:"Pakej",kH:"Pilih <span class=\"it\">pakej</span> anda",kLead:"Semua pakej boleh diubah suai ikut majlis. Tanya kami untuk sebut harga penuh.",kNote:"Harga contoh. Harga sebenar akan dikemas kini oleh Teduh Archive.",kPop:"Paling popular",kPick:"Pilih pakej ini",
+rKick:"Cara tempahan",rH:"Empat langkah <span class=\"it\">mudah</span>",
+qKick:"Soalan lazim",qH:"Yang selalu <span class=\"it\">ditanya</span>",
+tKick:"Tempahan",tH:"Semak tarikh <span class=\"it\">anda</span>",tLead:"Isi borang ringkas ini dan mesej akan terus dihantar ke WhatsApp kami. Kami balas dalam masa 24 jam.",
+fName:"Nama pengantin",fNameP:"cth. Aina & Hakim",fDate:"Tarikh majlis",fType:"Jenis majlis",fPkg:"Pakej",fLoc:"Lokasi majlis",fLocP:"cth. Dewan Seri Melati, Shah Alam",fMsg:"Mesej (pilihan)",fMsgP:"Ceritakan sedikit tentang majlis anda",fBtn:"Hantar ke WhatsApp",fNote:"Tarikh hujung minggu cepat penuh. Tempah awal 3 hingga 6 bulan sebelum majlis.",fErr:"Sila isi nama dan tarikh majlis.",
+types:["Akad nikah","Bersanding / resepsi","Akad + bersanding","Pre-wedding / outdoor","Tunang"],pkUnsure:"Belum pasti",
+waHi:"Assalamualaikum Teduh Archive, saya nak semak tarikh.",waName:"Nama",waDate:"Tarikh",waType:"Majlis",waPkg:"Pakej",waLoc:"Lokasi",waMsg:"Mesej",waGen:"Assalamualaikum Teduh Archive, saya nak tanya pasal pakej fotografi perkahwinan.",
+mH:"Ini preview website",mP:"Dalam website sebenar, butang ini terus buka WhatsApp Teduh Archive dengan mesej di bawah:",mP2:"Suka rekaan ini? Website seperti ini dibina oleh Rantau Tech.",mB1:"Tanya Rantau Tech",mB2:"Tutup",
+foot:"Website oleh <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>",
+svc:[[10258452,"01","Akad Nikah","Lafaz, tandatangan, salam pertama. Kami rakam dengan senyap dan penuh hormat, di masjid atau di rumah."],[15430953,"02","Bersanding","Perarakan, kompang, pelamin dan saat merenjis. Warna majlis ditangkap seadanya."],[12909027,"03","Outdoor &amp; Pre-wedding","Sesi santai di taman, pantai atau rumah kayu. Paling sesuai waktu senja."],[34184054,"04","Potret &amp; Album","Potret pengantin dan album cetakan premium sebagai pusaka keluarga."]],
+pk:[["Akad","Akad nikah sahaja","RM X,XXX",["4 jam liputan","1 jurugambar","300+ gambar disunting","Galeri online peribadi","Siap dalam 14 hari"]],["Teduh","Akad + bersanding","RM X,XXX",["2 hari liputan","2 jurugambar","800+ gambar disunting","Sesi outdoor ringkas (1 jam)","Album cetak 12x12","Highlight video 1 minit"],1],["Arkib","Pakej penuh keluarga","RM X,XXX",["Akad, bersanding &amp; sambut menantu","2 jurugambar + 1 videografer","Sesi pre-wedding penuh","Album premium + kotak kayu","Video sinematik 3 minit"]]],
+steps:[["Semak tarikh","Hantar tarikh dan lokasi melalui borang atau WhatsApp."],["Sesi perbincangan","Kita bincang konsep, aturcara dan pakej yang sesuai."],["Deposit &amp; sah","Deposit 30% untuk kunci tarikh anda."],["Hari bahagia","Kami rakam. Galeri dihantar dalam masa yang dijanjikan."]],
+faq:[["Berapa lama gambar siap?","Biasanya 14 hingga 21 hari bekerja selepas majlis. Gambar preview pilihan dihantar dalam 3 hari."],["Adakah anda bergerak ke luar Lembah Klang?","Ya, kami bergerak ke seluruh Semenanjung. Kos perjalanan dan penginapan dikira ikut lokasi."],["Berapa deposit untuk kunci tarikh?","Deposit 30% dari jumlah pakej. Baki dibayar seminggu sebelum majlis."],["Boleh dapat semua gambar mentah (RAW)?","Kami serahkan gambar yang telah disunting sahaja supaya kualiti dan gaya kekal konsisten."],["Jurugambar perempuan ada?","Ada. Untuk sesi bersiap pengantin perempuan, kami boleh hantar jurugambar wanita atas permintaan."]]
+},
+en:{pbar:"<b>Free preview</b> by Rantau Tech for Teduh Archive. Photos are sample stock images, not actual work.",pbarS:"<b>Preview</b> by Rantau Tech · sample stock photos",
+nCerita:"Stories",nPort:"Portfolio",nSvc:"Services",nPkg:"Packages",nFaq:"FAQ",nBook:"Check Date",nBook2:"Book",
+hKick:"Malay Wedding Photographer",hH1:"Every moment,<br><em>archived</em> gently.",hLead:"Akad nikah, bersanding and outdoor sessions, captured candidly and kept as a family archive you will look back on for years.",hBtn1:"View Portfolio",hBtn2:"Check Available Dates",hFrame:"Archive no.",scroll:"Scroll",
+iKick:"About us",iQuote:"\"We don't direct. We <em>observe</em>. A mother's smile at the solemnisation, hands held before the dais, we keep all of it for you.\"",iSig:"Teduh Archive · Klang Valley &amp; all of Peninsular Malaysia",
+p1t:"Candid &amp; documentary",p1d:"Less posing, more real moments. The couple feels at ease, the photos feel alive.",p2t:"Soft, film-like tones",p2d:"Warm, natural edits that never date, made for printing in an album.",p3t:"Private online gallery",p3d:"Every photo in one link, easy to share with family and download.",
+sKick:"Story archive",sH:"Stories <span class=\"it\">we keep</span>",sLead:"Tap any story to see the couple's full collection.",sTag:"Sample",sPh:"photos",
+gKick:"Portfolio",gH:"From akad to <span class=\"it\">sunset</span>",gLead:"Pick a category. Tap a photo to view it full screen, swipe for the next one.",gMore:"Show more",
+cAll:"All",ca:"Akad Nikah",cs:"Bersanding",co:"Outdoor",cp:"Bridal Portraits",
+bandQ:"\"A photograph is the only way today stays forever.\"",
+vKick:"Services",vH:"What <span class=\"it\">we capture</span>",
+kKick:"Packages",kH:"Choose your <span class=\"it\">package</span>",kLead:"Every package can be tailored to your wedding. Ask us for a full quote.",kNote:"Sample prices. Actual prices will be updated by Teduh Archive.",kPop:"Most popular",kPick:"Choose this package",
+rKick:"How to book",rH:"Four <span class=\"it\">simple</span> steps",
+qKick:"FAQ",qH:"Often <span class=\"it\">asked</span>",
+tKick:"Booking",tH:"Check <span class=\"it\">your</span> date",tLead:"Fill in this short form and the message goes straight to our WhatsApp. We reply within 24 hours.",
+fName:"Couple's names",fNameP:"e.g. Aina & Hakim",fDate:"Wedding date",fType:"Event type",fPkg:"Package",fLoc:"Venue",fLocP:"e.g. Dewan Seri Melati, Shah Alam",fMsg:"Message (optional)",fMsgP:"Tell us a little about your wedding",fBtn:"Send to WhatsApp",fNote:"Weekend dates fill up fast. Book 3 to 6 months ahead.",fErr:"Please fill in your names and wedding date.",
+types:["Akad nikah","Bersanding / reception","Akad + bersanding","Pre-wedding / outdoor","Engagement"],pkUnsure:"Not sure yet",
+waHi:"Hi Teduh Archive, I'd like to check a date.",waName:"Name",waDate:"Date",waType:"Event",waPkg:"Package",waLoc:"Venue",waMsg:"Message",waGen:"Hi Teduh Archive, I'd like to ask about your wedding photography packages.",
+mH:"This is a website preview",mP:"On the real website, this button opens Teduh Archive's WhatsApp with the message below:",mP2:"Like this design? Websites like this are built by Rantau Tech.",mB1:"Ask Rantau Tech",mB2:"Close",
+foot:"Website by <a href=\"https://rantautech.my\" target=\"_blank\" rel=\"noopener\">Rantau Tech</a>",
+svc:[[10258452,"01","Akad Nikah","The vows, the signing, the first salam. Captured quietly and respectfully, at the mosque or at home."],[15430953,"02","Bersanding","The procession, kompang, the dais and the blessing. Every colour, as it was."],[12909027,"03","Outdoor &amp; Pre-wedding","A relaxed session in a park, by the beach or at a wooden house. Best at golden hour."],[34184054,"04","Portraits &amp; Albums","Bridal portraits and premium printed albums, made to be passed down."]],
+pk:[["Akad","Akad nikah only","RM X,XXX",["4 hours coverage","1 photographer","300+ edited photos","Private online gallery","Delivered in 14 days"]],["Teduh","Akad + bersanding","RM X,XXX",["2 days coverage","2 photographers","800+ edited photos","Short outdoor session (1 hr)","12x12 printed album","1-minute highlight video"],1],["Arkib","Full family package","RM X,XXX",["Akad, bersanding &amp; groom's reception","2 photographers + 1 videographer","Full pre-wedding session","Premium album + wooden box","3-minute cinematic video"]]],
+steps:[["Check your date","Send your date and venue through the form or WhatsApp."],["Consultation","We talk through the concept, schedule and the right package."],["Deposit &amp; confirm","A 30% deposit locks in your date."],["The big day","We shoot. Your gallery arrives on the promised date."]],
+faq:[["How long until the photos are ready?","Usually 14 to 21 working days after the wedding. A sneak peek arrives within 3 days."],["Do you travel outside the Klang Valley?","Yes, we cover all of Peninsular Malaysia. Travel and stay are charged by location."],["How much is the deposit?","30% of the package. The balance is due one week before the wedding."],["Can we get all the RAW files?","We deliver edited photos only, so quality and style stay consistent."],["Do you have female photographers?","Yes. For the bride's getting-ready session we can send a female photographer on request."]]
+}};
+
+let L=localStorage.getItem("teduh-lang")||"ms";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const t=k=>T[L][k];
+
+/* hero slideshow */
+const slides=$("#slides"),dots=$("#dots");
+const narrow=matchMedia("(max-width:640px)").matches;
+HERO.forEach(([id],i)=>{const im=new Image();im.alt="";im.src=px(id,narrow?1000:2000);if(i>0)im.loading="lazy";slides.appendChild(im);dots.appendChild(document.createElement("i"))});
+let hi=0;
+function showHero(i){hi=i;$$("#slides img").forEach((e,k)=>e.classList.toggle("on",k===i));$$("#dots i").forEach((e,k)=>e.classList.toggle("on",k===i));$("#fno").textContent=String(i+1).padStart(3,"0");$("#fcap").textContent=HERO[i][1][L]}
+showHero(0);
+setInterval(()=>showHero((hi+1)%HERO.length),5500);
+
+/* stories */
+function renderStories(){
+ $("#srow").innerHTML=STORIES.map((s,i)=>`<button class="story rv" data-s="${i}"><div class="ph"><img src="${px(s.ids[0],700)}" alt="${s.n}" loading="lazy"><span class="no">No. ${String(i+1).padStart(3,"0")}</span><span class="ct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.2"/></svg>${s.ids.length} ${t("sPh")}</span></div><h3>${s.n}</h3><p>${s.l[L]}<span class="tag">${t("sTag")}</span></p></button>`).join("");
+ $$(".story").forEach(b=>b.onclick=()=>{const s=STORIES[b.dataset.s];openLB(s.ids.map(id=>({id,c:s.n+" · "+s.l[L]})),0,s.n)});
+}
+
+/* gallery */
+let cat="all",showAll=false;const LIMIT=narrow?12:18;
+function renderChips(){
+ const cats=[["all",t("cAll"),G.length],...["a","s","o","p"].map(c=>[c,t("c"+c),G.filter(g=>g[1]===c).length])];
+ $("#chips").innerHTML=cats.map(([k,n,c])=>`<button class="chip${k===cat?" on":""}" data-c="${k}">${n}<sup>${c}</sup></button>`).join("");
+ $$(".chip").forEach(b=>b.onclick=()=>{cat=b.dataset.c;showAll=false;renderChips();filterGrid()});
+}
+function renderGrid(){
+ $("#grid").innerHTML=G.map(([id,c],i)=>`<button class="gi" data-k="${i}" data-c="${c}"><img src="${px(id,narrow?500:700)}" alt="" loading="lazy" onload="this.classList.add('ld')"><figcaption>${t("c"+c)}</figcaption></button>`).join("");
+ $$(".gi").forEach(b=>{b.onclick=()=>{const vis=visible();openLB(vis.map(k=>({id:G[k][0],c:t("c"+G[k][1])})),vis.indexOf(+b.dataset.k),t(cat==="all"?"cAll":"c"+cat))}});
+ filterGrid();
+}
+function visible(){return G.map((g,i)=>i).filter(i=>cat==="all"||G[i][1]===cat)}
+function filterGrid(){
+ const vis=visible(),lim=showAll?vis.length:LIMIT;
+ $$(".gi").forEach(b=>{const k=+b.dataset.k,pos=vis.indexOf(k);b.classList.toggle("hide",pos<0||pos>=lim)});
+ $("#moreBtn").parentElement.style.display=vis.length>lim?"":"none";
+}
+$("#moreBtn").onclick=()=>{showAll=true;filterGrid()};
+
+/* services, packages, steps, faq */
+function renderRest(){
+ $("#svc").innerHTML=t("svc").map(([id,n,h,p])=>`<article class="sv rv"><div class="ph"><img src="${px(id,700)}" alt="" loading="lazy"></div><div class="b"><span>${n}</span><h3>${h}</h3><p>${p}</p></div></article>`).join("");
+ $("#pkg").innerHTML=t("pk").map(([h,s,pr,li,ft],i)=>`<div class="pc rv${ft?" ft":""}">${ft?`<span class="bd">${t("kPop")}</span>`:""}<h3>${h}</h3><div class="sub">${s}</div><div class="pr">${pr}<small>${L==="ms"?"Harga contoh":"Sample"}</small></div><ul>${li.map(x=>`<li>${x}</li>`).join("")}</ul><a href="#tempah" class="btn btn-o" data-pk="${i}">${t("kPick")}</a></div>`).join("");
+ $$("[data-pk]").forEach(a=>a.onclick=()=>{$("#fp").selectedIndex=+a.dataset.pk});
+ $("#steps").innerHTML=t("steps").map(([h,p],i)=>`<div class="st rv"><b>0${i+1}</b><h3>${h}</h3><p>${p}</p></div>`).join("");
+ $("#faq").innerHTML=t("faq").map(([q,a],i)=>`<details class="rv"${i===0?" open":""}><summary>${q}</summary><p>${a}</p></details>`).join("");
+ const fp=$("#fp"),ft=$("#ft"),pi=fp.selectedIndex,ti=ft.selectedIndex;
+ ft.innerHTML=t("types").map(x=>`<option>${x}</option>`).join("");
+ fp.innerHTML=t("pk").map(p=>`<option>${p[0]} · ${p[1]}</option>`).join("")+`<option>${t("pkUnsure")}</option>`;
+ fp.selectedIndex=pi<0?1:pi;ft.selectedIndex=ti<0?2:ti;
+}
+
+/* i18n */
+function applyLang(){
+ document.documentElement.lang=L==="ms"?"ms":"en";
+ $$("[data-i]").forEach(e=>{const v=T[L][e.dataset.i];if(typeof v==="string")e.innerHTML=v});
+ $$("[data-ph]").forEach(e=>e.placeholder=T[L][e.dataset.ph]);
+ $$(".tg [data-l]").forEach(b=>b.classList.toggle("on",b.dataset.l===L));
+ renderStories();renderChips();renderGrid();renderRest();showHero(hi);observe();
+}
+$$(".tg [data-l]").forEach(b=>b.onclick=()=>{L=b.dataset.l;localStorage.setItem("teduh-lang",L);applyLang()});
+
+/* theme */
+const th=localStorage.getItem("teduh-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+document.documentElement.dataset.theme=th;
+$("#thm").onclick=()=>{const n=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=n;localStorage.setItem("teduh-theme",n)};
+
+/* lazy static imgs */
+$$("img[data-px]").forEach(i=>i.src=px(i.dataset.px,narrow?Math.min(1000,+i.dataset.w):+i.dataset.w));
+
+/* reveal */
+let io;
+function observe(){
+ io&&io.disconnect();
+ io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+ $$(".rv:not(.in)").forEach(e=>io.observe(e));
+}
+
+/* header + floating wa */
+const hdr=$("#hdr"),pbar=$("#pbar"),fwa=$("#fwa");
+function onScroll(){
+ const y=scrollY,ph=pbar.offsetHeight;
+ document.documentElement.style.setProperty("--pb",Math.max(0,ph-y)+"px");
+ hdr.classList.toggle("sc",y>innerHeight*.55);
+ fwa.classList.toggle("off",y<innerHeight*.8);
+ const band=$("#band"),r=band.getBoundingClientRect();
+ if(r.bottom>0&&r.top<innerHeight){band.querySelector("img").style.transform=`translateY(${(r.top/innerHeight-.5)*-60}px)`}
+}
+addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onScroll);
+
+/* lightbox */
+let LBL=[],LBI=0;const lb=$("#lb"),lbi=$("#lbi");
+function openLB(list,i,title){LBL=list;LBI=i;$("#lbk").textContent=title;lb.classList.add("open");document.body.style.overflow="hidden";drawLB()}
+function drawLB(){const it=LBL[LBI];lbi.style.opacity=.3;lbi.onload=()=>lbi.style.opacity=1;lbi.src=px(it.id,narrow?1200:1800);$("#lbc").textContent=`${it.c} · ${LBI+1} / ${LBL.length}`}
+function step(d){LBI=(LBI+d+LBL.length)%LBL.length;drawLB()}
+function closeLB(){lb.classList.remove("open");document.body.style.overflow=""}
+$("#lbx").onclick=closeLB;$("#lbp").onclick=()=>step(-1);$("#lbnx").onclick=()=>step(1);
+$("#lbs").addEventListener("click",e=>{if(e.target.id==="lbs")closeLB()});
+addEventListener("keydown",e=>{if(lb.classList.contains("open")){if(e.key==="Escape")closeLB();if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)}else if(e.key==="Escape")$("#md").classList.remove("open")});
+let tx=null;$("#lbs").addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});
+$("#lbs").addEventListener("touchend",e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>45)step(dx<0?1:-1);tx=null});
+
+/* whatsapp */
+function sendWA(msg){
+ if(WA_NUMBER){window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank","noopener");return}
+ $("#mmsg").textContent=msg;$("#md").classList.add("open");
+}
+$("#mx").onclick=()=>$("#md").classList.remove("open");
+$("#md").onclick=e=>{if(e.target.id==="md")$("#md").classList.remove("open")};
+fwa.onclick=()=>sendWA(t("waGen"));
+$("#igl").onclick=e=>{if(!IG_URL){e.preventDefault()}else{e.currentTarget.href=IG_URL;e.currentTarget.target="_blank"}};
+$("#fm").onsubmit=e=>{
+ e.preventDefault();
+ const n=$("#fn").value.trim(),d=$("#fd").value;
+ if(!n||!d){$("#fok").style.display="block";return}
+ $("#fok").style.display="none";
+ const dd=new Date(d+"T00:00").toLocaleDateString(L==="ms"?"ms-MY":"en-GB",{day:"numeric",month:"long",year:"numeric"});
+ let m=`${t("waHi")}\n\n${t("waName")}: ${n}\n${t("waDate")}: ${dd}\n${t("waType")}: ${$("#ft").value}\n${t("waPkg")}: ${$("#fp").value}`;
+ const loc=$("#fl").value.trim(),msg=$("#fmsg").value.trim();
+ if(loc)m+=`\n${t("waLoc")}: ${loc}`;if(msg)m+=`\n${t("waMsg")}: ${msg}`;
+ sendWA(m);
+};
+
+applyLang();onScroll();
+</script>
+</body>
+</html>
