@@ -274,8 +274,9 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;color:var(--mute);fo
 .kl{padding:72px 0 60px}
 .klm{overflow:hidden;margin:26px 0 6px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .klt{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
-.klt span{width:120px;height:120px;border-radius:18px;overflow:hidden;background:#fff;display:grid;place-items:center;flex:none;border:1px solid var(--line)}
-.klt img{width:100%;height:100%;object-fit:contain}
+.klt{gap:56px;align-items:center;padding:10px 0}
+.klt span{width:150px;height:64px;flex:none;background:var(--ink2);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;opacity:.75;transition:background .25s,opacity .25s}
+.klt span:hover{background:var(--acc);opacity:1}
 /* lokasi */
 .lok{display:grid;grid-template-columns:.85fr 1.15fr;gap:32px;align-items:center}
 .addr{font-size:18px;color:var(--ink2);margin:6px 0 24px;line-height:1.55}
@@ -298,7 +299,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;color:var(--mute);fo
  .pv .cap{left:11px;right:11px;bottom:10px}
  .pv .cap b{font-size:15.5px}
  .pv .pl{width:30px;height:30px}
- .klt span{width:96px;height:96px}
+ .klt{gap:36px}.klt span{width:110px;height:50px}
  .map{height:300px}
  .nvb .btn{flex:1}
 }
@@ -414,7 +415,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;color:var(--mute);fo
 
 <section class="kl">
  <div class="wrap"><span class="eyebrow" data-i="klEye">Antara pelanggan kami</span></div>
- <div class="klm" aria-label="Logo pelanggan"><div class="klt" id="klt"><span><img src="img/klien/c38.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c39.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c40.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c41.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c42.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c43.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c44.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c45.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c46.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c47.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c48.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c49.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c50.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c51.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c52.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c53.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c54.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c55.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c56.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c57.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c58.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c59.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c60.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c61.jpg" alt="" loading="lazy"></span><span><img src="img/klien/c62.jpg" alt="" loading="lazy"></span></div></div>
+ <div class="klm" aria-label="Logo pelanggan"><div class="klt" id="klt"><span style="--m:url(img/klien/m38.png)"></span><span style="--m:url(img/klien/m39.png)"></span><span style="--m:url(img/klien/m40.png)"></span><span style="--m:url(img/klien/m41.png)"></span><span style="--m:url(img/klien/m42.png)"></span><span style="--m:url(img/klien/m43.png)"></span><span style="--m:url(img/klien/m44.png)"></span><span style="--m:url(img/klien/m45.png)"></span><span style="--m:url(img/klien/m46.png)"></span><span style="--m:url(img/klien/m47.png)"></span><span style="--m:url(img/klien/m48.png)"></span><span style="--m:url(img/klien/m49.png)"></span><span style="--m:url(img/klien/m50.png)"></span><span style="--m:url(img/klien/m51.png)"></span><span style="--m:url(img/klien/m52.png)"></span><span style="--m:url(img/klien/m53.png)"></span><span style="--m:url(img/klien/m54.png)"></span><span style="--m:url(img/klien/m55.png)"></span><span style="--m:url(img/klien/m56.png)"></span><span style="--m:url(img/klien/m57.png)"></span><span style="--m:url(img/klien/m58.png)"></span><span style="--m:url(img/klien/m59.png)"></span><span style="--m:url(img/klien/m60.png)"></span><span style="--m:url(img/klien/m61.png)"></span><span style="--m:url(img/klien/m62.png)"></span></div></div>
  <div class="wrap"><p class="pnote" data-i="klNote">Dan banyak lagi jenama, syarikat rakaman dan agensi.</p></div>
 </section>
 
